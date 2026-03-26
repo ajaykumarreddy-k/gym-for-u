@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:fillViewport="true">
+ 
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+ 
+        <!-- Header row: title + week nav -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+ 
+            <TextView
+                android:id="@+id/tv_week_label"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="This week"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnSurface" />
+ 
+            <!-- Prev week -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_prev_week"
+                style="@style/Widget.Material3.Button.IconButton.Outlined"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                app:icon="@drawable/ic_chevron_left"
+                app:iconSize="20dp" />
+ 
+            <!-- Next week -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_next_week"
+                style="@style/Widget.Material3.Button.IconButton.Outlined"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="4dp"
+                app:icon="@drawable/ic_chevron_right"
+                app:iconSize="20dp" />
+ 
+            <!-- Calendar picker -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_date_pick"
+                style="@style/Widget.Material3.Button.IconButton.Outlined"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="4dp"
+                app:icon="@drawable/ic_calendar"
+                app:iconSize="20dp" />
+        </LinearLayout>
+ 
+        <!-- Big step count + avg -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="4dp">
+ 
+            <TextView
+                android:id="@+id/tv_avg_steps"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnSurface" />
+ 
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" steps per day (avg)"
+                android:textSize="14sp"
+                android:textColor="?attr/colorOutline"
+                android:layout_gravity="bottom"
+                android:paddingBottom="6dp" />
+        </LinearLayout>
+ 
+        <TextView
+            android:id="@+id/tv_goal_summary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:textColor="?attr/colorOutline"
+            android:layout_marginBottom="16dp" />
+ 
+        <!-- MPAndroidChart BarChart -->
+        <com.github.mikephil.charting.charts.BarChart
+            android:id="@+id/chart_steps"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginBottom="24dp" />
+ 
+        <!-- Legend row -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+ 
+            <View android:layout_width="14dp" android:layout_height="14dp"
+                android:background="#6750A4"
+                android:layout_gravity="center_vertical" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text=" Steps" android:textSize="12sp"
+                android:textColor="?attr/colorOutline"
+                android:layout_marginEnd="16dp" android:layout_gravity="center_vertical" />
+ 
+            <View android:layout_width="14dp" android:layout_height="14dp"
+                android:background="#69F0AE"
+                android:layout_gravity="center_vertical" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text=" Goal reached" android:textSize="12sp"
+                android:textColor="?attr/colorOutline"
+                android:layout_gravity="center_vertical" />
+        </LinearLayout>
+ 
+        <!-- Manual step entry card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeColor="?attr/colorOutline"
+            app:strokeWidth="1dp"
+            android:layout_marginBottom="16dp">
+ 
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+ 
+                <TextView android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Log today's steps"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="?attr/colorOnSurface"
+                    android:layout_marginBottom="12dp" />
+ 
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_steps"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter steps"
+                    android:layout_marginBottom="12dp">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_steps"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number" />
+                </com.google.android.material.textfield.TextInputLayout>
+ 
+                <!-- Quick presets -->
+                <com.google.android.material.chip.ChipGroup
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp">
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_2k"
+                        style="@style/Widget.Material3.Chip.Suggestion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2,000" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_5k"
+                        style="@style/Widget.Material3.Chip.Suggestion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="5,000" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_7500"
+                        style="@style/Widget.Material3.Chip.Suggestion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="7,500" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_10k"
+                        style="@style/Widget.Material3.Chip.Suggestion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="10,000" />
+                </com.google.android.material.chip.ChipGroup>
+ 
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_log_steps"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Log Steps"
+                    android:textAllCaps="false" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+ 
+        <!-- Today stats row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+ 
+            <!-- Steps card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginEnd="8dp"
+                app:cardCornerRadius="12dp" app:cardElevation="0dp"
+                app:cardBackgroundColor="?attr/colorPrimaryContainer">
+                <LinearLayout android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Steps" android:textSize="11sp"
+                        android:textColor="?attr/colorOnPrimaryContainer" />
+                    <TextView android:id="@+id/tv_steps_today"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textSize="20sp" android:textStyle="bold"
+                        android:textColor="?attr/colorOnPrimaryContainer" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+ 
+            <!-- Distance card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginEnd="8dp"
+                app:cardCornerRadius="12dp" app:cardElevation="0dp"
+                app:cardBackgroundColor="?attr/colorSecondaryContainer">
+                <LinearLayout android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Distance" android:textSize="11sp"
+                        android:textColor="?attr/colorOnSecondaryContainer" />
+                    <TextView android:id="@+id/tv_distance"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textSize="20sp" android:textStyle="bold"
+                        android:textColor="?attr/colorOnSecondaryContainer" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+ 
+            <!-- Calories burned card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:cardCornerRadius="12dp" app:cardElevation="0dp"
+                app:cardBackgroundColor="?attr/colorTertiaryContainer">
+                <LinearLayout android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Burned" android:textSize="11sp"
+                        android:textColor="?attr/colorOnTertiaryContainer" />
+                    <TextView android:id="@+id/tv_step_calories"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textSize="20sp" android:textStyle="bold"
+                        android:textColor="?attr/colorOnTertiaryContainer" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+ 
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

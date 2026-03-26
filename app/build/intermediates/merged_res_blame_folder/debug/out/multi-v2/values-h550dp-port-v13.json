@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.gymforu.app-mergeDebugResources-61:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "/home/prince/.gradle/caches/transforms-3/e44b2e7cf489ae1128721758a3fff031/transformed/material-1.12.0/res/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "64",
+                        "endOffsets": "115"
+                    }
+                }
+            ]
+        }
+    ]
+}

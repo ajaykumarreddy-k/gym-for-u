@@ -1,0 +1,806 @@
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:16: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk 34
+        ~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application runs on a version of Android that is more recent than
+   your targetSdkVersion specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdkVersion
+   is less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdkVersion to the highest available value.
+   Then test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:58: Warning: A newer version of androidx.core:core-ktx than 1.12.0 is available: 1.18.0 [GradleDependency]
+    implementation 'androidx.core:core-ktx:1.12.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:59: Warning: A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.1 [GradleDependency]
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:60: Warning: A newer version of com.google.android.material:material than 1.12.0 is available: 1.13.0 [GradleDependency]
+    implementation 'com.google.android.material:material:1.12.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:61: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.1.4 is available: 2.2.1 [GradleDependency]
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:64: Warning: A newer version of androidx.navigation:navigation-fragment-ktx than 2.7.7 is available: 2.9.7 [GradleDependency]
+    implementation 'androidx.navigation:navigation-fragment-ktx:2.7.7'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:65: Warning: A newer version of androidx.navigation:navigation-ui-ktx than 2.7.7 is available: 2.9.7 [GradleDependency]
+    implementation 'androidx.navigation:navigation-ui-ktx:2.7.7'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:68: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.7.0 is available: 2.10.0 [GradleDependency]
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:69: Warning: A newer version of androidx.lifecycle:lifecycle-livedata-ktx than 2.7.0 is available: 2.10.0 [GradleDependency]
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.7.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:70: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.7.0 is available: 2.10.0 [GradleDependency]
+    implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.7.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:73: Warning: A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.4 [GradleDependency]
+    implementation 'androidx.room:room-runtime:2.6.1'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:74: Warning: A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.4 [GradleDependency]
+    implementation 'androidx.room:room-ktx:2.6.1'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:75: Warning: A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.4 [GradleDependency]
+    kapt 'androidx.room:room-compiler:2.6.1'
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:78: Warning: A newer version of com.squareup.retrofit2:retrofit than 2.9.0 is available: 2.11.0 [GradleDependency]
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:79: Warning: A newer version of com.squareup.retrofit2:converter-gson than 2.9.0 is available: 2.11.0 [GradleDependency]
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:87: Warning: A newer version of com.google.mlkit:barcode-scanning than 17.2.0 is available: 17.3.0 [GradleDependency]
+    implementation 'com.google.mlkit:barcode-scanning:17.2.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:88: Warning: A newer version of androidx.camera:camera-camera2 than 1.3.2 is available: 1.6.0 [GradleDependency]
+    implementation 'androidx.camera:camera-camera2:1.3.2'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:89: Warning: A newer version of androidx.camera:camera-lifecycle than 1.3.2 is available: 1.6.0 [GradleDependency]
+    implementation 'androidx.camera:camera-lifecycle:1.3.2'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:90: Warning: A newer version of androidx.camera:camera-view than 1.3.2 is available: 1.6.0 [GradleDependency]
+    implementation 'androidx.camera:camera-view:1.3.2'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:93: Warning: A newer version of androidx.datastore:datastore-preferences than 1.0.0 is available: 1.2.1 [GradleDependency]
+    implementation 'androidx.datastore:datastore-preferences:1.0.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:96: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.7.3 is available: 1.8.1 [GradleDependency]
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:99: Warning: A newer version of io.coil-kt:coil than 2.6.0 is available: 2.7.0 [GradleDependency]
+    implementation 'io.coil-kt:coil:2.6.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:102: Warning: A newer version of com.google.ai.client.generativeai:generativeai than 0.4.0 is available: 0.9.0 [GradleDependency]
+    implementation 'com.google.ai.client.generativeai:generativeai:0.4.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:112: Warning: A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0 [GradleDependency]
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:113: Warning: A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0 [GradleDependency]
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/scanner/ScannerFragment.kt:111: Error: This declaration is opt-in and its usage should be marked with @androidx.camera.core.ExperimentalGetImage or @OptIn(markerClass = androidx.camera.core.ExperimentalGetImage.class) [UnsafeOptInUsageError from androidx.annotation.experimental]
+        val image = imageProxy.image ?: run { imageProxy.close(); return }
+                               ~~~~~
+
+   Explanation for issues of type "UnsafeOptInUsageError":
+   This API has been flagged as opt-in with error-level severity.
+
+   Any declaration annotated with this marker is considered part of an
+   unstable or
+   otherwise non-standard API surface and its call sites should accept the
+   opt-in
+   aspect of it by using the @OptIn annotation, using the marker annotation
+   --
+   effectively causing further propagation of the opt-in aspect -- or
+   configuring
+   the UnsafeOptInUsageError check's options for project-wide opt-in.
+
+   To configure project-wide opt-in, specify the opt-in option value in
+   lint.xml
+   as a comma-delimited list of opted-in annotations:
+
+   <lint>
+       <issue id="UnsafeOptInUsageError">
+           <option name="opt-in" value="com.foo.ExperimentalBarAnnotation" />
+       </issue>
+   </lint>
+
+   Vendor: Android Open Source Project
+   Identifier: androidx.annotation.experimental
+   Feedback: https://issuetracker.google.com/issues/new?component=459778
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/mipmap-anydpi-v26: Warning: This folder configuration (v26) is unnecessary; minSdkVersion is 26. Merge all the resources in this folder into mipmap-anydpi. [ObsoleteSdkInt]
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+/home/prince/ProjectsMain/Gym for u/app/build.gradle:75: Warning: This library supports using KSP instead of kapt, which greatly improves performance. Learn more: https://developer.android.com/studio/build/migrate-to-ksp [KaptUsageInsteadOfKsp]
+    kapt 'androidx.room:room-compiler:2.6.1'
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "KaptUsageInsteadOfKsp":
+   KSP is a more efficient replacement for kapt. For libraries that support
+   both, KSP should be used to improve build times.
+
+   https://developer.android.com/studio/build/migrate-to-ksp
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:192: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+                <LinearLayout
+                 ~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_history.xml:52: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+      <LinearLayout android:layout_width="match_parent"
+       ~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:58: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+                <LinearLayout
+                 ~~~~~~~~~~~~
+
+   Explanation for issues of type "DisableBaselineAlignment":
+   When a LinearLayout is used to distribute the space proportionally between
+   nested layouts, the baseline alignment property should be turned off to
+   make the layout computation faster.
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/activity_main.xml:7: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/Theme.GymForU) [Overdraw]
+    android:background="?attr/colorSurface">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:7: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/Theme.GymForU) [Overdraw]
+    android:background="?attr/colorSurface">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:7: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/Theme.GymForU) [Overdraw]
+    android:background="?attr/colorSurface"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_history.xml:7: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/Theme.GymForU) [Overdraw]
+    android:background="?attr/colorSurface">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_more.xml:8: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/Theme.GymForU) [Overdraw]
+    android:background="?attr/colorSurface">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_scanner.xml:7: Warning: Possible overdraw: Root element paints background @android:color/black with a theme that also paints a background (inferred theme is @style/Theme.GymForU) [Overdraw]
+    android:background="@android:color/black">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:7: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/Theme.GymForU) [Overdraw]
+    android:background="?attr/colorSurface"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:7: Warning: Possible overdraw: Root element paints background ?attr/colorSurface with a theme that also paints a background (inferred theme is @style/Theme.GymForU) [Overdraw]
+    android:background="?attr/colorSurface"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:36: Warning: The resource R.color.cal_green appears to be unused [UnusedResources]
+    <color name="cal_green">#2E7D32</color>
+           ~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:37: Warning: The resource R.color.cal_orange appears to be unused [UnusedResources]
+    <color name="cal_orange">#E65100</color>
+           ~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:38: Warning: The resource R.color.cal_red appears to be unused [UnusedResources]
+    <color name="cal_red">#C62828</color>
+           ~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:39: Warning: The resource R.color.cal_blue appears to be unused [UnusedResources]
+    <color name="cal_blue">#1565C0</color>
+           ~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:41: Warning: The resource R.color.steps_bar_active appears to be unused [UnusedResources]
+    <color name="steps_bar_active">#6750A4</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:43: Warning: The resource R.color.steps_teal appears to be unused [UnusedResources]
+    <color name="steps_teal">#00695C</color>
+           ~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:44: Warning: The resource R.color.card_deficit appears to be unused [UnusedResources]
+    <color name="card_deficit">#E8F5E9</color>
+           ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:45: Warning: The resource R.color.card_surplus appears to be unused [UnusedResources]
+    <color name="card_surplus">#FFF3E0</color>
+           ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:46: Warning: The resource R.color.card_maintenance appears to be unused [UnusedResources]
+    <color name="card_maintenance">#E3F2FD</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:48: Warning: The resource R.color.card_deficit_dark appears to be unused [UnusedResources]
+    <color name="card_deficit_dark">#1B3A2B</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:49: Warning: The resource R.color.card_surplus_dark appears to be unused [UnusedResources]
+    <color name="card_surplus_dark">#3E2000</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/colors.xml:50: Warning: The resource R.color.card_maintenance_dark appears to be unused [UnusedResources]
+    <color name="card_maintenance_dark">#0D2744</color>
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/strings.xml:4: Warning: The resource R.string.title_dashboard appears to be unused [UnusedResources]
+    <string name="title_dashboard">Home</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/strings.xml:5: Warning: The resource R.string.title_scanner appears to be unused [UnusedResources]
+    <string name="title_scanner">Scan</string>
+            ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/strings.xml:6: Warning: The resource R.string.title_steps appears to be unused [UnusedResources]
+    <string name="title_steps">Steps</string>
+            ~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/strings.xml:7: Warning: The resource R.string.title_history appears to be unused [UnusedResources]
+    <string name="title_history">History</string>
+            ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/values/strings.xml:8: Warning: The resource R.string.title_more appears to be unused [UnusedResources]
+    <string name="title_more">More</string>
+            ~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/drawable/logo_gymforu.jpg: Warning: Launcher icon used as round icon did not have a circular shape [IconLauncherShape]
+
+   Explanation for issues of type "IconLauncherShape":
+   According to the Android Design Guide
+   (https://d.android.com/r/studio-ui/designer/material/iconography) your
+   launcher icons should "use a distinct silhouette", a "three-dimensional,
+   front view, with a slight perspective as if viewed from above, so that
+   users perceive some depth."
+
+   The unique silhouette implies that your launcher icon should not be a
+   filled square.
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/drawable/logo_gymforu.jpg: Warning: Found bitmap drawable res/drawable/logo_gymforu.jpg in densityless folder [IconLocation]
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/drawable/payment_scanner.jpg: Warning: Found bitmap drawable res/drawable/payment_scanner.jpg in densityless folder [IconLocation]
+
+   Explanation for issues of type "IconLocation":
+   The res/drawable folder is intended for density-independent graphics such
+   as shapes defined in XML. For bitmaps, move it to drawable-mdpi and
+   consider providing higher and lower resolution versions in drawable-ldpi,
+   drawable-hdpi and drawable-xhdpi. If the icon really is density independent
+   (for example a solid color) you can place it in drawable-nodpi.
+
+   https://developer.android.com/guide/practices/screens_support.html
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:108: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+                        <TextView android:id="@+id/tv_p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:text="P 0g" android:layout_marginEnd="8dp"/>
+                                                                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:109: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+                        <TextView android:id="@+id/tv_c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:text="C 0g" android:layout_marginEnd="8dp"/>
+                                                                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:110: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+                        <TextView android:id="@+id/tv_f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:text="F 0g" />
+                                                                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/item_food_entry.xml:65: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+          android:textSize="10sp" android:textColor="#1565C0" />
+          ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/item_food_entry.xml:68: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+          android:textSize="10sp" android:textColor="#E65100" />
+          ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/item_food_entry.xml:71: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+          android:textSize="10sp" android:textColor="#2E7D32" />
+          ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/item_history.xml:45: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+                    android:textSize="10sp"
+                    ~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SmallSp":
+   Avoid using sizes smaller than 11sp.
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:18: Warning: Missing contentDescription attribute on image [ContentDescription]
+        <ImageView
+         ~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:44: Warning: Missing contentDescription attribute on image [ContentDescription]
+            <ImageView
+             ~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_more.xml:10: Warning: Missing contentDescription attribute on image [ContentDescription]
+    <ImageView
+     ~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_more.xml:77: Warning: Missing contentDescription attribute on image [ContentDescription]
+            <ImageView
+             ~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_scanner.xml:84: Warning: Missing contentDescription attribute on image [ContentDescription]
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/item_food_entry.xml:23: Warning: Missing contentDescription attribute on image [ContentDescription]
+    <ImageView
+     ~~~~~~~~~
+
+   Explanation for issues of type "ContentDescription":
+   Non-textual widgets like ImageViews and ImageButtons should use the
+   contentDescription attribute to specify a textual description of the widget
+   such that screen readers and other accessibility tools can adequately
+   describe the user interface.
+
+   Note that elements in application screens that are purely decorative and do
+   not provide any content or enable a user action should not have
+   accessibility content descriptions. In this case, set their descriptions to
+   @null. If your app's minSdkVersion is 16 or higher, you can instead set
+   these graphical elements' android:importantForAccessibility attributes to
+   no.
+
+   Note that for text fields, you should not set both the hint and the
+   contentDescription attributes since the hint will never be shown. Just set
+   the hint.
+
+   https://developer.android.com/guide/topics/ui/accessibility/apps#special-cases
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:45: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvStepsToday.text = "%,d steps".format(entry?.steps ?: 0)
+                                         ~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:46: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvDistanceToday.text = "%.2f km".format(entry?.distanceKm ?: 0.0)
+                                            ~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:47: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvCaloriesToday.text = "${(entry?.caloriesBurned ?: 0.0).toInt()} kcal"
+                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:47: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvCaloriesToday.text = "${(entry?.caloriesBurned ?: 0.0).toInt()} kcal"
+                                                                                     ~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:51: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvIntakeToday.text = "$intake kcal"
+                                         ~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:51: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvIntakeToday.text = "$intake kcal"
+                                                 ~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:56: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvP.text = "P ${p}g"
+                               ~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:57: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvC.text = "C ${c}g"
+                               ~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:58: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvF.text = "F ${f}g"
+                               ~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:62: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvAvgCals.text = "${stats.avgDailyCalsBurned.toInt()} kcal"
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:62: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvAvgCals.text = "${stats.avgDailyCalsBurned.toInt()} kcal"
+                                                                         ~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:63: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvTotalCals.text = "${stats.totalCalsBurned.toInt()} kcal"
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:63: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvTotalCals.text = "${stats.totalCalsBurned.toInt()} kcal"
+                                                                        ~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:67: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvWeightDelta.text = "$sign%.2f kg".format(abs(delta))
+                                         ~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:67: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvWeightDelta.text = "$sign%.2f kg".format(abs(delta))
+                                               ~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt:26: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            tvServing.text = "${e.servingGrams.toInt()}g"
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt:27: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            tvCalories.text = "${e.calories.toInt()} kcal"
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt:27: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvCalories.text = "${e.calories.toInt()} kcal"
+                                                    ~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt:28: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            tvProteinChip.text = "P ${"%.1f".format(e.protein)}g"
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt:28: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvProteinChip.text = "P ${"%.1f".format(e.protein)}g"
+                                       ~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt:29: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            tvCarbsChip.text = "C ${"%.1f".format(e.carbs)}g"
+                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt:29: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvCarbsChip.text = "C ${"%.1f".format(e.carbs)}g"
+                                     ~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt:30: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            tvFatChip.text = "F ${"%.1f".format(e.fat)}g"
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt:30: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvFatChip.text = "F ${"%.1f".format(e.fat)}g"
+                                   ~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/HistoryAdapter.kt:28: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            b.tvSteps.text = "%,d steps".format(entry.steps)
+                              ~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/HistoryAdapter.kt:29: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            b.tvMeta.text = "%.2f km · %d kcal".format(entry.distanceKm, entry.caloriesBurned.toInt())
+                             ~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/HistoryAdapter.kt:32: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                b.chipGoal.text = "Goal ✓"
+                                   ~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/HistoryFragment.kt:109: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            b.tvTotalCals.text = "${s.totalCalories.toInt()} kcal"
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/HistoryFragment.kt:109: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            b.tvTotalCals.text = "${s.totalCalories.toInt()} kcal"
+                                                            ~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/HistoryFragment.kt:110: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            b.tvTotalProtein.text = "P ${s.totalProtein.toInt()}g"
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/HistoryFragment.kt:111: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            b.tvTotalCarbs.text = "C ${s.totalCarbs.toInt()}g"
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/HistoryFragment.kt:112: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            b.tvTotalFat.text = "F ${s.totalFat.toInt()}g"
+                                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/scanner/ScannerFragment.kt:140: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        b.tvHint.text = "Point at food and tap the button — AI will identify it"
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/scanner/ScannerFragment.kt:148: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        b.tvHint.text = "Point your camera at a barcode or QR code"
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt:171: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        binding.chip2k.setOnClickListener { binding.etSteps.setText("2000") }
+                                                                     ~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt:172: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        binding.chip5k.setOnClickListener { binding.etSteps.setText("5000") }
+                                                                     ~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt:173: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        binding.chip7500.setOnClickListener { binding.etSteps.setText("7500") }
+                                                                       ~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt:174: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        binding.chip10k.setOnClickListener { binding.etSteps.setText("10000") }
+                                                                      ~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt:185: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                "You hit your goal on $daysHit days, and took a total of %,d steps".format(total)
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt:185: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                "You hit your goal on $daysHit days, and took a total of %,d steps".format(total)
+                 ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt:185: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                "You hit your goal on $daysHit days, and took a total of %,d steps".format(total)
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt:190: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvDistance.text = "%.2f km".format(e?.distanceKm ?: 0.0)
+                                       ~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt:191: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvStepCalories.text = "${(e?.caloriesBurned ?: 0.0).toInt()} kcal"
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt:191: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvStepCalories.text = "${(e?.caloriesBurned ?: 0.0).toInt()} kcal"
+                                                                                ~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/menu/bottom_nav_menu.xml:5: Warning: Hardcoded string "Home", should use @string resource [HardcodedText]
+        android:title="Home" />
+        ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/menu/bottom_nav_menu.xml:8: Warning: Hardcoded string "Scan", should use @string resource [HardcodedText]
+        android:title="Scan" />
+        ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/menu/bottom_nav_menu.xml:11: Warning: Hardcoded string "Steps", should use @string resource [HardcodedText]
+        android:title="Steps" />
+        ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/menu/bottom_nav_menu.xml:14: Warning: Hardcoded string "History", should use @string resource [HardcodedText]
+        android:title="History" />
+        ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/menu/bottom_nav_menu.xml:17: Warning: Hardcoded string "More", should use @string resource [HardcodedText]
+        android:title="More" />
+        ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:34: Warning: Hardcoded string "00:00", should use @string resource [HardcodedText]
+                    android:text="00:00"
+                    ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:44: Warning: Hardcoded string "Loading...", should use @string resource [HardcodedText]
+                    android:text="Loading..."
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:78: Warning: Hardcoded string "Intake", should use @string resource [HardcodedText]
+                        android:text="Intake"
+                        ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:87: Warning: Hardcoded string "0 kcal", should use @string resource [HardcodedText]
+                        android:text="0 kcal"
+                        ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:108: Warning: Hardcoded string "P 0g", should use @string resource [HardcodedText]
+                        <TextView android:id="@+id/tv_p" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:text="P 0g" android:layout_marginEnd="8dp"/>
+                                                                                                                                                          ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:109: Warning: Hardcoded string "C 0g", should use @string resource [HardcodedText]
+                        <TextView android:id="@+id/tv_c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:text="C 0g" android:layout_marginEnd="8dp"/>
+                                                                                                                                                          ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:110: Warning: Hardcoded string "F 0g", should use @string resource [HardcodedText]
+                        <TextView android:id="@+id/tv_f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="10sp" android:text="F 0g" />
+                                                                                                                                                          ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:134: Warning: Hardcoded string "Burned", should use @string resource [HardcodedText]
+                        android:text="Burned"
+                        ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:143: Warning: Hardcoded string "0 kcal", should use @string resource [HardcodedText]
+                        android:text="0 kcal"
+                        ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:152: Warning: Hardcoded string "0 steps", should use @string resource [HardcodedText]
+                        android:text="0 steps"
+                        ~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:160: Warning: Hardcoded string "0.00 km", should use @string resource [HardcodedText]
+                        android:text="0.00 km"
+                        ~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:171: Warning: Hardcoded string "This Week", should use @string resource [HardcodedText]
+            android:text="This Week"
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:206: Warning: Hardcoded string "Avg Calories/day", should use @string resource [HardcodedText]
+                            android:text="Avg Calories/day"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:213: Warning: Hardcoded string "— kcal", should use @string resource [HardcodedText]
+                            android:text="— kcal"
+                            ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:227: Warning: Hardcoded string "Total Burned", should use @string resource [HardcodedText]
+                            android:text="Total Burned"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:234: Warning: Hardcoded string "— kcal", should use @string resource [HardcodedText]
+                            android:text="— kcal"
+                            ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:260: Warning: Hardcoded string "Estimated weight change", should use @string resource [HardcodedText]
+                            android:text="Estimated weight change"
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:267: Warning: Hardcoded string "0.00 kg", should use @string resource [HardcodedText]
+                            android:text="0.00 kg"
+                            ~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:280: Warning: Hardcoded string "Quick Actions", should use @string resource [HardcodedText]
+            android:text="Quick Actions"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:298: Warning: Hardcoded string "Steps", should use @string resource [HardcodedText]
+                android:text="Steps"
+                ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:312: Warning: Hardcoded string "Scan", should use @string resource [HardcodedText]
+                android:text="Scan"
+                ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml:325: Warning: Hardcoded string "AI Food", should use @string resource [HardcodedText]
+                android:text="AI Food"
+                ~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:25: Warning: Hardcoded string "Support Gym For U", should use @string resource [HardcodedText]
+            android:text="Support Gym For U"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:31: Warning: Hardcoded string "Gym For U is free and open source. If it helps your fitness journey, a small donation keeps development going!", should use @string resource [HardcodedText]
+            android:text="Gym For U is free and open source. If it helps your fitness journey, a small donation keeps development going!"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:61: Warning: Hardcoded string "Pay via UPI", should use @string resource [HardcodedText]
+                    android:text="Pay via UPI"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:68: Warning: Hardcoded string "6303945563@axl", should use @string resource [HardcodedText]
+                    android:text="6303945563@axl"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:73: Warning: Hardcoded string "(Long press to copy UPI ID)", should use @string resource [HardcodedText]
+                    android:text="(Long press to copy UPI ID)"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:79: Warning: Hardcoded string "Pay with UPI", should use @string resource [HardcodedText]
+                    android:text="Pay with UPI" android:textAllCaps="false" />
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:88: Warning: Hardcoded string "Buy me a coffee ☕", should use @string resource [HardcodedText]
+            android:text="Buy me a coffee ☕" android:textAllCaps="false"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:97: Warning: Hardcoded string "Donate via PayPal", should use @string resource [HardcodedText]
+            android:text="Donate via PayPal" android:textAllCaps="false"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_donations.xml:102: Warning: Hardcoded string "Even sharing the app helps a ton. Thank you! 💜", should use @string resource [HardcodedText]
+            android:text="Even sharing the app helps a ton. Thank you! 💜"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_history.xml:59: Warning: Hardcoded string "Total", should use @string resource [HardcodedText]
+              android:text="Total" android:textSize="11sp"
+              ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_history.xml:70: Warning: Hardcoded string "Protein", should use @string resource [HardcodedText]
+              android:text="Protein" android:textSize="11sp"
+              ~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_history.xml:81: Warning: Hardcoded string "Carbs", should use @string resource [HardcodedText]
+              android:text="Carbs" android:textSize="11sp"
+              ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_history.xml:92: Warning: Hardcoded string "Fat", should use @string resource [HardcodedText]
+              android:text="Fat" android:textSize="11sp"
+              ~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_history.xml:122: Warning: Hardcoded string "🍽️", should use @string resource [HardcodedText]
+        android:text="🍽️" android:textSize="48sp" android:layout_marginBottom="12dp" />
+        ~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_history.xml:124: Warning: Hardcoded string "No food logged today", should use @string resource [HardcodedText]
+        android:text="No food logged today"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_history.xml:128: Warning: Hardcoded string "Scan a barcode or use AI Food to log meals", should use @string resource [HardcodedText]
+        android:text="Scan a barcode or use AI Food to log meals"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_history.xml:135: Warning: Hardcoded string "Scan Food", should use @string resource [HardcodedText]
+        android:text="Scan Food" android:textAllCaps="false" />
+        ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_more.xml:22: Warning: Hardcoded string "More", should use @string resource [HardcodedText]
+        android:text="More"
+        ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_more.xml:50: Warning: Hardcoded string "❤️", should use @string resource [HardcodedText]
+                android:text="❤️"
+                ~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_more.xml:63: Warning: Hardcoded string "Support Gym For U", should use @string resource [HardcodedText]
+                    android:text="Support Gym For U"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_more.xml:71: Warning: Hardcoded string "Buy me a coffee to keep the app running", should use @string resource [HardcodedText]
+                    android:text="Buy me a coffee to keep the app running"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_more.xml:88: Warning: Hardcoded string "Preferences", should use @string resource [HardcodedText]
+        android:text="Preferences"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_more.xml:100: Warning: Hardcoded string "Settings & Theme", should use @string resource [HardcodedText]
+        android:text="Settings &amp; Theme"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_more.xml:116: Warning: Hardcoded string "About Gym For U", should use @string resource [HardcodedText]
+        android:text="About Gym For U"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_scanner.xml:30: Warning: Hardcoded string "Point your camera at a barcode or QR code", should use @string resource [HardcodedText]
+        android:text="Point your camera at a barcode or QR code"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_scanner.xml:69: Warning: Hardcoded string "Barcode", should use @string resource [HardcodedText]
+                    android:text="Barcode"
+                    ~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_scanner.xml:77: Warning: Hardcoded string "AI Photo", should use @string resource [HardcodedText]
+                    android:text="AI Photo"
+                    ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:19: Warning: Hardcoded string "Settings", should use @string resource [HardcodedText]
+            android:text="Settings"
+            ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:44: Warning: Hardcoded string "User Profile", should use @string resource [HardcodedText]
+                    android:text="User Profile"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:53: Warning: Hardcoded string "Required for accurate weight loss estimation", should use @string resource [HardcodedText]
+                    android:text="Required for accurate weight loss estimation"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:70: Warning: Hardcoded string "Age", should use @string resource [HardcodedText]
+                        android:hint="Age"
+                        ~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:83: Warning: Hardcoded string "Height (cm)", should use @string resource [HardcodedText]
+                        android:hint="Height (cm)"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:96: Warning: Hardcoded string "Gender", should use @string resource [HardcodedText]
+                    android:text="Gender"
+                    ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:106: Warning: Hardcoded string "Male", should use @string resource [HardcodedText]
+                    <RadioButton android:id="@+id/rb_male" android:text="Male" android:layout_marginEnd="16dp" />
+                                                           ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:107: Warning: Hardcoded string "Female", should use @string resource [HardcodedText]
+                    <RadioButton android:id="@+id/rb_female" android:text="Female" />
+                                                             ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:116: Warning: Hardcoded string "Save Profile", should use @string resource [HardcodedText]
+                    android:text="Save Profile"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:140: Warning: Hardcoded string "AI Food Logging (Gemini)", should use @string resource [HardcodedText]
+                    android:text="AI Food Logging (Gemini)"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:149: Warning: Hardcoded string "Log food by description using Gemini AI. Bring your own API key to use this feature.", should use @string resource [HardcodedText]
+                    android:text="Log food by description using Gemini AI. Bring your own API key to use this feature."
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:158: Warning: Hardcoded string "Gemini API Key", should use @string resource [HardcodedText]
+                    android:hint="Gemini API Key"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:175: Warning: Hardcoded string "Save API Key", should use @string resource [HardcodedText]
+                    android:text="Save API Key"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:181: Warning: Hardcoded string "Get your free Gemini API key from Google AI Studio (aistudio.google.com). Your key is stored securely on your device and is never shared with us.", should use @string resource [HardcodedText]
+                    android:text="Get your free Gemini API key from Google AI Studio (aistudio.google.com). Your key is stored securely on your device and is never shared with us."
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:207: Warning: Hardcoded string "App Theme", should use @string resource [HardcodedText]
+                    android:text="App Theme"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:218: Warning: Hardcoded string "Follow System", should use @string resource [HardcodedText]
+                    <RadioButton android:id="@+id/rb_system" android:text="Follow System" android:paddingVertical="8dp" />
+                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:219: Warning: Hardcoded string "☀️ Light", should use @string resource [HardcodedText]
+                    <RadioButton android:id="@+id/rb_light"  android:text="☀️ Light" android:paddingVertical="8dp" />
+                                                             ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:220: Warning: Hardcoded string "🌙 Dark", should use @string resource [HardcodedText]
+                    <RadioButton android:id="@+id/rb_dark"   android:text="🌙 Dark" android:paddingVertical="8dp" />
+                                                             ~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:221: Warning: Hardcoded string "🕶️ AMOLED (Pure Black)", should use @string resource [HardcodedText]
+                    <RadioButton android:id="@+id/rb_amoled" android:text="🕶️ AMOLED (Pure Black)" android:paddingVertical="8dp" />
+                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:29: Warning: Hardcoded string "This week", should use @string resource [HardcodedText]
+                android:text="This week"
+                ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:83: Warning: Hardcoded string " steps per day (avg)", should use @string resource [HardcodedText]
+                android:text=" steps per day (avg)"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:116: Warning: Hardcoded string " Steps", should use @string resource [HardcodedText]
+                android:text=" Steps" android:textSize="12sp"
+                ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:124: Warning: Hardcoded string " Goal reached", should use @string resource [HardcodedText]
+                android:text=" Goal reached" android:textSize="12sp"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:147: Warning: Hardcoded string "Log today's steps", should use @string resource [HardcodedText]
+                    android:text="Log today's steps"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:158: Warning: Hardcoded string "Enter steps", should use @string resource [HardcodedText]
+                    android:hint="Enter steps"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:177: Warning: Hardcoded string "2,000", should use @string resource [HardcodedText]
+                        android:text="2,000" />
+                        ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:183: Warning: Hardcoded string "5,000", should use @string resource [HardcodedText]
+                        android:text="5,000" />
+                        ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:189: Warning: Hardcoded string "7,500", should use @string resource [HardcodedText]
+                        android:text="7,500" />
+                        ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:195: Warning: Hardcoded string "10,000", should use @string resource [HardcodedText]
+                        android:text="10,000" />
+                        ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:202: Warning: Hardcoded string "Log Steps", should use @string resource [HardcodedText]
+                    android:text="Log Steps"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:224: Warning: Hardcoded string "Steps", should use @string resource [HardcodedText]
+                        android:text="Steps" android:textSize="11sp"
+                        ~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:243: Warning: Hardcoded string "Distance", should use @string resource [HardcodedText]
+                        android:text="Distance" android:textSize="11sp"
+                        ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:262: Warning: Hardcoded string "Burned", should use @string resource [HardcodedText]
+                        android:text="Burned" android:textSize="11sp"
+                        ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/item_history.xml:36: Warning: Hardcoded string "01", should use @string resource [HardcodedText]
+                    android:text="01"
+                    ~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/item_history.xml:44: Warning: Hardcoded string "Jan", should use @string resource [HardcodedText]
+                    android:text="Jan"
+                    ~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/item_history.xml:62: Warning: Hardcoded string "0 steps", should use @string resource [HardcodedText]
+                android:text="0 steps"
+                ~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/item_history.xml:71: Warning: Hardcoded string "0.00 km · 0 kcal", should use @string resource [HardcodedText]
+                android:text="0.00 km · 0 kcal"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/item_history.xml:82: Warning: Hardcoded string "Goal ✓", should use @string resource [HardcodedText]
+            android:text="Goal ✓"
+            ~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+1 errors, 207 warnings

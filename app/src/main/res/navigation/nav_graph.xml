@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.gymforu.app.ui.dashboard.DashboardFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/scannerFragment"
+        android:name="com.gymforu.app.ui.scanner.ScannerFragment"
+        android:label="Scan"
+        tools:layout="@layout/fragment_scanner">
+        <argument
+            android:name="photo_mode"
+            app:argType="boolean"
+            android:defaultValue="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/stepsFragment"
+        android:name="com.gymforu.app.ui.steps.StepsFragment"
+        android:label="Steps"
+        tools:layout="@layout/fragment_steps" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.gymforu.app.ui.history.HistoryFragment"
+        android:label="History"
+        tools:layout="@layout/fragment_history" />
+
+    <fragment
+        android:id="@+id/moreFragment"
+        android:name="com.gymforu.app.ui.more.MoreFragment"
+        android:label="More"
+        tools:layout="@layout/fragment_more" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.gymforu.app.ui.more.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/donationsFragment"
+        android:name="com.gymforu.app.ui.more.DonationsFragment"
+        android:label="Donations"
+        tools:layout="@layout/fragment_donations" />
+
+</navigation>

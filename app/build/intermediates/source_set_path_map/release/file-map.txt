@@ -1,0 +1,65 @@
+com.gymforu.app-slidingpanelayout-1.2.0-0 /home/prince/.gradle/caches/transforms-3/04342d9dca866d74323aba7568f39566/transformed/slidingpanelayout-1.2.0/res
+com.gymforu.app-constraintlayout-2.1.4-1 /home/prince/.gradle/caches/transforms-3/05a0b869b8008618428fdfedb1fdb465/transformed/constraintlayout-2.1.4/res
+com.gymforu.app-jetified-play-services-base-18.1.0-2 /home/prince/.gradle/caches/transforms-3/089c2425f54e442d01d377f1f85e3e8a/transformed/jetified-play-services-base-18.1.0/res
+com.gymforu.app-navigation-runtime-ktx-2.7.7-3 /home/prince/.gradle/caches/transforms-3/0b166b784e22312544300187ceb3f94c/transformed/navigation-runtime-ktx-2.7.7/res
+com.gymforu.app-lifecycle-runtime-2.7.0-4 /home/prince/.gradle/caches/transforms-3/15a92a65b6667987a359063ee01ed954/transformed/lifecycle-runtime-2.7.0/res
+com.gymforu.app-navigation-ui-ktx-2.7.7-5 /home/prince/.gradle/caches/transforms-3/17c82d6d5421723bb30a67067362bdac/transformed/navigation-ui-ktx-2.7.7/res
+com.gymforu.app-lifecycle-livedata-core-2.7.0-6 /home/prince/.gradle/caches/transforms-3/2b24600f204fed14af1a0011ad91c22c/transformed/lifecycle-livedata-core-2.7.0/res
+com.gymforu.app-lifecycle-livedata-2.7.0-7 /home/prince/.gradle/caches/transforms-3/2c44af329a7c66f397da86db80c85f32/transformed/lifecycle-livedata-2.7.0/res
+com.gymforu.app-drawerlayout-1.1.1-8 /home/prince/.gradle/caches/transforms-3/2cf755c8cdcf2c417720b579b76aa8b4/transformed/drawerlayout-1.1.1/res
+com.gymforu.app-jetified-window-1.0.0-9 /home/prince/.gradle/caches/transforms-3/2d2a0c739e5cea64d5af969d7f3419f1/transformed/jetified-window-1.0.0/res
+com.gymforu.app-jetified-lifecycle-livedata-ktx-2.7.0-10 /home/prince/.gradle/caches/transforms-3/403f304a59eaf40822a4de237f05632a/transformed/jetified-lifecycle-livedata-ktx-2.7.0/res
+com.gymforu.app-jetified-appcompat-resources-1.6.1-11 /home/prince/.gradle/caches/transforms-3/41da74db0c6ce15a2e5ed4e441d0f104/transformed/jetified-appcompat-resources-1.6.1/res
+com.gymforu.app-jetified-camera-view-1.3.2-12 /home/prince/.gradle/caches/transforms-3/42400240ad44b02e4b12b14f8d63079d/transformed/jetified-camera-view-1.3.2/res
+com.gymforu.app-jetified-savedstate-1.2.1-13 /home/prince/.gradle/caches/transforms-3/48fbe03bee88e6820a5302cc7538abc7/transformed/jetified-savedstate-1.2.1/res
+com.gymforu.app-jetified-profileinstaller-1.3.1-14 /home/prince/.gradle/caches/transforms-3/50de3b40578c6f2deb51d931b404c84a/transformed/jetified-profileinstaller-1.3.1/res
+com.gymforu.app-jetified-lifecycle-runtime-ktx-2.7.0-15 /home/prince/.gradle/caches/transforms-3/5168b7e173cfa9cf53df3a416a3e8c89/transformed/jetified-lifecycle-runtime-ktx-2.7.0/res
+com.gymforu.app-jetified-activity-1.8.0-16 /home/prince/.gradle/caches/transforms-3/536b7d644c8690db62a3e335a31e63b5/transformed/jetified-activity-1.8.0/res
+com.gymforu.app-navigation-common-ktx-2.7.7-17 /home/prince/.gradle/caches/transforms-3/55313f8203412f68ec568339bee65eea/transformed/navigation-common-ktx-2.7.7/res
+com.gymforu.app-jetified-room-ktx-2.6.1-18 /home/prince/.gradle/caches/transforms-3/561ede8d2bf797201aa0c4aabeacb68c/transformed/jetified-room-ktx-2.6.1/res
+com.gymforu.app-jetified-camera-core-1.3.2-19 /home/prince/.gradle/caches/transforms-3/58380f8d39398a2f3cd8cd85e3674c46/transformed/jetified-camera-core-1.3.2/res
+com.gymforu.app-navigation-fragment-ktx-2.7.7-20 /home/prince/.gradle/caches/transforms-3/585d06b4158041777940db1235211c06/transformed/navigation-fragment-ktx-2.7.7/res
+com.gymforu.app-jetified-camera-lifecycle-1.3.2-21 /home/prince/.gradle/caches/transforms-3/5a5fe9effe84ec8609d9978fe6f1ff1e/transformed/jetified-camera-lifecycle-1.3.2/res
+com.gymforu.app-jetified-lifecycle-process-2.7.0-22 /home/prince/.gradle/caches/transforms-3/5d6854a8c8f76e50e7a6caf3a9896443/transformed/jetified-lifecycle-process-2.7.0/res
+com.gymforu.app-navigation-common-2.7.7-23 /home/prince/.gradle/caches/transforms-3/6b2978ff08e4187e56eaac85ab0e3884/transformed/navigation-common-2.7.7/res
+com.gymforu.app-jetified-coil-base-2.6.0-24 /home/prince/.gradle/caches/transforms-3/6c4ae68fb2fcd4cda81731ee30d4b43e/transformed/jetified-coil-base-2.6.0/res
+com.gymforu.app-lifecycle-viewmodel-2.7.0-25 /home/prince/.gradle/caches/transforms-3/6fce240d93a35b21c5ffa8c959fa1f55/transformed/lifecycle-viewmodel-2.7.0/res
+com.gymforu.app-jetified-core-ktx-1.13.0-26 /home/prince/.gradle/caches/transforms-3/72f60f1d0a736ba5c9b578c81eadac1e/transformed/jetified-core-ktx-1.13.0/res
+com.gymforu.app-jetified-datastore-preferences-1.0.0-27 /home/prince/.gradle/caches/transforms-3/772908536bb0c3dc3670281a6394cf06/transformed/jetified-datastore-preferences-1.0.0/res
+com.gymforu.app-jetified-play-services-basement-18.1.0-28 /home/prince/.gradle/caches/transforms-3/7818d7601d9440239cf8112f1eee094d/transformed/jetified-play-services-basement-18.1.0/res
+com.gymforu.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-29 /home/prince/.gradle/caches/transforms-3/7e2cb32868b36bf9f242e284f61daca7/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.gymforu.app-navigation-ui-2.7.7-30 /home/prince/.gradle/caches/transforms-3/7f700e3b15c4df749d21c648e05a7206/transformed/navigation-ui-2.7.7/res
+com.gymforu.app-jetified-savedstate-ktx-1.2.1-31 /home/prince/.gradle/caches/transforms-3/82f3cdde63f5e34a4ea4d458952c53a0/transformed/jetified-savedstate-ktx-1.2.1/res
+com.gymforu.app-navigation-fragment-2.7.7-32 /home/prince/.gradle/caches/transforms-3/888df543da26d55fa5b099db1a1ae287/transformed/navigation-fragment-2.7.7/res
+com.gymforu.app-jetified-annotation-experimental-1.4.0-33 /home/prince/.gradle/caches/transforms-3/8b4c7f85536ba72ba0a227708cc00b42/transformed/jetified-annotation-experimental-1.4.0/res
+com.gymforu.app-coordinatorlayout-1.1.0-34 /home/prince/.gradle/caches/transforms-3/8e62153b232c1aff8676faad8e929868/transformed/coordinatorlayout-1.1.0/res
+com.gymforu.app-jetified-camera-video-1.3.2-35 /home/prince/.gradle/caches/transforms-3/982e8301407144ce980f8b337baedf1a/transformed/jetified-camera-video-1.3.2/res
+com.gymforu.app-transition-1.5.0-36 /home/prince/.gradle/caches/transforms-3/99e901329e613cb34d2c34f0b1b6987e/transformed/transition-1.5.0/res
+com.gymforu.app-appcompat-1.6.1-37 /home/prince/.gradle/caches/transforms-3/9dad007632e580753b36b24c5ee2c02e/transformed/appcompat-1.6.1/res
+com.gymforu.app-recyclerview-1.1.0-38 /home/prince/.gradle/caches/transforms-3/aa1ce466738e4e903d13b8e4b66e82c2/transformed/recyclerview-1.1.0/res
+com.gymforu.app-jetified-camera-camera2-1.3.2-39 /home/prince/.gradle/caches/transforms-3/aa91f018bddde2716159fe2b9e9f9f66/transformed/jetified-camera-camera2-1.3.2/res
+com.gymforu.app-jetified-fragment-ktx-1.6.2-40 /home/prince/.gradle/caches/transforms-3/b6c4c82708274c7a2837f5a497058854/transformed/jetified-fragment-ktx-1.6.2/res
+com.gymforu.app-navigation-runtime-2.7.7-41 /home/prince/.gradle/caches/transforms-3/b9997a54b232689abf32d69df23cd0ab/transformed/navigation-runtime-2.7.7/res
+com.gymforu.app-jetified-datastore-1.0.0-42 /home/prince/.gradle/caches/transforms-3/ba0a3f11abd116212bfd37d34f347ec6/transformed/jetified-datastore-1.0.0/res
+com.gymforu.app-sqlite-2.4.0-43 /home/prince/.gradle/caches/transforms-3/bd3dcce02b922f4e4ae3447b231b32cd/transformed/sqlite-2.4.0/res
+com.gymforu.app-room-runtime-2.6.1-44 /home/prince/.gradle/caches/transforms-3/c2255a051441beb0d2e3431a737eada5/transformed/room-runtime-2.6.1/res
+com.gymforu.app-jetified-lifecycle-livedata-core-ktx-2.7.0-45 /home/prince/.gradle/caches/transforms-3/c61c52cdeda00fb8ebe60ca94f1b9272/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+com.gymforu.app-sqlite-framework-2.4.0-46 /home/prince/.gradle/caches/transforms-3/cbe89b85f35a10cb98746763bb1b9f7e/transformed/sqlite-framework-2.4.0/res
+com.gymforu.app-jetified-startup-runtime-1.1.1-47 /home/prince/.gradle/caches/transforms-3/cf703e149a9b6157b03a0e3373b0af25/transformed/jetified-startup-runtime-1.1.1/res
+com.gymforu.app-jetified-emoji2-1.2.0-48 /home/prince/.gradle/caches/transforms-3/d15b819deb2f96b9fd8d674ea93e5cea/transformed/jetified-emoji2-1.2.0/res
+com.gymforu.app-fragment-1.6.2-49 /home/prince/.gradle/caches/transforms-3/d5d0ea44869adaf20f4505717c77d2dd/transformed/fragment-1.6.2/res
+com.gymforu.app-jetified-activity-ktx-1.8.0-50 /home/prince/.gradle/caches/transforms-3/e20f86908bb21ee96fdb74c404d5af5a/transformed/jetified-activity-ktx-1.8.0/res
+com.gymforu.app-material-1.12.0-51 /home/prince/.gradle/caches/transforms-3/e44b2e7cf489ae1128721758a3fff031/transformed/material-1.12.0/res
+com.gymforu.app-jetified-viewpager2-1.0.0-52 /home/prince/.gradle/caches/transforms-3/ec8a3178026c7def38464639a5c8a557/transformed/jetified-viewpager2-1.0.0/res
+com.gymforu.app-core-1.13.0-53 /home/prince/.gradle/caches/transforms-3/edc57fd302024705d933b9d98eee842f/transformed/core-1.13.0/res
+com.gymforu.app-jetified-emoji2-views-helper-1.2.0-54 /home/prince/.gradle/caches/transforms-3/f088152f03afa0ac13c5a3c7fabc18c2/transformed/jetified-emoji2-views-helper-1.2.0/res
+com.gymforu.app-cardview-1.0.0-55 /home/prince/.gradle/caches/transforms-3/f0f2b21d6d2030897c5b01cb3cc8d736/transformed/cardview-1.0.0/res
+com.gymforu.app-jetified-lottie-6.4.0-56 /home/prince/.gradle/caches/transforms-3/f217da85052f734c3e1e25aa72b2784b/transformed/jetified-lottie-6.4.0/res
+com.gymforu.app-core-runtime-2.2.0-57 /home/prince/.gradle/caches/transforms-3/f53f8b385c118a469fe8b4e2995268a6/transformed/core-runtime-2.2.0/res
+com.gymforu.app-jetified-lifecycle-viewmodel-ktx-2.7.0-58 /home/prince/.gradle/caches/transforms-3/fb65e43b34d2166f263efc7e646c1b05/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/res
+com.gymforu.app-resValues-59 /home/prince/ProjectsMain/Gym for u/app/build/generated/res/resValues/release
+com.gymforu.app-packageReleaseResources-60 /home/prince/ProjectsMain/Gym for u/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.gymforu.app-packageReleaseResources-61 /home/prince/ProjectsMain/Gym for u/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.gymforu.app-merged_res-62 /home/prince/ProjectsMain/Gym for u/app/build/intermediates/merged_res/release
+com.gymforu.app-main-63 /home/prince/ProjectsMain/Gym for u/app/src/main/res
+com.gymforu.app-release-64 /home/prince/ProjectsMain/Gym for u/app/src/release/res

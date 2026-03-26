@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gym For U</string>
+    <string name="title_dashboard">Home</string>
+    <string name="title_scanner">Scan</string>
+    <string name="title_steps">Steps</string>
+    <string name="title_history">History</string>
+    <string name="title_more">More</string>
+</resources>

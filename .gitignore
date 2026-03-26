@@ -1,0 +1,29 @@
+# Android build outputs
+/build
+/app/build
+/captures
+*.apk
+*.ap_
+*.dex
+*.class
+*.iml
+
+# Gradle
+.gradle
+gradle.properties
+
+# IDE
+/.idea
+local.properties
+.externalNativeBuild
+.cxx
+.navigation/
+bin/
+gen/
+out/
+
+# Misc
+.DS_Store
+*.hprof
+java_pid*
+build_output.log

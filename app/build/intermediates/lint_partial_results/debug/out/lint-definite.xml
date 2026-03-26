@@ -1,0 +1,2907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.2.2" type="incidents">
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;00:00&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="34"
+            column="21"
+            startOffset="1312"
+            endLine="34"
+            endColumn="41"
+            endOffset="1332"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Loading...&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="44"
+            column="21"
+            startOffset="1750"
+            endLine="44"
+            endColumn="46"
+            endOffset="1775"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Intake&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="78"
+            column="25"
+            startOffset="3193"
+            endLine="78"
+            endColumn="46"
+            endOffset="3214"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0 kcal&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="87"
+            column="25"
+            startOffset="3636"
+            endLine="87"
+            endColumn="46"
+            endOffset="3657"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;P 0g&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="108"
+            column="155"
+            startOffset="4801"
+            endLine="108"
+            endColumn="174"
+            endOffset="4820"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="108"
+            column="131"
+            startOffset="4777"
+            endLine="108"
+            endColumn="154"
+            endOffset="4800"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;C 0g&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="109"
+            column="155"
+            startOffset="5008"
+            endLine="109"
+            endColumn="174"
+            endOffset="5027"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="109"
+            column="131"
+            startOffset="4984"
+            endLine="109"
+            endColumn="154"
+            endOffset="5007"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;F 0g&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="110"
+            column="155"
+            startOffset="5215"
+            endLine="110"
+            endColumn="174"
+            endOffset="5234"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="110"
+            column="131"
+            startOffset="5191"
+            endLine="110"
+            endColumn="154"
+            endOffset="5214"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Burned&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="134"
+            column="25"
+            startOffset="6239"
+            endLine="134"
+            endColumn="46"
+            endOffset="6260"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0 kcal&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="143"
+            column="25"
+            startOffset="6660"
+            endLine="143"
+            endColumn="46"
+            endOffset="6681"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0 steps&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="152"
+            column="25"
+            startOffset="7080"
+            endLine="152"
+            endColumn="47"
+            endOffset="7102"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0.00 km&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="160"
+            column="25"
+            startOffset="7469"
+            endLine="160"
+            endColumn="47"
+            endOffset="7491"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;This Week&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="171"
+            column="13"
+            startOffset="7907"
+            endLine="171"
+            endColumn="37"
+            endOffset="7931"/>
+    </incident>
+
+    <incident
+        id="DisableBaselineAlignment"
+        severity="warning"
+        message="Set `android:baselineAligned=&quot;false&quot;` on this element for better performance">
+        <fix-attribute
+            description="Set baselineAligned=&quot;false&quot;"
+            robot="true"
+            independent="true"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="baselineAligned"
+            value="false"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="192"
+            column="18"
+            startOffset="8709"
+            endLine="192"
+            endColumn="30"
+            endOffset="8721"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Avg Calories/day&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="206"
+            column="29"
+            startOffset="9388"
+            endLine="206"
+            endColumn="60"
+            endOffset="9419"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;— kcal&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="213"
+            column="29"
+            startOffset="9791"
+            endLine="213"
+            endColumn="50"
+            endOffset="9812"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Total Burned&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="227"
+            column="29"
+            startOffset="10470"
+            endLine="227"
+            endColumn="56"
+            endOffset="10497"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;— kcal&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="234"
+            column="29"
+            startOffset="10871"
+            endLine="234"
+            endColumn="50"
+            endOffset="10892"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Estimated weight change&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="260"
+            column="29"
+            startOffset="12203"
+            endLine="260"
+            endColumn="67"
+            endOffset="12241"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0.00 kg&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="267"
+            column="29"
+            startOffset="12628"
+            endLine="267"
+            endColumn="51"
+            endOffset="12650"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Quick Actions&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="280"
+            column="13"
+            startOffset="13190"
+            endLine="280"
+            endColumn="41"
+            endOffset="13218"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Steps&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="298"
+            column="17"
+            startOffset="13899"
+            endLine="298"
+            endColumn="37"
+            endOffset="13919"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Scan&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="312"
+            column="17"
+            startOffset="14521"
+            endLine="312"
+            endColumn="36"
+            endOffset="14540"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;AI Food&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="325"
+            column="17"
+            startOffset="15099"
+            endLine="325"
+            endColumn="39"
+            endOffset="15121"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="18"
+            column="10"
+            startOffset="617"
+            endLine="18"
+            endColumn="19"
+            endOffset="626"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Support Gym For U&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="25"
+            column="13"
+            startOffset="979"
+            endLine="25"
+            endColumn="45"
+            endOffset="1011"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Gym For U is free and open source. If it helps your fitness journey, a small donation keeps development going!&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="31"
+            column="13"
+            startOffset="1280"
+            endLine="31"
+            endColumn="138"
+            endOffset="1405"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="44"
+            column="14"
+            startOffset="1917"
+            endLine="44"
+            endColumn="23"
+            endOffset="1926"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Pay via UPI&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="61"
+            column="21"
+            startOffset="2839"
+            endLine="61"
+            endColumn="47"
+            endOffset="2865"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;6303945563@axl&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="68"
+            column="21"
+            startOffset="3249"
+            endLine="68"
+            endColumn="50"
+            endOffset="3278"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;(Long press to copy UPI ID)&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="73"
+            column="21"
+            startOffset="3570"
+            endLine="73"
+            endColumn="63"
+            endOffset="3612"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Pay with UPI&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="79"
+            column="21"
+            startOffset="3980"
+            endLine="79"
+            endColumn="48"
+            endOffset="4007"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Buy me a coffee ☕&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="88"
+            column="13"
+            startOffset="4418"
+            endLine="88"
+            endColumn="45"
+            endOffset="4450"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Donate via PayPal&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="97"
+            column="13"
+            startOffset="4843"
+            endLine="97"
+            endColumn="45"
+            endOffset="4875"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Even sharing the app helps a ton. Thank you! 💜&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="102"
+            column="13"
+            startOffset="5095"
+            endLine="102"
+            endColumn="75"
+            endOffset="5157"/>
+    </incident>
+
+    <incident
+        id="DisableBaselineAlignment"
+        severity="warning"
+        message="Set `android:baselineAligned=&quot;false&quot;` on this element for better performance">
+        <fix-attribute
+            description="Set baselineAligned=&quot;false&quot;"
+            robot="true"
+            independent="true"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="baselineAligned"
+            value="false"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_history.xml"
+            line="52"
+            column="8"
+            startOffset="2191"
+            endLine="52"
+            endColumn="20"
+            endOffset="2203"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Total&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_history.xml"
+            line="59"
+            column="15"
+            startOffset="2654"
+            endLine="59"
+            endColumn="35"
+            endOffset="2674"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Protein&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_history.xml"
+            line="70"
+            column="15"
+            startOffset="3359"
+            endLine="70"
+            endColumn="37"
+            endOffset="3381"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Carbs&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_history.xml"
+            line="81"
+            column="15"
+            startOffset="4069"
+            endLine="81"
+            endColumn="35"
+            endOffset="4089"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Fat&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_history.xml"
+            line="92"
+            column="15"
+            startOffset="4775"
+            endLine="92"
+            endColumn="33"
+            endOffset="4793"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;🍽️&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_history.xml"
+            line="122"
+            column="9"
+            startOffset="6123"
+            endLine="122"
+            endColumn="27"
+            endOffset="6141"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;No food logged today&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_history.xml"
+            line="124"
+            column="9"
+            startOffset="6299"
+            endLine="124"
+            endColumn="44"
+            endOffset="6334"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Scan a barcode or use AI Food to log meals&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_history.xml"
+            line="128"
+            column="9"
+            startOffset="6573"
+            endLine="128"
+            endColumn="66"
+            endOffset="6630"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Scan Food&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_history.xml"
+            line="135"
+            column="9"
+            startOffset="7023"
+            endLine="135"
+            endColumn="33"
+            endOffset="7047"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_more.xml"
+            line="10"
+            column="6"
+            startOffset="363"
+            endLine="10"
+            endColumn="15"
+            endOffset="372"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;More&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_more.xml"
+            line="22"
+            column="9"
+            startOffset="782"
+            endLine="22"
+            endColumn="28"
+            endOffset="801"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;❤️&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_more.xml"
+            line="50"
+            column="17"
+            startOffset="1826"
+            endLine="50"
+            endColumn="34"
+            endOffset="1843"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Support Gym For U&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_more.xml"
+            line="63"
+            column="21"
+            startOffset="2310"
+            endLine="63"
+            endColumn="53"
+            endOffset="2342"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Buy me a coffee to keep the app running&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_more.xml"
+            line="71"
+            column="21"
+            startOffset="2665"
+            endLine="71"
+            endColumn="75"
+            endOffset="2719"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_more.xml"
+            line="77"
+            column="14"
+            startOffset="2919"
+            endLine="77"
+            endColumn="23"
+            endOffset="2928"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Preferences&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_more.xml"
+            line="88"
+            column="9"
+            startOffset="3319"
+            endLine="88"
+            endColumn="35"
+            endOffset="3345"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Settings &amp; Theme&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_more.xml"
+            line="100"
+            column="9"
+            startOffset="3791"
+            endLine="100"
+            endColumn="44"
+            endOffset="3826"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;About Gym For U&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_more.xml"
+            line="116"
+            column="9"
+            startOffset="4389"
+            endLine="116"
+            endColumn="39"
+            endOffset="4419"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Point your camera at a barcode or QR code&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_scanner.xml"
+            line="30"
+            column="9"
+            startOffset="1093"
+            endLine="30"
+            endColumn="65"
+            endOffset="1149"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Barcode&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_scanner.xml"
+            line="69"
+            column="21"
+            startOffset="2765"
+            endLine="69"
+            endColumn="43"
+            endOffset="2787"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;AI Photo&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_scanner.xml"
+            line="77"
+            column="21"
+            startOffset="3171"
+            endLine="77"
+            endColumn="44"
+            endOffset="3194"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_scanner.xml"
+            line="84"
+            column="6"
+            startOffset="3413"
+            endLine="84"
+            endColumn="75"
+            endOffset="3482"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Settings&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="19"
+            column="13"
+            startOffset="664"
+            endLine="19"
+            endColumn="36"
+            endOffset="687"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;User Profile&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="44"
+            column="21"
+            startOffset="1656"
+            endLine="44"
+            endColumn="48"
+            endOffset="1683"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Required for accurate weight loss estimation&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="53"
+            column="21"
+            startOffset="2051"
+            endLine="53"
+            endColumn="80"
+            endOffset="2110"/>
+    </incident>
+
+    <incident
+        id="DisableBaselineAlignment"
+        severity="warning"
+        message="Set `android:baselineAligned=&quot;false&quot;` on this element for better performance">
+        <fix-attribute
+            description="Set baselineAligned=&quot;false&quot;"
+            robot="true"
+            independent="true"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="baselineAligned"
+            value="false"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="58"
+            column="18"
+            startOffset="2290"
+            endLine="58"
+            endColumn="30"
+            endOffset="2302"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Age&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="70"
+            column="25"
+            startOffset="2884"
+            endLine="70"
+            endColumn="43"
+            endOffset="2902"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Height (cm)&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="83"
+            column="25"
+            startOffset="3648"
+            endLine="83"
+            endColumn="51"
+            endOffset="3674"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Gender&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="96"
+            column="21"
+            startOffset="4353"
+            endLine="96"
+            endColumn="42"
+            endOffset="4374"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Male&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="106"
+            column="60"
+            startOffset="4838"
+            endLine="106"
+            endColumn="79"
+            endOffset="4857"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Female&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="107"
+            column="62"
+            startOffset="4954"
+            endLine="107"
+            endColumn="83"
+            endOffset="4975"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Save Profile&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="116"
+            column="21"
+            startOffset="5387"
+            endLine="116"
+            endColumn="48"
+            endOffset="5414"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;AI Food Logging (Gemini)&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="140"
+            column="21"
+            startOffset="6337"
+            endLine="140"
+            endColumn="60"
+            endOffset="6376"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Log food by description using Gemini AI. Bring your own API key to use this feature.&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="149"
+            column="21"
+            startOffset="6744"
+            endLine="149"
+            endColumn="120"
+            endOffset="6843"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Gemini API Key&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="158"
+            column="21"
+            startOffset="7263"
+            endLine="158"
+            endColumn="50"
+            endOffset="7292"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Save API Key&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="175"
+            column="21"
+            startOffset="8190"
+            endLine="175"
+            endColumn="48"
+            endOffset="8217"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Get your free Gemini API key from Google AI Studio (aistudio.google.com). Your key is stored securely on your device and is never shared with us.&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="181"
+            column="21"
+            startOffset="8429"
+            endLine="181"
+            endColumn="181"
+            endOffset="8589"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;App Theme&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="207"
+            column="21"
+            startOffset="9634"
+            endLine="207"
+            endColumn="45"
+            endOffset="9658"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Follow System&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="218"
+            column="62"
+            startOffset="10170"
+            endLine="218"
+            endColumn="90"
+            endOffset="10198"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;☀️ Light&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="219"
+            column="62"
+            startOffset="10293"
+            endLine="219"
+            endColumn="85"
+            endOffset="10316"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;🌙 Dark&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="220"
+            column="62"
+            startOffset="10411"
+            endLine="220"
+            endColumn="84"
+            endOffset="10433"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;🕶️ AMOLED (Pure Black)&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="221"
+            column="62"
+            startOffset="10528"
+            endLine="221"
+            endColumn="100"
+            endOffset="10566"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;This week&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="29"
+            column="17"
+            startOffset="1066"
+            endLine="29"
+            endColumn="41"
+            endOffset="1090"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot; steps per day (avg)&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="83"
+            column="17"
+            startOffset="3316"
+            endLine="83"
+            endColumn="52"
+            endOffset="3351"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot; Steps&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="116"
+            column="17"
+            startOffset="4680"
+            endLine="116"
+            endColumn="38"
+            endOffset="4701"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot; Goal reached&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="124"
+            column="17"
+            startOffset="5166"
+            endLine="124"
+            endColumn="45"
+            endOffset="5194"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Log today&apos;s steps&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="147"
+            column="21"
+            startOffset="6124"
+            endLine="147"
+            endColumn="53"
+            endOffset="6156"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Enter steps&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="158"
+            column="21"
+            startOffset="6699"
+            endLine="158"
+            endColumn="47"
+            endOffset="6725"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;2,000&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="177"
+            column="25"
+            startOffset="7754"
+            endLine="177"
+            endColumn="45"
+            endOffset="7774"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;5,000&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="183"
+            column="25"
+            startOffset="8104"
+            endLine="183"
+            endColumn="45"
+            endOffset="8124"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;7,500&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="189"
+            column="25"
+            startOffset="8456"
+            endLine="189"
+            endColumn="45"
+            endOffset="8476"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;10,000&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="195"
+            column="25"
+            startOffset="8807"
+            endLine="195"
+            endColumn="46"
+            endOffset="8828"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Log Steps&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="202"
+            column="21"
+            startOffset="9148"
+            endLine="202"
+            endColumn="45"
+            endOffset="9172"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Steps&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="224"
+            column="25"
+            startOffset="10261"
+            endLine="224"
+            endColumn="45"
+            endOffset="10281"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Distance&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="243"
+            column="25"
+            startOffset="11509"
+            endLine="243"
+            endColumn="48"
+            endOffset="11532"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Burned&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="262"
+            column="25"
+            startOffset="12736"
+            endLine="262"
+            endColumn="46"
+            endOffset="12757"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_food_entry.xml"
+            line="23"
+            column="6"
+            startOffset="794"
+            endLine="23"
+            endColumn="15"
+            endOffset="803"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_food_entry.xml"
+            line="65"
+            column="11"
+            startOffset="2215"
+            endLine="65"
+            endColumn="34"
+            endOffset="2238"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_food_entry.xml"
+            line="68"
+            column="11"
+            startOffset="2411"
+            endLine="68"
+            endColumn="34"
+            endOffset="2434"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_food_entry.xml"
+            line="71"
+            column="11"
+            startOffset="2605"
+            endLine="71"
+            endColumn="34"
+            endOffset="2628"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;01&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_history.xml"
+            line="36"
+            column="21"
+            startOffset="1416"
+            endLine="36"
+            endColumn="38"
+            endOffset="1433"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Jan&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_history.xml"
+            line="44"
+            column="21"
+            startOffset="1802"
+            endLine="44"
+            endColumn="39"
+            endOffset="1820"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_history.xml"
+            line="45"
+            column="21"
+            startOffset="1841"
+            endLine="45"
+            endColumn="44"
+            endOffset="1864"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0 steps&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_history.xml"
+            line="62"
+            column="17"
+            startOffset="2476"
+            endLine="62"
+            endColumn="39"
+            endOffset="2498"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;0.00 km · 0 kcal&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_history.xml"
+            line="71"
+            column="17"
+            startOffset="2826"
+            endLine="71"
+            endColumn="48"
+            endOffset="2857"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Goal ✓&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_history.xml"
+            line="82"
+            column="13"
+            startOffset="3254"
+            endLine="82"
+            endColumn="34"
+            endOffset="3275"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Home&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/menu/bottom_nav_menu.xml"
+            line="5"
+            column="9"
+            startOffset="200"
+            endLine="5"
+            endColumn="29"
+            endOffset="220"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Scan&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/menu/bottom_nav_menu.xml"
+            line="8"
+            column="9"
+            startOffset="325"
+            endLine="8"
+            endColumn="29"
+            endOffset="345"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Steps&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/menu/bottom_nav_menu.xml"
+            line="11"
+            column="9"
+            startOffset="441"
+            endLine="11"
+            endColumn="30"
+            endOffset="462"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;History&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/menu/bottom_nav_menu.xml"
+            line="14"
+            column="9"
+            startOffset="562"
+            endLine="14"
+            endColumn="32"
+            endOffset="585"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;More&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/menu/bottom_nav_menu.xml"
+            line="17"
+            column="9"
+            startOffset="679"
+            endLine="17"
+            endColumn="29"
+            endOffset="699"/>
+    </incident>
+
+    <incident
+        id="ObsoleteSdkInt"
+        severity="warning"
+        message="This folder configuration (`v26`) is unnecessary; `minSdkVersion` is 26. Merge all the resources in this folder into `mipmap-anydpi`.">
+        <fix-data file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26" folderName="mipmap-anydpi" requiresApi="26"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/mipmap-anydpi-v26"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="45"
+            column="42"
+            startOffset="1561"
+            endLine="45"
+            endColumn="51"
+            endOffset="1570"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="46"
+            column="45"
+            startOffset="1642"
+            endLine="46"
+            endColumn="52"
+            endOffset="1649"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="47"
+            column="44"
+            startOffset="1727"
+            endLine="47"
+            endColumn="92"
+            endOffset="1775"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="47"
+            column="86"
+            startOffset="1769"
+            endLine="47"
+            endColumn="91"
+            endOffset="1774"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="51"
+            column="42"
+            startOffset="1898"
+            endLine="51"
+            endColumn="56"
+            endOffset="1912"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="51"
+            column="50"
+            startOffset="1906"
+            endLine="51"
+            endColumn="55"
+            endOffset="1911"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="56"
+            column="32"
+            startOffset="2125"
+            endLine="56"
+            endColumn="41"
+            endOffset="2134"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="57"
+            column="32"
+            startOffset="2166"
+            endLine="57"
+            endColumn="41"
+            endOffset="2175"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="58"
+            column="32"
+            startOffset="2207"
+            endLine="58"
+            endColumn="41"
+            endOffset="2216"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="62"
+            column="38"
+            startOffset="2334"
+            endLine="62"
+            endColumn="80"
+            endOffset="2376"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="62"
+            column="74"
+            startOffset="2370"
+            endLine="62"
+            endColumn="79"
+            endOffset="2375"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="63"
+            column="40"
+            startOffset="2416"
+            endLine="63"
+            endColumn="79"
+            endOffset="2455"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="63"
+            column="73"
+            startOffset="2449"
+            endLine="63"
+            endColumn="78"
+            endOffset="2454"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="67"
+            column="42"
+            startOffset="2629"
+            endLine="67"
+            endColumn="56"
+            endOffset="2643"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
+            line="67"
+            column="48"
+            startOffset="2635"
+            endLine="67"
+            endColumn="55"
+            endOffset="2642"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/FoodEntryAdapter.kt"
+            line="26"
+            column="30"
+            startOffset="927"
+            endLine="26"
+            endColumn="58"
+            endOffset="955"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/FoodEntryAdapter.kt"
+            line="27"
+            column="31"
+            startOffset="986"
+            endLine="27"
+            endColumn="59"
+            endOffset="1014"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/FoodEntryAdapter.kt"
+            line="27"
+            column="53"
+            startOffset="1008"
+            endLine="27"
+            endColumn="58"
+            endOffset="1013"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/FoodEntryAdapter.kt"
+            line="28"
+            column="34"
+            startOffset="1048"
+            endLine="28"
+            endColumn="66"
+            endOffset="1080"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/FoodEntryAdapter.kt"
+            line="28"
+            column="40"
+            startOffset="1054"
+            endLine="28"
+            endColumn="44"
+            endOffset="1058"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/FoodEntryAdapter.kt"
+            line="29"
+            column="32"
+            startOffset="1112"
+            endLine="29"
+            endColumn="62"
+            endOffset="1142"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/FoodEntryAdapter.kt"
+            line="29"
+            column="38"
+            startOffset="1118"
+            endLine="29"
+            endColumn="42"
+            endOffset="1122"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/FoodEntryAdapter.kt"
+            line="30"
+            column="30"
+            startOffset="1172"
+            endLine="30"
+            endColumn="58"
+            endOffset="1200"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/FoodEntryAdapter.kt"
+            line="30"
+            column="36"
+            startOffset="1178"
+            endLine="30"
+            endColumn="40"
+            endOffset="1182"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/HistoryAdapter.kt"
+            line="28"
+            column="31"
+            startOffset="1146"
+            endLine="28"
+            endColumn="40"
+            endOffset="1155"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/HistoryAdapter.kt"
+            line="29"
+            column="30"
+            startOffset="1206"
+            endLine="29"
+            endColumn="47"
+            endOffset="1223"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/HistoryAdapter.kt"
+            line="32"
+            column="36"
+            startOffset="1420"
+            endLine="32"
+            endColumn="42"
+            endOffset="1426"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/HistoryFragment.kt"
+            line="109"
+            column="34"
+            startOffset="4009"
+            endLine="109"
+            endColumn="67"
+            endOffset="4042"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/HistoryFragment.kt"
+            line="109"
+            column="61"
+            startOffset="4036"
+            endLine="109"
+            endColumn="66"
+            endOffset="4041"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/HistoryFragment.kt"
+            line="110"
+            column="37"
+            startOffset="4079"
+            endLine="110"
+            endColumn="67"
+            endOffset="4109"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/HistoryFragment.kt"
+            line="111"
+            column="35"
+            startOffset="4144"
+            endLine="111"
+            endColumn="63"
+            endOffset="4172"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/history/HistoryFragment.kt"
+            line="112"
+            column="33"
+            startOffset="4205"
+            endLine="112"
+            endColumn="59"
+            endOffset="4231"/>
+    </incident>
+
+    <incident
+        id="UnsafeOptInUsageError"
+        severity="error"
+        message="This declaration is opt-in and its usage should be marked with `@androidx.camera.core.ExperimentalGetImage` or `@OptIn(markerClass = androidx.camera.core.ExperimentalGetImage.class)`">
+        <fix-alternatives>
+            <annotate
+                description="Add &apos;@androidx.annotation.OptIn(androidx.camera.core.ExperimentalGetImage::class)&apos; annotation to &apos;analyzeBarcode&apos;"
+                source="@androidx.annotation.OptIn(androidx.camera.core.ExperimentalGetImage::class)"
+                replace="true">
+                <range
+                    file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/scanner/ScannerFragment.kt"
+                    startOffset="4151"
+                    endOffset="4980"/>
+            </annotate>
+            <annotate
+                description="Add &apos;@androidx.camera.core.ExperimentalGetImage&apos; annotation to &apos;analyzeBarcode&apos;"
+                source="@androidx.camera.core.ExperimentalGetImage"
+                replace="true">
+                <range
+                    file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/scanner/ScannerFragment.kt"
+                    startOffset="4151"
+                    endOffset="4980"/>
+            </annotate>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/scanner/ScannerFragment.kt"
+            line="111"
+            column="32"
+            startOffset="4275"
+            endLine="111"
+            endColumn="37"
+            endOffset="4280"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/scanner/ScannerFragment.kt"
+            line="140"
+            column="26"
+            startOffset="5523"
+            endLine="140"
+            endColumn="80"
+            endOffset="5577"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/scanner/ScannerFragment.kt"
+            line="148"
+            column="26"
+            startOffset="5813"
+            endLine="148"
+            endColumn="67"
+            endOffset="5854"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/steps/StepsFragment.kt"
+            line="171"
+            column="70"
+            startOffset="6500"
+            endLine="171"
+            endColumn="74"
+            endOffset="6504"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/steps/StepsFragment.kt"
+            line="172"
+            column="70"
+            startOffset="6578"
+            endLine="172"
+            endColumn="74"
+            endOffset="6582"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/steps/StepsFragment.kt"
+            line="173"
+            column="72"
+            startOffset="6658"
+            endLine="173"
+            endColumn="76"
+            endOffset="6662"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/steps/StepsFragment.kt"
+            line="174"
+            column="71"
+            startOffset="6737"
+            endLine="174"
+            endColumn="76"
+            endOffset="6742"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/steps/StepsFragment.kt"
+            line="185"
+            column="17"
+            startOffset="7185"
+            endLine="185"
+            endColumn="84"
+            endOffset="7252"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/steps/StepsFragment.kt"
+            line="185"
+            column="18"
+            startOffset="7186"
+            endLine="185"
+            endColumn="39"
+            endOffset="7207"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/steps/StepsFragment.kt"
+            line="185"
+            column="47"
+            startOffset="7215"
+            endLine="185"
+            endColumn="83"
+            endOffset="7251"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/steps/StepsFragment.kt"
+            line="190"
+            column="40"
+            startOffset="7450"
+            endLine="190"
+            endColumn="47"
+            endOffset="7457"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/steps/StepsFragment.kt"
+            line="191"
+            column="43"
+            startOffset="7530"
+            endLine="191"
+            endColumn="87"
+            endOffset="7574"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/steps/StepsFragment.kt"
+            line="191"
+            column="81"
+            startOffset="7568"
+            endLine="191"
+            endColumn="86"
+            endOffset="7573"/>
+    </incident>
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 35"
+            oldString="34"
+            replacement="35"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="16"
+            column="9"
+            startOffset="337"
+            endLine="16"
+            endColumn="21"
+            endOffset="349"/>
+    </incident>
+
+    <incident
+        id="KaptUsageInsteadOfKsp"
+        severity="warning"
+        message="This library supports using KSP instead of kapt, which greatly improves performance. Learn more: https://developer.android.com/studio/build/migrate-to-ksp">
+        <show-url
+            description="Learn about how to enable KSP and use the KSP processor for this dependency instead"
+            url="https://developer.android.com/studio/build/migrate-to-ksp"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="75"
+            column="5"
+            startOffset="1892"
+            endLine="75"
+            endColumn="45"
+            endOffset="1932"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.12.0 is available: 1.18.0">
+        <fix-replace
+            description="Change to 1.18.0"
+            family="Update versions"
+            oldString="1.12.0"
+            replacement="1.18.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="58"
+            column="20"
+            startOffset="1168"
+            endLine="58"
+            endColumn="51"
+            endOffset="1199"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.1">
+        <fix-replace
+            description="Change to 1.7.1"
+            family="Update versions"
+            oldString="1.6.1"
+            replacement="1.7.1"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="59"
+            column="20"
+            startOffset="1219"
+            endLine="59"
+            endColumn="56"
+            endOffset="1255"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.material:material than 1.12.0 is available: 1.13.0">
+        <fix-replace
+            description="Change to 1.13.0"
+            family="Update versions"
+            oldString="1.12.0"
+            replacement="1.13.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="60"
+            column="20"
+            startOffset="1275"
+            endLine="60"
+            endColumn="65"
+            endOffset="1320"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.constraintlayout:constraintlayout than 2.1.4 is available: 2.2.1">
+        <fix-replace
+            description="Change to 2.2.1"
+            family="Update versions"
+            oldString="2.1.4"
+            replacement="2.2.1"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="61"
+            column="20"
+            startOffset="1340"
+            endLine="61"
+            endColumn="70"
+            endOffset="1390"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.navigation:navigation-fragment-ktx than 2.7.7 is available: 2.9.7">
+        <fix-replace
+            description="Change to 2.9.7"
+            family="Update versions"
+            oldString="2.7.7"
+            replacement="2.9.7"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="64"
+            column="20"
+            startOffset="1429"
+            endLine="64"
+            endColumn="71"
+            endOffset="1480"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.navigation:navigation-ui-ktx than 2.7.7 is available: 2.9.7">
+        <fix-replace
+            description="Change to 2.9.7"
+            family="Update versions"
+            oldString="2.7.7"
+            replacement="2.9.7"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="65"
+            column="20"
+            startOffset="1500"
+            endLine="65"
+            endColumn="65"
+            endOffset="1545"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.7.0 is available: 2.10.0">
+        <fix-replace
+            description="Change to 2.10.0"
+            family="Update versions"
+            oldString="2.7.0"
+            replacement="2.10.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="68"
+            column="20"
+            startOffset="1583"
+            endLine="68"
+            endColumn="70"
+            endOffset="1633"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-livedata-ktx than 2.7.0 is available: 2.10.0">
+        <fix-replace
+            description="Change to 2.10.0"
+            family="Update versions"
+            oldString="2.7.0"
+            replacement="2.10.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="69"
+            column="20"
+            startOffset="1653"
+            endLine="69"
+            endColumn="69"
+            endOffset="1702"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.7.0 is available: 2.10.0">
+        <fix-replace
+            description="Change to 2.10.0"
+            family="Update versions"
+            oldString="2.7.0"
+            replacement="2.10.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="70"
+            column="20"
+            startOffset="1722"
+            endLine="70"
+            endColumn="68"
+            endOffset="1770"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.room:room-runtime than 2.6.1 is available: 2.8.4">
+        <fix-replace
+            description="Change to 2.8.4"
+            family="Update versions"
+            oldString="2.6.1"
+            replacement="2.8.4"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="73"
+            column="20"
+            startOffset="1803"
+            endLine="73"
+            endColumn="54"
+            endOffset="1837"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.room:room-ktx than 2.6.1 is available: 2.8.4">
+        <fix-replace
+            description="Change to 2.8.4"
+            family="Update versions"
+            oldString="2.6.1"
+            replacement="2.8.4"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="74"
+            column="20"
+            startOffset="1857"
+            endLine="74"
+            endColumn="50"
+            endOffset="1887"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.room:room-compiler than 2.6.1 is available: 2.8.4">
+        <fix-replace
+            description="Change to 2.8.4"
+            family="Update versions"
+            oldString="2.6.1"
+            replacement="2.8.4"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="75"
+            column="10"
+            startOffset="1897"
+            endLine="75"
+            endColumn="45"
+            endOffset="1932"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.squareup.retrofit2:retrofit than 2.9.0 is available: 2.11.0">
+        <fix-replace
+            description="Change to 2.11.0"
+            family="Update versions"
+            oldString="2.9.0"
+            replacement="2.11.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="78"
+            column="20"
+            startOffset="1971"
+            endLine="78"
+            endColumn="59"
+            endOffset="2010"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.squareup.retrofit2:converter-gson than 2.9.0 is available: 2.11.0">
+        <fix-replace
+            description="Change to 2.11.0"
+            family="Update versions"
+            oldString="2.9.0"
+            replacement="2.11.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="79"
+            column="20"
+            startOffset="2030"
+            endLine="79"
+            endColumn="65"
+            endOffset="2075"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.mlkit:barcode-scanning than 17.2.0 is available: 17.3.0">
+        <fix-replace
+            description="Change to 17.3.0"
+            family="Update versions"
+            oldString="17.2.0"
+            replacement="17.3.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="87"
+            column="20"
+            startOffset="2315"
+            endLine="87"
+            endColumn="62"
+            endOffset="2357"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.camera:camera-camera2 than 1.3.2 is available: 1.6.0">
+        <fix-replace
+            description="Change to 1.6.0"
+            family="Update versions"
+            oldString="1.3.2"
+            replacement="1.6.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="88"
+            column="20"
+            startOffset="2377"
+            endLine="88"
+            endColumn="58"
+            endOffset="2415"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.camera:camera-lifecycle than 1.3.2 is available: 1.6.0">
+        <fix-replace
+            description="Change to 1.6.0"
+            family="Update versions"
+            oldString="1.3.2"
+            replacement="1.6.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="89"
+            column="20"
+            startOffset="2435"
+            endLine="89"
+            endColumn="60"
+            endOffset="2475"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.camera:camera-view than 1.3.2 is available: 1.6.0">
+        <fix-replace
+            description="Change to 1.6.0"
+            family="Update versions"
+            oldString="1.3.2"
+            replacement="1.6.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="90"
+            column="20"
+            startOffset="2495"
+            endLine="90"
+            endColumn="55"
+            endOffset="2530"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.datastore:datastore-preferences than 1.0.0 is available: 1.2.1">
+        <fix-replace
+            description="Change to 1.2.1"
+            family="Update versions"
+            oldString="1.0.0"
+            replacement="1.2.1"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="93"
+            column="20"
+            startOffset="2568"
+            endLine="93"
+            endColumn="68"
+            endOffset="2616"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.7.3 is available: 1.8.1">
+        <fix-replace
+            description="Change to 1.8.1"
+            family="Update versions"
+            oldString="1.7.3"
+            replacement="1.8.1"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="96"
+            column="20"
+            startOffset="2655"
+            endLine="96"
+            endColumn="76"
+            endOffset="2711"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of io.coil-kt:coil than 2.6.0 is available: 2.7.0">
+        <fix-replace
+            description="Change to 2.7.0"
+            family="Update versions"
+            oldString="2.6.0"
+            replacement="2.7.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="99"
+            column="20"
+            startOffset="2753"
+            endLine="99"
+            endColumn="43"
+            endOffset="2776"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.ai.client.generativeai:generativeai than 0.4.0 is available: 0.9.0">
+        <fix-replace
+            description="Change to 0.9.0"
+            family="Update versions"
+            oldString="0.4.0"
+            replacement="0.9.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="102"
+            column="20"
+            startOffset="2807"
+            endLine="102"
+            endColumn="74"
+            endOffset="2861"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0">
+        <fix-replace
+            description="Change to 1.3.0"
+            family="Update versions"
+            oldString="1.1.5"
+            replacement="1.3.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="112"
+            column="31"
+            startOffset="3097"
+            endLine="112"
+            endColumn="62"
+            endOffset="3128"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0">
+        <fix-replace
+            description="Change to 3.7.0"
+            family="Update versions"
+            oldString="3.5.1"
+            replacement="3.7.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="113"
+            column="31"
+            startOffset="3159"
+            endLine="113"
+            endColumn="75"
+            endOffset="3203"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/Theme.GymForU`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="7"
+            column="5"
+            startOffset="296"
+            endLine="7"
+            endColumn="44"
+            endOffset="335"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/Theme.GymForU`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
+            line="7"
+            column="5"
+            startOffset="282"
+            endLine="7"
+            endColumn="44"
+            endOffset="321"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/Theme.GymForU`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_donations.xml"
+            line="7"
+            column="5"
+            startOffset="282"
+            endLine="7"
+            endColumn="44"
+            endOffset="321"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/Theme.GymForU`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_history.xml"
+            line="7"
+            column="5"
+            startOffset="296"
+            endLine="7"
+            endColumn="44"
+            endOffset="335"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/Theme.GymForU`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_more.xml"
+            line="8"
+            column="5"
+            startOffset="315"
+            endLine="8"
+            endColumn="44"
+            endOffset="354"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@android:color/black` with a theme that also paints a background (inferred theme is `@style/Theme.GymForU`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_scanner.xml"
+            line="7"
+            column="5"
+            startOffset="294"
+            endLine="7"
+            endColumn="46"
+            endOffset="335"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/Theme.GymForU`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_settings.xml"
+            line="7"
+            column="5"
+            startOffset="282"
+            endLine="7"
+            endColumn="44"
+            endOffset="321"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `?attr/colorSurface` with a theme that also paints a background (inferred theme is `@style/Theme.GymForU`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_steps.xml"
+            line="7"
+            column="5"
+            startOffset="282"
+            endLine="7"
+            endColumn="44"
+            endOffset="321"/>
+    </incident>
+
+    <incident
+        id="IconLocation"
+        severity="warning"
+        message="Found bitmap drawable `res/drawable/payment_scanner.jpg` in densityless folder">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/drawable/payment_scanner.jpg"/>
+    </incident>
+
+    <incident
+        id="IconLocation"
+        severity="warning"
+        message="Found bitmap drawable `res/drawable/logo_gymforu.jpg` in densityless folder">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/drawable/logo_gymforu.jpg"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/drawable/logo_gymforu.jpg"/>
+    </incident>
+
+</incidents>
