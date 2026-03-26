@@ -20,10 +20,13 @@ class GeminiRepository @Inject constructor(
     @ApplicationContext private val context: Context
 ) {
     private val visionPrompt = """
-        Analyze this food image. Return ONLY a JSON object with these fields:
+        Step 1: Determine if the image contains REAL_FOOD, a photo of a SCREEN showing food, or NOT_FOOD.
+        Step 2: If REAL_FOOD, return ONLY a JSON object with these fields:
         "name" (string), "calories" (double per serving), "protein" (double), 
         "carbs" (double), "fat" (double), "servingGrams" (double).
         Example: {"name": "Apple", "calories": 95, "protein": 0.5, "carbs": 25, "fat": 0.3, "servingGrams": 182}
+        If SCREEN, return exactly: {"error": "Please scan real food, not a screen."}
+        If NOT_FOOD, return exactly: {"error": "No food detected in image."}
         Do not include markdown or other text.
     """.trimIndent()
 
@@ -64,6 +67,9 @@ class GeminiRepository @Inject constructor(
         // Remove markdown formatting if present
         val cleanJson = jsonStr.replace("```json", "").replace("```", "").trim()
         val json = JSONObject(cleanJson)
+        if (json.has("error")) {
+            throw Exception(json.getString("error"))
+        }
         return FoodResult(
             name = json.optString("name", "Unknown Food"),
             calories = json.optDouble("calories", 0.0),

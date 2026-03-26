@@ -1,5 +1,5 @@
 package com.gymforu.app.ui.dashboard
-
+ 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.asLiveData
 import androidx.lifecycle.map
@@ -8,23 +8,23 @@ import com.gymforu.app.data.repository.FoodRepository
 import com.gymforu.app.data.repository.StepsRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.map
 import java.time.DayOfWeek
 import java.time.LocalDate
 import java.time.temporal.TemporalAdjusters
 import javax.inject.Inject
-
+ 
 @HiltViewModel
 class DashboardViewModel @Inject constructor(
     private val repo: StepsRepository,
     private val foodRepo: FoodRepository,
     private val userPrefs: UserPreferences
 ) : ViewModel() {
-
+ 
     // Today's entries
     val todaySteps = repo.getForDate(LocalDate.now().toString()).asLiveData()
     val todayFood = foodRepo.getEntriesForDate(LocalDate.now().toString()).asLiveData()
-
-    val todayIntake = todayFood.map { list -> list.sumOf { it.calories }.toInt() }
+ 
     val todayMacros = todayFood.map { list ->
         Triple(
             list.sumOf { it.protein }.toInt(),
@@ -32,16 +32,40 @@ class DashboardViewModel @Inject constructor(
             list.sumOf { it.fat }.toInt()
         )
     }
-
+ 
     private val userStatsFlow = combine(
-        userPrefs.weightKg,
-        userPrefs.age,
-        userPrefs.heightCm,
-        userPrefs.gender
-    ) { weight, age, height, gender ->
-        UserStats(weight, age, height, gender)
+        combine(userPrefs.weightKg, userPrefs.age, userPrefs.heightCm, userPrefs.gender) { w, a, h, g ->
+            UserStatsPartial(w, a, h, g)
+        },
+        combine(userPrefs.activityLevel, userPrefs.goal) { act, gl -> Pair(act, gl) }
+    ) { p, actGoal ->
+        UserStats(p.weight, p.age, p.height, p.gender, actGoal.first, actGoal.second)
     }
 
+    // New state to provide intake vs target
+    val todayProgress = combine(
+        foodRepo.getEntriesForDate(LocalDate.now().toString()).map { list -> list.sumOf { it.calories }.toInt() },
+        userStatsFlow.map { stats ->
+            val bmr = (10.0 * stats.weight) + (6.25 * stats.height.toDouble()) - (5.0 * stats.age.toDouble()) + (if (stats.gender == "male") 5.0 else -161.0)
+            val multiplier = when (stats.activity) {
+                "Lightly Active" -> 1.375
+                "Moderately Active" -> 1.55
+                "Very Active" -> 1.725
+                "Extra Active" -> 1.9
+                else -> 1.2
+            }
+            val tdee = bmr * multiplier
+            val target = when (stats.goal) {
+                "Lose" -> tdee - 500
+                "Bulk" -> tdee + 300
+                else -> tdee
+            }
+            target.toInt()
+        }
+    ) { intake, target ->
+        Pair(intake, target)
+    }.asLiveData()
+ 
     // Weekly stats with accurate personalized BMR calculations
     val weeklyStats = combine(
         repo.getAllByDateDesc(),
@@ -56,16 +80,23 @@ class DashboardViewModel @Inject constructor(
         
         // Mifflin-St Jeor BMR formula
         val bmr = (10.0 * userStats.weight) + (6.25 * userStats.height.toDouble()) - (5.0 * userStats.age.toDouble()) + (if (userStats.gender == "male") 5.0 else -161.0)
-        val tdee = bmr * 1.2
+        
+        val multiplier = when (userStats.activity) {
+            "Lightly Active" -> 1.375
+            "Moderately Active" -> 1.55
+            "Very Active" -> 1.725
+            "Extra Active" -> 1.9
+            else -> 1.2
+        }
+        val tdee = bmr * multiplier
         val weeklyTDEE = tdee * 7
         
         // Use 7 days for estimate to show week-long projection
-        val weeklyIntakeEstimate = totalIntake
-        val weeklyStepsBurnEstimate = totalBurnedFromSteps
-        val weeklyExpenditureEstimate = weeklyTDEE + weeklyStepsBurnEstimate
+        val weeklyExpenditureEstimate = weeklyTDEE + totalBurnedFromSteps
+        val deficit = weeklyExpenditureEstimate - totalIntake
         
-        val deficit = weeklyExpenditureEstimate - weeklyIntakeEstimate
-        val weightDeltaKg = if (totalIntake > 0) deficit / 7700.0 else 0.0
+        // If no intake logged, don't show an unrealistic estimated delta
+        val weightDeltaKg = if (totalIntake > 0) deficit / 7700.0 else null
         
         WeeklyStats(
             avgDailyCalsBurned = totalBurnedFromSteps / 7.0, // simplified for week view
@@ -76,18 +107,27 @@ class DashboardViewModel @Inject constructor(
         )
     }.asLiveData()
 }
-
-data class UserStats(
+ 
+data class UserStatsPartial(
     val weight: Double,
     val age: Int,
     val height: Int,
     val gender: String
 )
 
+data class UserStats(
+    val weight: Double,
+    val age: Int,
+    val height: Int,
+    val gender: String,
+    val activity: String,
+    val goal: String
+)
+ 
 data class WeeklyStats(
     val avgDailyCalsBurned: Double,
     val totalCalsBurned: Double,
-    val estimatedWeightDeltaKg: Double,
+    val estimatedWeightDeltaKg: Double?,
     val bmr: Double,
     val tdee: Double
 )

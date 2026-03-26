@@ -158,9 +158,9 @@
 /home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_history.xml:52: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
       <LinearLayout android:layout_width="match_parent"
        ~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:58: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
-                <LinearLayout
-                 ~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:42: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+        <LinearLayout android:layout_width="match_parent"
+         ~~~~~~~~~~~~
 
    Explanation for issues of type "DisableBaselineAlignment":
    When a LinearLayout is used to distribute the space proportionally between
@@ -366,51 +366,72 @@
 
    https://developer.android.com/guide/topics/ui/accessibility/apps#special-cases
 
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:45: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:106: Warning: Missing accessibility label: provide either a view with an android:labelFor that references this view or provide an android:hint [LabelFor]
+          <AutoCompleteTextView android:id="@+id/acv_activity"
+           ~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "LabelFor":
+   Editable text fields should provide an android:hint or, provided your
+   minSdkVersion is at least 17, they may be referenced by a view with a
+   android:labelFor attribute.
+
+   When using android:labelFor, be sure to provide an android:text or an
+   android:contentDescription.
+
+   If your view is labeled but by a label in a different layout which includes
+   this one, just suppress this warning from lint.
+
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:44: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
             binding.tvStepsToday.text = "%,d steps".format(entry?.steps ?: 0)
                                          ~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:46: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:45: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
             binding.tvDistanceToday.text = "%.2f km".format(entry?.distanceKm ?: 0.0)
                                             ~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:47: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:46: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
             binding.tvCaloriesToday.text = "${(entry?.caloriesBurned ?: 0.0).toInt()} kcal"
                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:47: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:46: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
             binding.tvCaloriesToday.text = "${(entry?.caloriesBurned ?: 0.0).toInt()} kcal"
                                                                                      ~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:51: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
-            binding.tvIntakeToday.text = "$intake kcal"
-                                         ~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:51: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
-            binding.tvIntakeToday.text = "$intake kcal"
-                                                 ~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:56: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:50: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvIntakeToday.text = "$intake / $target kcal"
+                                         ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:50: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvIntakeToday.text = "$intake / $target kcal"
+                                                           ~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:73: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
             binding.tvP.text = "P ${p}g"
                                ~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:57: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:74: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
             binding.tvC.text = "C ${c}g"
                                ~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:58: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:75: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
             binding.tvF.text = "F ${f}g"
                                ~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:62: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:79: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
             binding.tvAvgCals.text = "${stats.avgDailyCalsBurned.toInt()} kcal"
                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:62: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:79: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
             binding.tvAvgCals.text = "${stats.avgDailyCalsBurned.toInt()} kcal"
                                                                          ~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:63: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:80: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
             binding.tvTotalCals.text = "${stats.totalCalsBurned.toInt()} kcal"
                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:63: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:80: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
             binding.tvTotalCals.text = "${stats.totalCalsBurned.toInt()} kcal"
                                                                         ~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:67: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
-            binding.tvWeightDelta.text = "$sign%.2f kg".format(abs(delta))
-                                         ~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:67: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
-            binding.tvWeightDelta.text = "$sign%.2f kg".format(abs(delta))
-                                               ~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:84: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.tvWeightDelta.text = "-- kg"
+                                              ~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:85: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.tvWeightLabel.text = "Log food to see estimate"
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:88: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.tvWeightDelta.text = "$sign%.2f kg".format(abs(delta))
+                                             ~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt:88: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.tvWeightDelta.text = "$sign%.2f kg".format(abs(delta))
+                                                   ~~~~~~~
 /home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt:26: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
             tvServing.text = "${e.servingGrams.toInt()}g"
                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -468,6 +489,30 @@
 /home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/scanner/ScannerFragment.kt:148: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
         b.tvHint.text = "Point your camera at a barcode or QR code"
                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt:133: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.tvDailyTarget.text = "${stats.targetCals.toInt()} kcal"
+                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt:133: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.tvDailyTarget.text = "${stats.targetCals.toInt()} kcal"
+                                                                         ~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt:134: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.tvBmrLine.text = "BMR: ${stats.bmr.toInt()} kcal / day"
+                                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt:134: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.tvBmrLine.text = "BMR: ${stats.bmr.toInt()} kcal / day"
+                                          ~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt:134: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.tvBmrLine.text = "BMR: ${stats.bmr.toInt()} kcal / day"
+                                                                   ~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt:135: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.tvTdeeLine.text = "TDEE: ${stats.tdee.toInt()} kcal / day"
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt:135: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.tvTdeeLine.text = "TDEE: ${stats.tdee.toInt()} kcal / day"
+                                           ~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt:135: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.tvTdeeLine.text = "TDEE: ${stats.tdee.toInt()} kcal / day"
+                                                                      ~~~~~~~~~~~
 /home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt:171: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
         binding.chip2k.setOnClickListener { binding.etSteps.setText("2000") }
                                                                      ~~~~
@@ -674,63 +719,102 @@
 /home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_scanner.xml:77: Warning: Hardcoded string "AI Photo", should use @string resource [HardcodedText]
                     android:text="AI Photo"
                     ~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:19: Warning: Hardcoded string "Settings", should use @string resource [HardcodedText]
-            android:text="Settings"
-            ~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:44: Warning: Hardcoded string "User Profile", should use @string resource [HardcodedText]
-                    android:text="User Profile"
-                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:53: Warning: Hardcoded string "Required for accurate weight loss estimation", should use @string resource [HardcodedText]
-                    android:text="Required for accurate weight loss estimation"
-                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:70: Warning: Hardcoded string "Age", should use @string resource [HardcodedText]
-                        android:hint="Age"
-                        ~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:83: Warning: Hardcoded string "Height (cm)", should use @string resource [HardcodedText]
-                        android:hint="Height (cm)"
-                        ~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:96: Warning: Hardcoded string "Gender", should use @string resource [HardcodedText]
-                    android:text="Gender"
-                    ~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:106: Warning: Hardcoded string "Male", should use @string resource [HardcodedText]
-                    <RadioButton android:id="@+id/rb_male" android:text="Male" android:layout_marginEnd="16dp" />
-                                                           ~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:107: Warning: Hardcoded string "Female", should use @string resource [HardcodedText]
-                    <RadioButton android:id="@+id/rb_female" android:text="Female" />
-                                                             ~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:116: Warning: Hardcoded string "Save Profile", should use @string resource [HardcodedText]
-                    android:text="Save Profile"
-                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:140: Warning: Hardcoded string "AI Food Logging (Gemini)", should use @string resource [HardcodedText]
-                    android:text="AI Food Logging (Gemini)"
-                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:149: Warning: Hardcoded string "Log food by description using Gemini AI. Bring your own API key to use this feature.", should use @string resource [HardcodedText]
-                    android:text="Log food by description using Gemini AI. Bring your own API key to use this feature."
-                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:158: Warning: Hardcoded string "Gemini API Key", should use @string resource [HardcodedText]
-                    android:hint="Gemini API Key"
-                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:175: Warning: Hardcoded string "Save API Key", should use @string resource [HardcodedText]
-                    android:text="Save API Key"
-                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:181: Warning: Hardcoded string "Get your free Gemini API key from Google AI Studio (aistudio.google.com). Your key is stored securely on your device and is never shared with us.", should use @string resource [HardcodedText]
-                    android:text="Get your free Gemini API key from Google AI Studio (aistudio.google.com). Your key is stored securely on your device and is never shared with us."
-                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:207: Warning: Hardcoded string "App Theme", should use @string resource [HardcodedText]
-                    android:text="App Theme"
-                    ~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:218: Warning: Hardcoded string "Follow System", should use @string resource [HardcodedText]
-                    <RadioButton android:id="@+id/rb_system" android:text="Follow System" android:paddingVertical="8dp" />
-                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:219: Warning: Hardcoded string "☀️ Light", should use @string resource [HardcodedText]
-                    <RadioButton android:id="@+id/rb_light"  android:text="☀️ Light" android:paddingVertical="8dp" />
-                                                             ~~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:220: Warning: Hardcoded string "🌙 Dark", should use @string resource [HardcodedText]
-                    <RadioButton android:id="@+id/rb_dark"   android:text="🌙 Dark" android:paddingVertical="8dp" />
-                                                             ~~~~~~~~~~~~~~~~~~~~~~
-/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:221: Warning: Hardcoded string "🕶️ AMOLED (Pure Black)", should use @string resource [HardcodedText]
-                    <RadioButton android:id="@+id/rb_amoled" android:text="🕶️ AMOLED (Pure Black)" android:paddingVertical="8dp" />
-                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:16: Warning: Hardcoded string "Settings", should use @string resource [HardcodedText]
+        android:text="Settings"
+        ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:32: Warning: Hardcoded string "User Profile", should use @string resource [HardcodedText]
+            android:text="User Profile"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:37: Warning: Hardcoded string "Required for accurate calorie target calculation", should use @string resource [HardcodedText]
+            android:text="Required for accurate calorie target calculation"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:51: Warning: Hardcoded string "Age", should use @string resource [HardcodedText]
+              android:hint="Age">
+              ~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:63: Warning: Hardcoded string "Height (cm)", should use @string resource [HardcodedText]
+              android:hint="Height (cm)">
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:76: Warning: Hardcoded string "Weight (kg)", should use @string resource [HardcodedText]
+            android:hint="Weight (kg)"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:86: Warning: Hardcoded string "Gender", should use @string resource [HardcodedText]
+            android:text="Gender" android:textSize="14sp"
+            ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:93: Warning: Hardcoded string "Male", should use @string resource [HardcodedText]
+              android:text="Male" android:layout_marginEnd="24dp" />
+              ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:96: Warning: Hardcoded string "Female", should use @string resource [HardcodedText]
+              android:text="Female" />
+              ~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:104: Warning: Hardcoded string "Activity Level", should use @string resource [HardcodedText]
+            android:hint="Activity Level"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:113: Warning: Hardcoded string "Goal", should use @string resource [HardcodedText]
+            android:text="Goal" android:textSize="14sp" android:textStyle="bold"
+            ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:134: Warning: Hardcoded string "📉", should use @string resource [HardcodedText]
+                  android:text="📉" android:textSize="24sp" android:layout_marginBottom="4dp" />
+                  ~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:136: Warning: Hardcoded string "Lose", should use @string resource [HardcodedText]
+                  android:text="Lose" android:textSize="13sp" android:textStyle="bold"
+                  ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:139: Warning: Hardcoded string "-500 kcal", should use @string resource [HardcodedText]
+                  android:text="-500 kcal" android:textSize="11sp"
+                  ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:157: Warning: Hardcoded string "⚖️", should use @string resource [HardcodedText]
+                  android:text="⚖️" android:textSize="24sp" android:layout_marginBottom="4dp" />
+                  ~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:159: Warning: Hardcoded string "Maintain", should use @string resource [HardcodedText]
+                  android:text="Maintain" android:textSize="13sp" android:textStyle="bold"
+                  ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:162: Warning: Hardcoded string "TDEE", should use @string resource [HardcodedText]
+                  android:text="TDEE" android:textSize="11sp"
+                  ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:180: Warning: Hardcoded string "📈", should use @string resource [HardcodedText]
+                  android:text="📈" android:textSize="24sp" android:layout_marginBottom="4dp" />
+                  ~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:182: Warning: Hardcoded string "Bulk", should use @string resource [HardcodedText]
+                  android:text="Bulk" android:textSize="13sp" android:textStyle="bold"
+                  ~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:185: Warning: Hardcoded string "+300 kcal", should use @string resource [HardcodedText]
+                  android:text="+300 kcal" android:textSize="11sp"
+                  ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:196: Warning: Hardcoded string "Save Profile", should use @string resource [HardcodedText]
+            android:text="Save Profile"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:219: Warning: Hardcoded string "Your daily calorie target", should use @string resource [HardcodedText]
+                    android:text="Your daily calorie target"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:264: Warning: Hardcoded string "AI Food Logging (Gemini)", should use @string resource [HardcodedText]
+            android:text="AI Food Logging (Gemini)"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:268: Warning: Hardcoded string "Log food by description using Gemini AI. Bring your own API key to use this feature.", should use @string resource [HardcodedText]
+            android:text="Log food by description using Gemini AI. Bring your own API key to use this feature."
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:276: Warning: Hardcoded string "Gemini API Key", should use @string resource [HardcodedText]
+            android:hint="Gemini API Key"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:289: Warning: Hardcoded string "Save API Key", should use @string resource [HardcodedText]
+            android:text="Save API Key" android:textAllCaps="false"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:293: Warning: Hardcoded string "Get your free Gemini API key from Google AI Studio (aistudio.google.com). Your key is stored securely on your device and is never shared with us.", should use @string resource [HardcodedText]
+            android:text="Get your free Gemini API key from Google AI Studio (aistudio.google.com). Your key is stored securely on your device and is never shared with us."
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:310: Warning: Hardcoded string "App Theme", should use @string resource [HardcodedText]
+            android:text="App Theme" android:textSize="18sp" android:textStyle="bold"
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:318: Warning: Hardcoded string "Follow System", should use @string resource [HardcodedText]
+              android:text="Follow System" android:layout_marginBottom="4dp" />
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:321: Warning: Hardcoded string "☀️  Light", should use @string resource [HardcodedText]
+              android:text="☀️  Light" android:layout_marginBottom="4dp" />
+              ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:324: Warning: Hardcoded string "🌙  Dark", should use @string resource [HardcodedText]
+              android:text="🌙  Dark" android:layout_marginBottom="4dp" />
+              ~~~~~~~~~~~~~~~~~~~~~~~
+/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_settings.xml:327: Warning: Hardcoded string "🕶️  AMOLED (Pure Black)", should use @string resource [HardcodedText]
+              android:text="🕶️  AMOLED (Pure Black)" android:layout_marginBottom="4dp" />
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 /home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_steps.xml:29: Warning: Hardcoded string "This week", should use @string resource [HardcodedText]
                 android:text="This week"
                 ~~~~~~~~~~~~~~~~~~~~~~~~
@@ -803,4 +887,4 @@
    There are quickfixes to automatically extract this hardcoded string into a
    resource lookup.
 
-1 errors, 207 warnings
+1 errors, 231 warnings

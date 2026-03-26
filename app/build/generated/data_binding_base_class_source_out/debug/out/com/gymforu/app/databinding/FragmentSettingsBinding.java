@@ -4,14 +4,17 @@ package com.gymforu.app.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.AutoCompleteTextView;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.widget.NestedScrollView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.google.android.material.button.MaterialButton;
+import com.google.android.material.card.MaterialCardView;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 import com.gymforu.app.R;
@@ -24,19 +27,37 @@ public final class FragmentSettingsBinding implements ViewBinding {
   private final NestedScrollView rootView;
 
   @NonNull
-  public final MaterialButton btnSaveKey;
+  public final AutoCompleteTextView acvActivity;
+
+  @NonNull
+  public final MaterialButton btnSaveApiKey;
 
   @NonNull
   public final MaterialButton btnSaveProfile;
 
   @NonNull
+  public final MaterialCardView cardGoalBulk;
+
+  @NonNull
+  public final MaterialCardView cardGoalDeficit;
+
+  @NonNull
+  public final MaterialCardView cardGoalMaintain;
+
+  @NonNull
+  public final MaterialCardView cardTargetResult;
+
+  @NonNull
   public final TextInputEditText etAge;
 
   @NonNull
-  public final TextInputEditText etGeminiKey;
+  public final TextInputEditText etApiKey;
 
   @NonNull
   public final TextInputEditText etHeight;
+
+  @NonNull
+  public final TextInputEditText etWeight;
 
   @NonNull
   public final RadioButton rbAmoled;
@@ -63,21 +84,61 @@ public final class FragmentSettingsBinding implements ViewBinding {
   public final RadioGroup rgTheme;
 
   @NonNull
-  public final TextInputLayout tilGeminiKey;
+  public final TextInputLayout tilActivity;
+
+  @NonNull
+  public final TextInputLayout tilAge;
+
+  @NonNull
+  public final TextInputLayout tilApiKey;
+
+  @NonNull
+  public final TextInputLayout tilHeight;
+
+  @NonNull
+  public final TextInputLayout tilWeight;
+
+  @NonNull
+  public final TextView tvBmrLine;
+
+  @NonNull
+  public final TextView tvDailyTarget;
+
+  @NonNull
+  public final TextView tvGoalBadge;
+
+  @NonNull
+  public final TextView tvTdeeLine;
+
+  @NonNull
+  public final TextView tvWeeklyEst;
 
   private FragmentSettingsBinding(@NonNull NestedScrollView rootView,
-      @NonNull MaterialButton btnSaveKey, @NonNull MaterialButton btnSaveProfile,
-      @NonNull TextInputEditText etAge, @NonNull TextInputEditText etGeminiKey,
-      @NonNull TextInputEditText etHeight, @NonNull RadioButton rbAmoled,
+      @NonNull AutoCompleteTextView acvActivity, @NonNull MaterialButton btnSaveApiKey,
+      @NonNull MaterialButton btnSaveProfile, @NonNull MaterialCardView cardGoalBulk,
+      @NonNull MaterialCardView cardGoalDeficit, @NonNull MaterialCardView cardGoalMaintain,
+      @NonNull MaterialCardView cardTargetResult, @NonNull TextInputEditText etAge,
+      @NonNull TextInputEditText etApiKey, @NonNull TextInputEditText etHeight,
+      @NonNull TextInputEditText etWeight, @NonNull RadioButton rbAmoled,
       @NonNull RadioButton rbDark, @NonNull RadioButton rbFemale, @NonNull RadioButton rbLight,
       @NonNull RadioButton rbMale, @NonNull RadioButton rbSystem, @NonNull RadioGroup rgGender,
-      @NonNull RadioGroup rgTheme, @NonNull TextInputLayout tilGeminiKey) {
+      @NonNull RadioGroup rgTheme, @NonNull TextInputLayout tilActivity,
+      @NonNull TextInputLayout tilAge, @NonNull TextInputLayout tilApiKey,
+      @NonNull TextInputLayout tilHeight, @NonNull TextInputLayout tilWeight,
+      @NonNull TextView tvBmrLine, @NonNull TextView tvDailyTarget, @NonNull TextView tvGoalBadge,
+      @NonNull TextView tvTdeeLine, @NonNull TextView tvWeeklyEst) {
     this.rootView = rootView;
-    this.btnSaveKey = btnSaveKey;
+    this.acvActivity = acvActivity;
+    this.btnSaveApiKey = btnSaveApiKey;
     this.btnSaveProfile = btnSaveProfile;
+    this.cardGoalBulk = cardGoalBulk;
+    this.cardGoalDeficit = cardGoalDeficit;
+    this.cardGoalMaintain = cardGoalMaintain;
+    this.cardTargetResult = cardTargetResult;
     this.etAge = etAge;
-    this.etGeminiKey = etGeminiKey;
+    this.etApiKey = etApiKey;
     this.etHeight = etHeight;
+    this.etWeight = etWeight;
     this.rbAmoled = rbAmoled;
     this.rbDark = rbDark;
     this.rbFemale = rbFemale;
@@ -86,7 +147,16 @@ public final class FragmentSettingsBinding implements ViewBinding {
     this.rbSystem = rbSystem;
     this.rgGender = rgGender;
     this.rgTheme = rgTheme;
-    this.tilGeminiKey = tilGeminiKey;
+    this.tilActivity = tilActivity;
+    this.tilAge = tilAge;
+    this.tilApiKey = tilApiKey;
+    this.tilHeight = tilHeight;
+    this.tilWeight = tilWeight;
+    this.tvBmrLine = tvBmrLine;
+    this.tvDailyTarget = tvDailyTarget;
+    this.tvGoalBadge = tvGoalBadge;
+    this.tvTdeeLine = tvTdeeLine;
+    this.tvWeeklyEst = tvWeeklyEst;
   }
 
   @Override
@@ -116,9 +186,15 @@ public final class FragmentSettingsBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.btn_save_key;
-      MaterialButton btnSaveKey = ViewBindings.findChildViewById(rootView, id);
-      if (btnSaveKey == null) {
+      id = R.id.acv_activity;
+      AutoCompleteTextView acvActivity = ViewBindings.findChildViewById(rootView, id);
+      if (acvActivity == null) {
+        break missingId;
+      }
+
+      id = R.id.btn_save_api_key;
+      MaterialButton btnSaveApiKey = ViewBindings.findChildViewById(rootView, id);
+      if (btnSaveApiKey == null) {
         break missingId;
       }
 
@@ -128,21 +204,51 @@ public final class FragmentSettingsBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.card_goal_bulk;
+      MaterialCardView cardGoalBulk = ViewBindings.findChildViewById(rootView, id);
+      if (cardGoalBulk == null) {
+        break missingId;
+      }
+
+      id = R.id.card_goal_deficit;
+      MaterialCardView cardGoalDeficit = ViewBindings.findChildViewById(rootView, id);
+      if (cardGoalDeficit == null) {
+        break missingId;
+      }
+
+      id = R.id.card_goal_maintain;
+      MaterialCardView cardGoalMaintain = ViewBindings.findChildViewById(rootView, id);
+      if (cardGoalMaintain == null) {
+        break missingId;
+      }
+
+      id = R.id.card_target_result;
+      MaterialCardView cardTargetResult = ViewBindings.findChildViewById(rootView, id);
+      if (cardTargetResult == null) {
+        break missingId;
+      }
+
       id = R.id.et_age;
       TextInputEditText etAge = ViewBindings.findChildViewById(rootView, id);
       if (etAge == null) {
         break missingId;
       }
 
-      id = R.id.et_gemini_key;
-      TextInputEditText etGeminiKey = ViewBindings.findChildViewById(rootView, id);
-      if (etGeminiKey == null) {
+      id = R.id.et_api_key;
+      TextInputEditText etApiKey = ViewBindings.findChildViewById(rootView, id);
+      if (etApiKey == null) {
         break missingId;
       }
 
       id = R.id.et_height;
       TextInputEditText etHeight = ViewBindings.findChildViewById(rootView, id);
       if (etHeight == null) {
+        break missingId;
+      }
+
+      id = R.id.et_weight;
+      TextInputEditText etWeight = ViewBindings.findChildViewById(rootView, id);
+      if (etWeight == null) {
         break missingId;
       }
 
@@ -194,15 +300,71 @@ public final class FragmentSettingsBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.til_gemini_key;
-      TextInputLayout tilGeminiKey = ViewBindings.findChildViewById(rootView, id);
-      if (tilGeminiKey == null) {
+      id = R.id.til_activity;
+      TextInputLayout tilActivity = ViewBindings.findChildViewById(rootView, id);
+      if (tilActivity == null) {
         break missingId;
       }
 
-      return new FragmentSettingsBinding((NestedScrollView) rootView, btnSaveKey, btnSaveProfile,
-          etAge, etGeminiKey, etHeight, rbAmoled, rbDark, rbFemale, rbLight, rbMale, rbSystem,
-          rgGender, rgTheme, tilGeminiKey);
+      id = R.id.til_age;
+      TextInputLayout tilAge = ViewBindings.findChildViewById(rootView, id);
+      if (tilAge == null) {
+        break missingId;
+      }
+
+      id = R.id.til_api_key;
+      TextInputLayout tilApiKey = ViewBindings.findChildViewById(rootView, id);
+      if (tilApiKey == null) {
+        break missingId;
+      }
+
+      id = R.id.til_height;
+      TextInputLayout tilHeight = ViewBindings.findChildViewById(rootView, id);
+      if (tilHeight == null) {
+        break missingId;
+      }
+
+      id = R.id.til_weight;
+      TextInputLayout tilWeight = ViewBindings.findChildViewById(rootView, id);
+      if (tilWeight == null) {
+        break missingId;
+      }
+
+      id = R.id.tv_bmr_line;
+      TextView tvBmrLine = ViewBindings.findChildViewById(rootView, id);
+      if (tvBmrLine == null) {
+        break missingId;
+      }
+
+      id = R.id.tv_daily_target;
+      TextView tvDailyTarget = ViewBindings.findChildViewById(rootView, id);
+      if (tvDailyTarget == null) {
+        break missingId;
+      }
+
+      id = R.id.tv_goal_badge;
+      TextView tvGoalBadge = ViewBindings.findChildViewById(rootView, id);
+      if (tvGoalBadge == null) {
+        break missingId;
+      }
+
+      id = R.id.tv_tdee_line;
+      TextView tvTdeeLine = ViewBindings.findChildViewById(rootView, id);
+      if (tvTdeeLine == null) {
+        break missingId;
+      }
+
+      id = R.id.tv_weekly_est;
+      TextView tvWeeklyEst = ViewBindings.findChildViewById(rootView, id);
+      if (tvWeeklyEst == null) {
+        break missingId;
+      }
+
+      return new FragmentSettingsBinding((NestedScrollView) rootView, acvActivity, btnSaveApiKey,
+          btnSaveProfile, cardGoalBulk, cardGoalDeficit, cardGoalMaintain, cardTargetResult, etAge,
+          etApiKey, etHeight, etWeight, rbAmoled, rbDark, rbFemale, rbLight, rbMale, rbSystem,
+          rgGender, rgTheme, tilActivity, tilAge, tilApiKey, tilHeight, tilWeight, tvBmrLine,
+          tvDailyTarget, tvGoalBadge, tvTdeeLine, tvWeeklyEst);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

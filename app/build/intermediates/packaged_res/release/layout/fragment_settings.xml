@@ -6,224 +6,328 @@
     android:layout_height="match_parent"
     android:background="?attr/colorSurface"
     android:fillViewport="true">
- 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="16dp">
- 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Settings"
-            android:textSize="24sp"
-            android:textStyle="bold"
+
+  <LinearLayout android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:padding="16dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Settings"
+        android:textSize="28sp" android:textStyle="bold"
+        android:textColor="?attr/colorOnSurface"
+        android:layout_marginBottom="20dp" />
+
+    <!-- ── USER PROFILE CARD ── -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp" app:cardElevation="0dp"
+        app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp"
+        android:layout_marginBottom="16dp">
+      <LinearLayout android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical" android:padding="16dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="User Profile"
+            android:textSize="18sp" android:textStyle="bold"
             android:textColor="?attr/colorOnSurface"
-            android:layout_marginBottom="24dp" />
+            android:layout_marginBottom="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Required for accurate calorie target calculation"
+            android:textSize="13sp" android:textColor="?attr/colorOutline"
+            android:layout_marginBottom="16dp" />
 
-        <!-- User Profile (for accurate BMR) -->
-        <com.google.android.material.card.MaterialCardView
-            android:layout_width="match_parent"
+        <!-- Age + Height row -->
+        <LinearLayout android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="0dp"
-            app:strokeColor="?attr/colorOutline"
-            app:strokeWidth="1dp"
+            android:orientation="horizontal" android:layout_marginBottom="12dp">
+
+          <com.google.android.material.textfield.TextInputLayout
+              android:id="@+id/til_age"
+              style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+              android:layout_width="0dp" android:layout_height="wrap_content"
+              android:layout_weight="1" android:layout_marginEnd="8dp"
+              android:hint="Age">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_age"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="number" />
+          </com.google.android.material.textfield.TextInputLayout>
+
+          <com.google.android.material.textfield.TextInputLayout
+              android:id="@+id/til_height"
+              style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+              android:layout_width="0dp" android:layout_height="wrap_content"
+              android:layout_weight="1"
+              android:hint="Height (cm)">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_height"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="number" />
+          </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <!-- Weight field (was missing) -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_weight"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Weight (kg)"
+            android:layout_marginBottom="12dp">
+          <com.google.android.material.textfield.TextInputEditText
+              android:id="@+id/et_weight"
+              android:layout_width="match_parent" android:layout_height="wrap_content"
+              android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Gender -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Gender" android:textSize="14sp"
+            android:textColor="?attr/colorOnSurface" android:layout_marginBottom="8dp" />
+        <RadioGroup android:id="@+id/rg_gender"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="12dp">
+          <RadioButton android:id="@+id/rb_male"
+              android:layout_width="wrap_content" android:layout_height="wrap_content"
+              android:text="Male" android:layout_marginEnd="24dp" />
+          <RadioButton android:id="@+id/rb_female"
+              android:layout_width="wrap_content" android:layout_height="wrap_content"
+              android:text="Female" />
+        </RadioGroup>
+
+        <!-- Activity level dropdown -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_activity"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Activity Level"
+            android:layout_marginBottom="16dp">
+          <AutoCompleteTextView android:id="@+id/acv_activity"
+              android:layout_width="match_parent" android:layout_height="wrap_content"
+              android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- GOAL PICKER — Deficit / Maintain / Bulk -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Goal" android:textSize="14sp" android:textStyle="bold"
+            android:textColor="?attr/colorOnSurface" android:layout_marginBottom="8dp" />
+
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" android:weightSum="3"
             android:layout_marginBottom="16dp">
 
-            <LinearLayout
-                android:layout_width="match_parent"
+          <!-- Lose Weight card -->
+          <com.google.android.material.card.MaterialCardView
+              android:id="@+id/card_goal_deficit"
+              android:layout_width="0dp" android:layout_height="wrap_content"
+              android:layout_weight="1" android:layout_marginEnd="6dp"
+              android:clickable="true" android:focusable="true"
+              app:cardCornerRadius="12dp" app:cardElevation="0dp"
+              app:strokeWidth="2dp" app:strokeColor="?attr/colorOutline">
+            <LinearLayout android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="16dp">
+                android:padding="12dp" android:gravity="center_horizontal">
+              <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                  android:text="📉" android:textSize="24sp" android:layout_marginBottom="4dp" />
+              <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                  android:text="Lose" android:textSize="13sp" android:textStyle="bold"
+                  android:textColor="?attr/colorOnSurface" />
+              <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                  android:text="-500 kcal" android:textSize="11sp"
+                  android:textColor="?attr/colorOutline" />
+            </LinearLayout>
+          </com.google.android.material.card.MaterialCardView>
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="User Profile"
-                    android:textSize="18sp"
-                    android:textStyle="bold"
-                    android:textColor="?attr/colorOnSurface"
-                    android:layout_marginBottom="4dp" />
+          <!-- Maintain card -->
+          <com.google.android.material.card.MaterialCardView
+              android:id="@+id/card_goal_maintain"
+              android:layout_width="0dp" android:layout_height="wrap_content"
+              android:layout_weight="1" android:layout_marginEnd="6dp"
+              android:clickable="true" android:focusable="true"
+              app:cardCornerRadius="12dp" app:cardElevation="0dp"
+              app:strokeWidth="2dp" app:strokeColor="?attr/colorOutline">
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp" android:gravity="center_horizontal">
+              <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                  android:text="⚖️" android:textSize="24sp" android:layout_marginBottom="4dp" />
+              <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                  android:text="Maintain" android:textSize="13sp" android:textStyle="bold"
+                  android:textColor="?attr/colorOnSurface" />
+              <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                  android:text="TDEE" android:textSize="11sp"
+                  android:textColor="?attr/colorOutline" />
+            </LinearLayout>
+          </com.google.android.material.card.MaterialCardView>
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Required for accurate weight loss estimation"
+          <!-- Bulk card -->
+          <com.google.android.material.card.MaterialCardView
+              android:id="@+id/card_goal_bulk"
+              android:layout_width="0dp" android:layout_height="wrap_content"
+              android:layout_weight="1"
+              android:clickable="true" android:focusable="true"
+              app:cardCornerRadius="12dp" app:cardElevation="0dp"
+              app:strokeWidth="2dp" app:strokeColor="?attr/colorOutline">
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp" android:gravity="center_horizontal">
+              <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                  android:text="📈" android:textSize="24sp" android:layout_marginBottom="4dp" />
+              <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                  android:text="Bulk" android:textSize="13sp" android:textStyle="bold"
+                  android:textColor="?attr/colorOnSurface" />
+              <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                  android:text="+300 kcal" android:textSize="11sp"
+                  android:textColor="?attr/colorOutline" />
+            </LinearLayout>
+          </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <!-- Save button — FILLED primary (not flat) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_save_profile"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Save Profile"
+            android:textAllCaps="false" android:layout_marginBottom="12dp" />
+
+        <!-- Result card — shown after save -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_target_result"
+            android:visibility="gone"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp" app:cardElevation="0dp"
+            app:cardBackgroundColor="?attr/colorPrimaryContainer">
+          <LinearLayout android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:orientation="vertical" android:padding="14dp">
+
+            <!-- Big daily target number -->
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+              <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                  android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Your daily calorie target"
                     android:textSize="12sp"
-                    android:textColor="?attr/colorOutline"
-                    android:layout_marginBottom="12dp" />
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal"
-                    android:weightSum="2"
-                    android:layout_marginBottom="12dp">
-
-                    <com.google.android.material.textfield.TextInputLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:layout_marginEnd="8dp"
-                        android:hint="Age"
-                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
-                        <com.google.android.material.textfield.TextInputEditText
-                            android:id="@+id/et_age"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:inputType="number" />
-                    </com.google.android.material.textfield.TextInputLayout>
-
-                    <com.google.android.material.textfield.TextInputLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:hint="Height (cm)"
-                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
-                        <com.google.android.material.textfield.TextInputEditText
-                            android:id="@+id/et_height"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:inputType="number" />
-                    </com.google.android.material.textfield.TextInputLayout>
-                </LinearLayout>
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Gender"
-                    android:textSize="14sp"
-                    android:textColor="?attr/colorOutline"
-                    android:layout_marginBottom="4dp" />
-
-                <RadioGroup
-                    android:id="@+id/rg_gender"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
-                    <RadioButton android:id="@+id/rb_male" android:text="Male" android:layout_marginEnd="16dp" />
-                    <RadioButton android:id="@+id/rb_female" android:text="Female" />
-                </RadioGroup>
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_save_profile"
-                    style="@style/Widget.Material3.Button.TonalButton"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Save Profile"
-                    android:textAllCaps="false" />
+                    android:textColor="?attr/colorOnPrimaryContainer" />
+                <TextView android:id="@+id/tv_daily_target"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="32sp" android:textStyle="bold"
+                    android:textColor="?attr/colorOnPrimaryContainer" />
+              </LinearLayout>
+              <TextView android:id="@+id/tv_goal_badge"
+                  android:layout_width="wrap_content" android:layout_height="wrap_content"
+                  android:textSize="13sp" android:textStyle="bold"
+                  android:textColor="?attr/colorOnPrimaryContainer"
+                  android:background="@drawable/badge_rounded"
+                  android:padding="8dp" />
             </LinearLayout>
+
+            <!-- BMR / TDEE breakdown -->
+            <TextView android:id="@+id/tv_bmr_line"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="13sp" android:textColor="?attr/colorOnPrimaryContainer" />
+            <TextView android:id="@+id/tv_tdee_line"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="13sp" android:textColor="?attr/colorOnPrimaryContainer" />
+            <TextView android:id="@+id/tv_weekly_est"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="13sp" android:textStyle="bold"
+                android:textColor="?attr/colorOnPrimaryContainer"
+                android:layout_marginTop="4dp" />
+          </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- Gemini API Key (BYOK) -->
-        <com.google.android.material.card.MaterialCardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="0dp"
-            app:strokeColor="?attr/colorOutline"
-            app:strokeWidth="1dp"
-            android:layout_marginBottom="16dp">
+      </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
 
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp">
+    <!-- ── GEMINI API KEY CARD ── -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp" app:cardElevation="0dp"
+        app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp"
+        android:layout_marginBottom="16dp">
+      <LinearLayout android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical" android:padding="16dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="AI Food Logging (Gemini)"
-                    android:textSize="18sp"
-                    android:textStyle="bold"
-                    android:textColor="?attr/colorOnSurface"
-                    android:layout_marginBottom="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="AI Food Logging (Gemini)"
+            android:textSize="18sp" android:textStyle="bold"
+            android:textColor="?attr/colorOnSurface" android:layout_marginBottom="4dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Log food by description using Gemini AI. Bring your own API key to use this feature."
+            android:textSize="13sp" android:textColor="?attr/colorOutline"
+            android:layout_marginBottom="12dp" />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Log food by description using Gemini AI. Bring your own API key to use this feature."
-                    android:textSize="12sp"
-                    android:textColor="?attr/colorOutline"
-                    android:layout_marginBottom="12dp" />
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_api_key"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Gemini API Key"
+            app:endIconMode="password_toggle"
+            android:layout_marginBottom="12dp">
+          <com.google.android.material.textfield.TextInputEditText
+              android:id="@+id/et_api_key"
+              android:layout_width="match_parent" android:layout_height="wrap_content"
+              android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
 
-                <com.google.android.material.textfield.TextInputLayout
-                    android:id="@+id/til_gemini_key"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:hint="Gemini API Key"
-                    app:endIconMode="password_toggle"
-                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_save_api_key"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Save API Key" android:textAllCaps="false"
+            android:layout_marginBottom="8dp" />
 
-                    <com.google.android.material.textfield.TextInputEditText
-                        android:id="@+id/et_gemini_key"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:inputType="textPassword" />
-                </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Get your free Gemini API key from Google AI Studio (aistudio.google.com). Your key is stored securely on your device and is never shared with us."
+            android:textSize="12sp" android:textColor="?attr/colorOutline"
+            android:textAlignment="center" />
+      </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
 
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btn_save_key"
-                    style="@style/Widget.Material3.Button.TonalButton"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Save API Key"
-                    android:textAllCaps="false" />
+    <!-- ── APP THEME CARD ── -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp" app:cardElevation="0dp"
+        app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp"
+        android:layout_marginBottom="16dp">
+      <LinearLayout android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical" android:padding="16dp">
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="Get your free Gemini API key from Google AI Studio (aistudio.google.com). Your key is stored securely on your device and is never shared with us."
-                    android:textSize="11sp"
-                    android:textAlignment="center"
-                    android:textColor="?attr/colorOutline"
-                    android:layout_marginTop="16dp" />
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
- 
-        <com.google.android.material.card.MaterialCardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="0dp"
-            app:strokeColor="?attr/colorOutline"
-            app:strokeWidth="1dp"
-            android:layout_marginBottom="16dp">
- 
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp">
- 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="App Theme"
-                    android:textSize="18sp"
-                    android:textStyle="bold"
-                    android:textColor="?attr/colorOnSurface"
-                    android:layout_marginBottom="12dp" />
- 
-                <RadioGroup
-                    android:id="@+id/rg_theme"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical">
-                    <RadioButton android:id="@+id/rb_system" android:text="Follow System" android:paddingVertical="8dp" />
-                    <RadioButton android:id="@+id/rb_light"  android:text="☀️ Light" android:paddingVertical="8dp" />
-                    <RadioButton android:id="@+id/rb_dark"   android:text="🌙 Dark" android:paddingVertical="8dp" />
-                    <RadioButton android:id="@+id/rb_amoled" android:text="🕶️ AMOLED (Pure Black)" android:paddingVertical="8dp" />
-                </RadioGroup>
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="App Theme" android:textSize="18sp" android:textStyle="bold"
+            android:textColor="?attr/colorOnSurface" android:layout_marginBottom="12dp" />
 
-        <!-- More settings can be added here -->
- 
-    </LinearLayout>
+        <RadioGroup android:id="@+id/rg_theme"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+          <RadioButton android:id="@+id/rb_system"
+              android:layout_width="wrap_content" android:layout_height="wrap_content"
+              android:text="Follow System" android:layout_marginBottom="4dp" />
+          <RadioButton android:id="@+id/rb_light"
+              android:layout_width="wrap_content" android:layout_height="wrap_content"
+              android:text="☀️  Light" android:layout_marginBottom="4dp" />
+          <RadioButton android:id="@+id/rb_dark"
+              android:layout_width="wrap_content" android:layout_height="wrap_content"
+              android:text="🌙  Dark" android:layout_marginBottom="4dp" />
+          <RadioButton android:id="@+id/rb_amoled"
+              android:layout_width="wrap_content" android:layout_height="wrap_content"
+              android:text="🕶️  AMOLED (Pure Black)" android:layout_marginBottom="4dp" />
+        </RadioGroup>
+      </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+  </LinearLayout>
 </androidx.core.widget.NestedScrollView>

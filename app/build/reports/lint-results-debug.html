@@ -177,9 +177,9 @@ document.getElementById(id).style.display = 'none';
 <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
   <header class="mdl-layout__header">
     <div class="mdl-layout__header-row">
-      <span class="mdl-layout-title">Lint Report: 1 error and 207 warnings</span>
+      <span class="mdl-layout-title">Lint Report: 1 error and 231 warnings</span>
       <div class="mdl-layout-spacer"></div>
-      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Thu Mar 26 16:48:42 IST 2026 by AGP (8.2.2)</nav>
+      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Thu Mar 26 20:27:52 IST 2026 by AGP (8.2.2)</nav>
     </div>
   </header>
   <div class="mdl-layout__drawer">
@@ -198,8 +198,9 @@ document.getElementById(id).style.display = 'none';
       <a class="mdl-navigation__link" href="#IconLocation"><i class="material-icons warning-icon">warning</i>Image defined in density-independent drawable folder (2)</a>
       <a class="mdl-navigation__link" href="#SmallSp"><i class="material-icons warning-icon">warning</i>Text size is too small (7)</a>
       <a class="mdl-navigation__link" href="#ContentDescription"><i class="material-icons warning-icon">warning</i>Image without <code>contentDescription</code> (6)</a>
-      <a class="mdl-navigation__link" href="#SetTextI18n"><i class="material-icons warning-icon">warning</i>TextView Internationalization (44)</a>
-      <a class="mdl-navigation__link" href="#HardcodedText"><i class="material-icons warning-icon">warning</i>Hardcoded text (92)</a>
+      <a class="mdl-navigation__link" href="#LabelFor"><i class="material-icons warning-icon">warning</i>Missing accessibility label (1)</a>
+      <a class="mdl-navigation__link" href="#SetTextI18n"><i class="material-icons warning-icon">warning</i>TextView Internationalization (54)</a>
+      <a class="mdl-navigation__link" href="#HardcodedText"><i class="material-icons warning-icon">warning</i>Hardcoded text (105)</a>
     </nav>
   </div>
   <main class="mdl-layout__content">
@@ -258,13 +259,16 @@ document.getElementById(id).style.display = 'none';
 <tr>
 <td class="countColumn">6</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#ContentDescription">ContentDescription</a>: Image without <code>contentDescription</code></td></tr>
+<tr>
+<td class="countColumn">1</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<a href="#LabelFor">LabelFor</a>: Missing accessibility label</td></tr>
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Internationalization">Internationalization</a>
 </td></tr>
 <tr>
-<td class="countColumn">44</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">54</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#SetTextI18n">SetTextI18n</a>: TextView Internationalization</td></tr>
 <tr>
-<td class="countColumn">92</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">105</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#HardcodedText">HardcodedText</a>: Hardcoded text</td></tr>
 <tr><td></td><td class="categoryColumn"><a href="#ExtraIssues">Included Additional Checks (35)</a>
 </td></tr>
@@ -763,14 +767,14 @@ Dismiss</button>            </div>
 <span class="lineno">  54 </span>          <span class="prefix">android:</span><span class="attribute">orientation</span>=<span class="value">"horizontal"</span> <span class="prefix">android:</span><span class="attribute">padding</span>=<span class="value">"14dp"</span>>
 </pre>
 
-<span class="location"><a href="../../src/main/res/layout/fragment_settings.xml">../../src/main/res/layout/fragment_settings.xml</a>:58</span>: <span class="message">Set <code>android:baselineAligned="false"</code> on this element for better performance</span><br /><pre class="errorlines">
-<span class="lineno">  55 </span>                    <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"?attr/colorOutline"</span>
-<span class="lineno">  56 </span>                    <span class="prefix">android:</span><span class="attribute">layout_marginBottom</span>=<span class="value">"12dp"</span> />
-<span class="lineno">  57 </span>
-<span class="caretline"><span class="lineno">  58 </span>                <span class="tag">&lt;</span><span class="warning"><span class="tag">LinearLayout</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="attribute">
-</span><span class="lineno">  59 </span><span class="attribute">                    </span><span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span>
-<span class="lineno">  60 </span>                    <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"wrap_content"</span>
-<span class="lineno">  61 </span>                    <span class="prefix">android:</span><span class="attribute">orientation</span>=<span class="value">"horizontal"</span></pre>
+<span class="location"><a href="../../src/main/res/layout/fragment_settings.xml">../../src/main/res/layout/fragment_settings.xml</a>:42</span>: <span class="message">Set <code>android:baselineAligned="false"</code> on this element for better performance</span><br /><pre class="errorlines">
+<span class="lineno">  39 </span>            <span class="prefix">android:</span><span class="attribute">layout_marginBottom</span>=<span class="value">"16dp"</span> />
+<span class="lineno">  40 </span>
+<span class="lineno">  41 </span>        <span class="comment">&lt;!-- Age + Height row --></span>
+<span class="caretline"><span class="lineno">  42 </span>        <span class="tag">&lt;</span><span class="warning"><span class="tag">LinearLayout</span></span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  43 </span>            <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"wrap_content"</span>
+<span class="lineno">  44 </span>            <span class="prefix">android:</span><span class="attribute">orientation</span>=<span class="value">"horizontal"</span> <span class="prefix">android:</span><span class="attribute">layout_marginBottom</span>=<span class="value">"12dp"</span>>
+</pre>
 
 </div>
 <div class="metadata"><div class="explanation" id="explanationDisableBaselineAlignment" style="display: none;">
@@ -868,8 +872,8 @@ Dismiss</button>            </div>
 <span class="lineno">   6 </span>    <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"match_parent"</span>
 <span class="caretline"><span class="lineno">   7 </span>    <span class="warning"><span class="prefix">android:</span><span class="attribute">background</span>=<span class="value">"?attr/colorSurface"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 <span class="lineno">   8 </span>    <span class="prefix">android:</span><span class="attribute">fillViewport</span>=<span class="value">"true"</span>>
-<span class="lineno">   9 </span> 
-<span class="lineno">  10 </span>    <span class="tag">&lt;LinearLayout</span></pre>
+<span class="lineno">   9 </span>
+<span class="lineno">  10 </span>  <span class="tag">&lt;LinearLayout</span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span></pre>
 
 <span class="location"><a href="../../src/main/res/layout/fragment_steps.xml">../../src/main/res/layout/fragment_steps.xml</a>:7</span>: <span class="message">Possible overdraw: Root element paints background <code>?attr/colorSurface</code> with a theme that also paints a background (inferred theme is <code>@style/Theme.GymForU</code>)</span><br /><pre class="errorlines">
 <span class="lineno">   4 </span>    <span class="prefix">xmlns:</span><span class="attribute">app</span>=<span class="value">"http://schemas.android.com/apk/res-auto"</span>
@@ -1391,6 +1395,55 @@ To suppress this error, use the issue id "ContentDescription" as explained in th
 Explain</button><button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="ContentDescriptionCardLink" onclick="hideid('ContentDescriptionCard');">
 Dismiss</button>            </div>
             </div>
+          </section><a name="LabelFor"></a>
+<section class="section--center mdl-grid mdl-grid--no-spacing mdl-shadow--2dp" id="LabelForCard" style="display: block;">
+            <div class="mdl-card mdl-cell mdl-cell--12-col">
+  <div class="mdl-card__title">
+    <h2 class="mdl-card__title-text">Missing accessibility label</h2>
+  </div>
+              <div class="mdl-card__supporting-text">
+<div class="issue">
+<div class="warningslist">
+<span class="location"><a href="../../src/main/res/layout/fragment_settings.xml">../../src/main/res/layout/fragment_settings.xml</a>:106</span>: <span class="message">Missing accessibility label: provide either a view with an <code>android:labelFor</code> that references this view or provide an <code>android:hint</code></span><br /><pre class="errorlines">
+<span class="lineno"> 103 </span>            <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span> <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"wrap_content"</span>
+<span class="lineno"> 104 </span>            <span class="prefix">android:</span><span class="attribute">hint</span>=<span class="value">"Activity Level"</span>
+<span class="lineno"> 105 </span>            <span class="prefix">android:</span><span class="attribute">layout_marginBottom</span>=<span class="value">"16dp"</span>>
+<span class="caretline"><span class="lineno"> 106 </span>          <span class="tag">&lt;</span><span class="warning"><span class="tag">AutoCompleteTextView</span></span><span class="attribute"> </span><span class="prefix">android:</span><span class="attribute">id</span>=<span class="value">"@+id/acv_activity"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 107 </span>              <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span> <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"wrap_content"</span>
+<span class="lineno"> 108 </span>              <span class="prefix">android:</span><span class="attribute">inputType</span>=<span class="value">"none"</span> />
+<span class="lineno"> 109 </span>        <span class="tag">&lt;/com.google.android.material.textfield.TextInputLayout></span></pre>
+
+</div>
+<div class="metadata"><div class="explanation" id="explanationLabelFor" style="display: none;">
+Editable text fields should provide an <code>android:hint</code> or, provided your <code>minSdkVersion</code> is at least 17, they may be referenced by a view with a <code>android:labelFor</code> attribute.<br/>
+<br/>
+When using <code>android:labelFor</code>, be sure to provide an <code>android:text</code> or an <code>android:contentDescription</code>.<br/>
+<br/>
+If your view is labeled but by a label in a different layout which includes this one, just suppress this warning from lint.<br/>Note: This issue has an associated quickfix operation in Android Studio and IntelliJ IDEA.<br>
+To suppress this error, use the issue id "LabelFor" as explained in the <a href="#SuppressInfo">Suppressing Warnings and Errors</a> section.<br/>
+<br/></div>
+</div>
+</div>
+<div class="chips">
+<span class="mdl-chip">
+    <span class="mdl-chip__text">LabelFor</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Accessibility</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Warning</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Priority 2/10</span>
+</span>
+</div>
+              </div>
+              <div class="mdl-card__actions mdl-card--border">
+<button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="explanationLabelForLink" onclick="reveal('explanationLabelFor');">
+Explain</button><button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="LabelForCardLink" onclick="hideid('LabelForCard');">
+Dismiss</button>            </div>
+            </div>
           </section>
 <a name="Internationalization"></a>
 <a name="SetTextI18n"></a>
@@ -1402,149 +1455,174 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:44</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno">  41 </span>       clockHandler.post(clockRunnable)
+<span class="lineno">  42 </span>
+<span class="lineno">  43 </span>       viewModel.todaySteps.observe(viewLifecycleOwner) { entry ->
+<span class="caretline"><span class="lineno">  44 </span>           binding.tvStepsToday.text = <span class="string">"</span><span class="warning"><span class="string">%,d steps</span></span><span class="string">"</span>.format(entry?.steps ?: <span class="number">0</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  45 </span>           binding.tvDistanceToday.text = <span class="string">"%.2f km"</span>.format(entry?.distanceKm ?: <span class="number">0.0</span>)
+<span class="lineno">  46 </span>           binding.tvCaloriesToday.text = <span class="string">"${</span>(entry?.caloriesBurned ?: <span class="number">0.0</span>).toInt()<span class="string">} kcal"</span>
+<span class="lineno">  47 </span>       }
+</pre>
+
 <span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:45</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
-<span class="lineno"> 42 </span>       clockHandler.post(clockRunnable)
-<span class="lineno"> 43 </span>
-<span class="lineno"> 44 </span>       viewModel.todaySteps.observe(viewLifecycleOwner) { entry ->
-<span class="caretline"><span class="lineno"> 45 </span>           binding.tvStepsToday.text = <span class="string">"</span><span class="warning"><span class="string">%,d steps</span></span><span class="string">"</span>.format(entry?.steps ?: <span class="number">0</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 46 </span>           binding.tvDistanceToday.text = <span class="string">"%.2f km"</span>.format(entry?.distanceKm ?: <span class="number">0.0</span>)
-<span class="lineno"> 47 </span>           binding.tvCaloriesToday.text = <span class="string">"${</span>(entry?.caloriesBurned ?: <span class="number">0.0</span>).toInt()<span class="string">} kcal"</span>
-<span class="lineno"> 48 </span>       }
+<span class="lineno">  42 </span>
+<span class="lineno">  43 </span>       viewModel.todaySteps.observe(viewLifecycleOwner) { entry ->
+<span class="lineno">  44 </span>           binding.tvStepsToday.text = <span class="string">"%,d steps"</span>.format(entry?.steps ?: <span class="number">0</span>)
+<span class="caretline"><span class="lineno">  45 </span>           binding.tvDistanceToday.text = <span class="string">"</span><span class="warning"><span class="string">%.2f km</span></span><span class="string">"</span>.format(entry?.distanceKm ?: <span class="number">0.0</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  46 </span>           binding.tvCaloriesToday.text = <span class="string">"${</span>(entry?.caloriesBurned ?: <span class="number">0.0</span>).toInt()<span class="string">} kcal"</span>
+<span class="lineno">  47 </span>       }
+<span class="lineno">  48 </span>
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:46</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno">  43 </span>       viewModel.todaySteps.observe(viewLifecycleOwner) { entry ->
+<span class="lineno">  44 </span>           binding.tvStepsToday.text = <span class="string">"%,d steps"</span>.format(entry?.steps ?: <span class="number">0</span>)
+<span class="lineno">  45 </span>           binding.tvDistanceToday.text = <span class="string">"%.2f km"</span>.format(entry?.distanceKm ?: <span class="number">0.0</span>)
+<span class="caretline"><span class="lineno">  46 </span>           binding.tvCaloriesToday.text = <span class="warning"><span class="string">"${</span>(entry?.caloriesBurned ?: <span class="number">0.0</span>).toInt()<span class="string">} kcal"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  47 </span>       }
+<span class="lineno">  48 </span>
+<span class="lineno">  49 </span>       viewModel.todayProgress.observe(viewLifecycleOwner) { (intake, target) ->
 </pre>
 
 <span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:46</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
-<span class="lineno"> 43 </span>
-<span class="lineno"> 44 </span>       viewModel.todaySteps.observe(viewLifecycleOwner) { entry ->
-<span class="lineno"> 45 </span>           binding.tvStepsToday.text = <span class="string">"%,d steps"</span>.format(entry?.steps ?: <span class="number">0</span>)
-<span class="caretline"><span class="lineno"> 46 </span>           binding.tvDistanceToday.text = <span class="string">"</span><span class="warning"><span class="string">%.2f km</span></span><span class="string">"</span>.format(entry?.distanceKm ?: <span class="number">0.0</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 47 </span>           binding.tvCaloriesToday.text = <span class="string">"${</span>(entry?.caloriesBurned ?: <span class="number">0.0</span>).toInt()<span class="string">} kcal"</span>
-<span class="lineno"> 48 </span>       }
+<span class="lineno">  43 </span>       viewModel.todaySteps.observe(viewLifecycleOwner) { entry ->
+<span class="lineno">  44 </span>           binding.tvStepsToday.text = <span class="string">"%,d steps"</span>.format(entry?.steps ?: <span class="number">0</span>)
+<span class="lineno">  45 </span>           binding.tvDistanceToday.text = <span class="string">"%.2f km"</span>.format(entry?.distanceKm ?: <span class="number">0.0</span>)
+<span class="caretline"><span class="lineno">  46 </span>           binding.tvCaloriesToday.text = <span class="string">"${</span>(entry?.caloriesBurned ?: <span class="number">0.0</span>).toInt()<span class="string">}</span><span class="warning"><span class="string"> kcal</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  47 </span>       }
+<span class="lineno">  48 </span>
+<span class="lineno">  49 </span>       viewModel.todayProgress.observe(viewLifecycleOwner) { (intake, target) ->
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:47</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
-<span class="lineno"> 44 </span>       viewModel.todaySteps.observe(viewLifecycleOwner) { entry ->
-<span class="lineno"> 45 </span>           binding.tvStepsToday.text = <span class="string">"%,d steps"</span>.format(entry?.steps ?: <span class="number">0</span>)
-<span class="lineno"> 46 </span>           binding.tvDistanceToday.text = <span class="string">"%.2f km"</span>.format(entry?.distanceKm ?: <span class="number">0.0</span>)
-<span class="caretline"><span class="lineno"> 47 </span>           binding.tvCaloriesToday.text = <span class="warning"><span class="string">"${</span>(entry?.caloriesBurned ?: <span class="number">0.0</span>).toInt()<span class="string">} kcal"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 48 </span>       }
-<span class="lineno"> 49 </span>
-<span class="lineno"> 50 </span>       viewModel.todayIntake.observe(viewLifecycleOwner) { intake ->
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:50</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno">  47 </span>  }
+<span class="lineno">  48 </span>
+<span class="lineno">  49 </span>  viewModel.todayProgress.observe(viewLifecycleOwner) { (intake, target) ->
+<span class="caretline"><span class="lineno">  50 </span>      binding.tvIntakeToday.text = <span class="warning"><span class="string">"$intake / $target kcal"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  51 </span>      
+<span class="lineno">  52 </span>      <span class="keyword">val</span> progress = <span class="keyword">if</span> (target > <span class="number">0</span>) ((intake.toDouble() / target.toDouble()) * <span class="number">100</span>).toInt().coerceIn(<span class="number">0</span>, <span class="number">100</span>) <span class="keyword">else</span> <span class="number">0</span>
+<span class="lineno">  53 </span>      binding.progressIntake.progress = progress
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:47</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
-<span class="lineno"> 44 </span>       viewModel.todaySteps.observe(viewLifecycleOwner) { entry ->
-<span class="lineno"> 45 </span>           binding.tvStepsToday.text = <span class="string">"%,d steps"</span>.format(entry?.steps ?: <span class="number">0</span>)
-<span class="lineno"> 46 </span>           binding.tvDistanceToday.text = <span class="string">"%.2f km"</span>.format(entry?.distanceKm ?: <span class="number">0.0</span>)
-<span class="caretline"><span class="lineno"> 47 </span>           binding.tvCaloriesToday.text = <span class="string">"${</span>(entry?.caloriesBurned ?: <span class="number">0.0</span>).toInt()<span class="string">}</span><span class="warning"><span class="string"> kcal</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 48 </span>       }
-<span class="lineno"> 49 </span>
-<span class="lineno"> 50 </span>       viewModel.todayIntake.observe(viewLifecycleOwner) { intake ->
-</pre>
-
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:51</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
-<span class="lineno"> 48 </span>  }
-<span class="lineno"> 49 </span>
-<span class="lineno"> 50 </span>  viewModel.todayIntake.observe(viewLifecycleOwner) { intake ->
-<span class="caretline"><span class="lineno"> 51 </span>      binding.tvIntakeToday.text = <span class="warning"><span class="string">"$intake kcal"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 52 </span>      binding.progressIntake.progress = ((intake / <span class="number">2000.0</span>) * <span class="number">100</span>).toInt().coerceIn(<span class="number">0</span>, <span class="number">100</span>)
-<span class="lineno"> 53 </span>  }
-</pre>
-
-<button class="mdl-button mdl-js-button mdl-button--primary" id="SetTextI18nDivLink" onclick="reveal('SetTextI18nDiv');" />+ 39 More Occurrences...</button>
+<button class="mdl-button mdl-js-button mdl-button--primary" id="SetTextI18nDivLink" onclick="reveal('SetTextI18nDiv');" />+ 49 More Occurrences...</button>
 <div id="SetTextI18nDiv" style="display: none">
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:51</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
-<span class="lineno"> 48 </span>  }
-<span class="lineno"> 49 </span>
-<span class="lineno"> 50 </span>  viewModel.todayIntake.observe(viewLifecycleOwner) { intake ->
-<span class="caretline"><span class="lineno"> 51 </span>      binding.tvIntakeToday.text = <span class="string">"$intake</span><span class="warning"><span class="string"> kcal</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 52 </span>      binding.progressIntake.progress = ((intake / <span class="number">2000.0</span>) * <span class="number">100</span>).toInt().coerceIn(<span class="number">0</span>, <span class="number">100</span>)
-<span class="lineno"> 53 </span>  }
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:50</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno">  47 </span>  }
+<span class="lineno">  48 </span>
+<span class="lineno">  49 </span>  viewModel.todayProgress.observe(viewLifecycleOwner) { (intake, target) ->
+<span class="caretline"><span class="lineno">  50 </span>      binding.tvIntakeToday.text = <span class="string">"$intake / $target</span><span class="warning"><span class="string"> kcal</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  51 </span>      
+<span class="lineno">  52 </span>      <span class="keyword">val</span> progress = <span class="keyword">if</span> (target > <span class="number">0</span>) ((intake.toDouble() / target.toDouble()) * <span class="number">100</span>).toInt().coerceIn(<span class="number">0</span>, <span class="number">100</span>) <span class="keyword">else</span> <span class="number">0</span>
+<span class="lineno">  53 </span>      binding.progressIntake.progress = progress
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:56</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
-<span class="lineno"> 53 </span>        }
-<span class="lineno"> 54 </span>
-<span class="lineno"> 55 </span>        viewModel.todayMacros.observe(viewLifecycleOwner) { (p, c, f) ->
-<span class="caretline"><span class="lineno"> 56 </span>            binding.tvP.text = <span class="warning"><span class="string">"P ${</span>p<span class="string">}g"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 57 </span>            binding.tvC.text = <span class="string">"C ${</span>c<span class="string">}g"</span>
-<span class="lineno"> 58 </span>            binding.tvF.text = <span class="string">"F ${</span>f<span class="string">}g"</span>
-<span class="lineno"> 59 </span>        }
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:73</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno">  70 </span>        }
+<span class="lineno">  71 </span> 
+<span class="lineno">  72 </span>        viewModel.todayMacros.observe(viewLifecycleOwner) { (p, c, f) ->
+<span class="caretline"><span class="lineno">  73 </span>            binding.tvP.text = <span class="warning"><span class="string">"P ${</span>p<span class="string">}g"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  74 </span>            binding.tvC.text = <span class="string">"C ${</span>c<span class="string">}g"</span>
+<span class="lineno">  75 </span>            binding.tvF.text = <span class="string">"F ${</span>f<span class="string">}g"</span>
+<span class="lineno">  76 </span>        }
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:57</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
-<span class="lineno"> 54 </span>
-<span class="lineno"> 55 </span>        viewModel.todayMacros.observe(viewLifecycleOwner) { (p, c, f) ->
-<span class="lineno"> 56 </span>            binding.tvP.text = <span class="string">"P ${</span>p<span class="string">}g"</span>
-<span class="caretline"><span class="lineno"> 57 </span>            binding.tvC.text = <span class="warning"><span class="string">"C ${</span>c<span class="string">}g"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 58 </span>            binding.tvF.text = <span class="string">"F ${</span>f<span class="string">}g"</span>
-<span class="lineno"> 59 </span>        }
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:74</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno">  71 </span> 
+<span class="lineno">  72 </span>        viewModel.todayMacros.observe(viewLifecycleOwner) { (p, c, f) ->
+<span class="lineno">  73 </span>            binding.tvP.text = <span class="string">"P ${</span>p<span class="string">}g"</span>
+<span class="caretline"><span class="lineno">  74 </span>            binding.tvC.text = <span class="warning"><span class="string">"C ${</span>c<span class="string">}g"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  75 </span>            binding.tvF.text = <span class="string">"F ${</span>f<span class="string">}g"</span>
+<span class="lineno">  76 </span>        }
+<span class="lineno">  77 </span> 
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:58</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
-<span class="lineno"> 55 </span>        viewModel.todayMacros.observe(viewLifecycleOwner) { (p, c, f) ->
-<span class="lineno"> 56 </span>            binding.tvP.text = <span class="string">"P ${</span>p<span class="string">}g"</span>
-<span class="lineno"> 57 </span>            binding.tvC.text = <span class="string">"C ${</span>c<span class="string">}g"</span>
-<span class="caretline"><span class="lineno"> 58 </span>            binding.tvF.text = <span class="warning"><span class="string">"F ${</span>f<span class="string">}g"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 59 </span>        }
-<span class="lineno"> 60 </span>
-<span class="lineno"> 61 </span>        viewModel.weeklyStats.observe(viewLifecycleOwner) { stats ->
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:75</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno">  72 </span>        viewModel.todayMacros.observe(viewLifecycleOwner) { (p, c, f) ->
+<span class="lineno">  73 </span>            binding.tvP.text = <span class="string">"P ${</span>p<span class="string">}g"</span>
+<span class="lineno">  74 </span>            binding.tvC.text = <span class="string">"C ${</span>c<span class="string">}g"</span>
+<span class="caretline"><span class="lineno">  75 </span>            binding.tvF.text = <span class="warning"><span class="string">"F ${</span>f<span class="string">}g"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  76 </span>        }
+<span class="lineno">  77 </span> 
+<span class="lineno">  78 </span>        viewModel.weeklyStats.observe(viewLifecycleOwner) { stats ->
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:62</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
-<span class="lineno"> 59 </span>        }
-<span class="lineno"> 60 </span>
-<span class="lineno"> 61 </span>        viewModel.weeklyStats.observe(viewLifecycleOwner) { stats ->
-<span class="caretline"><span class="lineno"> 62 </span>            binding.tvAvgCals.text = <span class="warning"><span class="string">"${</span>stats.avgDailyCalsBurned.toInt()<span class="string">} kcal"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 63 </span>            binding.tvTotalCals.text = <span class="string">"${</span>stats.totalCalsBurned.toInt()<span class="string">} kcal"</span>
-<span class="lineno"> 64 </span>
-<span class="lineno"> 65 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:79</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno">  76 </span>        }
+<span class="lineno">  77 </span> 
+<span class="lineno">  78 </span>        viewModel.weeklyStats.observe(viewLifecycleOwner) { stats ->
+<span class="caretline"><span class="lineno">  79 </span>            binding.tvAvgCals.text = <span class="warning"><span class="string">"${</span>stats.avgDailyCalsBurned.toInt()<span class="string">} kcal"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  80 </span>            binding.tvTotalCals.text = <span class="string">"${</span>stats.totalCalsBurned.toInt()<span class="string">} kcal"</span>
+<span class="lineno">  81 </span> 
+<span class="lineno">  82 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:62</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
-<span class="lineno"> 59 </span>        }
-<span class="lineno"> 60 </span>
-<span class="lineno"> 61 </span>        viewModel.weeklyStats.observe(viewLifecycleOwner) { stats ->
-<span class="caretline"><span class="lineno"> 62 </span>            binding.tvAvgCals.text = <span class="string">"${</span>stats.avgDailyCalsBurned.toInt()<span class="string">}</span><span class="warning"><span class="string"> kcal</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 63 </span>            binding.tvTotalCals.text = <span class="string">"${</span>stats.totalCalsBurned.toInt()<span class="string">} kcal"</span>
-<span class="lineno"> 64 </span>
-<span class="lineno"> 65 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:79</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno">  76 </span>        }
+<span class="lineno">  77 </span> 
+<span class="lineno">  78 </span>        viewModel.weeklyStats.observe(viewLifecycleOwner) { stats ->
+<span class="caretline"><span class="lineno">  79 </span>            binding.tvAvgCals.text = <span class="string">"${</span>stats.avgDailyCalsBurned.toInt()<span class="string">}</span><span class="warning"><span class="string"> kcal</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  80 </span>            binding.tvTotalCals.text = <span class="string">"${</span>stats.totalCalsBurned.toInt()<span class="string">} kcal"</span>
+<span class="lineno">  81 </span> 
+<span class="lineno">  82 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:63</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
-<span class="lineno"> 60 </span>
-<span class="lineno"> 61 </span>        viewModel.weeklyStats.observe(viewLifecycleOwner) { stats ->
-<span class="lineno"> 62 </span>            binding.tvAvgCals.text = <span class="string">"${</span>stats.avgDailyCalsBurned.toInt()<span class="string">} kcal"</span>
-<span class="caretline"><span class="lineno"> 63 </span>            binding.tvTotalCals.text = <span class="warning"><span class="string">"${</span>stats.totalCalsBurned.toInt()<span class="string">} kcal"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 64 </span>
-<span class="lineno"> 65 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
-<span class="lineno"> 66 </span>            <span class="keyword">val</span> sign = <span class="keyword">if</span> (delta > <span class="number">0</span>) <span class="string">"▼ "</span> <span class="keyword">else</span> <span class="keyword">if</span> (delta &lt; <span class="number">0</span>) <span class="string">"▲ "</span> <span class="keyword">else</span> <span class="string">"= "</span></pre>
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:80</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno">  77 </span> 
+<span class="lineno">  78 </span>        viewModel.weeklyStats.observe(viewLifecycleOwner) { stats ->
+<span class="lineno">  79 </span>            binding.tvAvgCals.text = <span class="string">"${</span>stats.avgDailyCalsBurned.toInt()<span class="string">} kcal"</span>
+<span class="caretline"><span class="lineno">  80 </span>            binding.tvTotalCals.text = <span class="warning"><span class="string">"${</span>stats.totalCalsBurned.toInt()<span class="string">} kcal"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  81 </span> 
+<span class="lineno">  82 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
+<span class="lineno">  83 </span>            <span class="keyword">if</span> (delta == <span class="keyword">null</span>) {
+</pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:63</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
-<span class="lineno"> 60 </span>
-<span class="lineno"> 61 </span>        viewModel.weeklyStats.observe(viewLifecycleOwner) { stats ->
-<span class="lineno"> 62 </span>            binding.tvAvgCals.text = <span class="string">"${</span>stats.avgDailyCalsBurned.toInt()<span class="string">} kcal"</span>
-<span class="caretline"><span class="lineno"> 63 </span>            binding.tvTotalCals.text = <span class="string">"${</span>stats.totalCalsBurned.toInt()<span class="string">}</span><span class="warning"><span class="string"> kcal</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 64 </span>
-<span class="lineno"> 65 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
-<span class="lineno"> 66 </span>            <span class="keyword">val</span> sign = <span class="keyword">if</span> (delta > <span class="number">0</span>) <span class="string">"▼ "</span> <span class="keyword">else</span> <span class="keyword">if</span> (delta &lt; <span class="number">0</span>) <span class="string">"▲ "</span> <span class="keyword">else</span> <span class="string">"= "</span></pre>
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:80</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno">  77 </span> 
+<span class="lineno">  78 </span>        viewModel.weeklyStats.observe(viewLifecycleOwner) { stats ->
+<span class="lineno">  79 </span>            binding.tvAvgCals.text = <span class="string">"${</span>stats.avgDailyCalsBurned.toInt()<span class="string">} kcal"</span>
+<span class="caretline"><span class="lineno">  80 </span>            binding.tvTotalCals.text = <span class="string">"${</span>stats.totalCalsBurned.toInt()<span class="string">}</span><span class="warning"><span class="string"> kcal</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  81 </span> 
+<span class="lineno">  82 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
+<span class="lineno">  83 </span>            <span class="keyword">if</span> (delta == <span class="keyword">null</span>) {
+</pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:67</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
-<span class="lineno"> 64 </span>
-<span class="lineno"> 65 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
-<span class="lineno"> 66 </span>            <span class="keyword">val</span> sign = <span class="keyword">if</span> (delta > <span class="number">0</span>) <span class="string">"▼ "</span> <span class="keyword">else</span> <span class="keyword">if</span> (delta &lt; <span class="number">0</span>) <span class="string">"▲ "</span> <span class="keyword">else</span> <span class="string">"= "</span>
-<span class="caretline"><span class="lineno"> 67 </span>            binding.tvWeightDelta.text = <span class="warning"><span class="string">"$sign%.2f kg"</span></span>.format(abs(delta))&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 68 </span>            binding.tvWeightLabel.text = <span class="keyword">when</span> {
-<span class="lineno"> 69 </span>                delta > <span class="number">0.1</span>  -> <span class="string">"Est. weight loss this week"</span>
-<span class="lineno"> 70 </span>                delta &lt; -<span class="number">0.1</span> -> <span class="string">"Est. weight gain this week"</span></pre>
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:84</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno">  81 </span> 
+<span class="lineno">  82 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
+<span class="lineno">  83 </span>            <span class="keyword">if</span> (delta == <span class="keyword">null</span>) {
+<span class="caretline"><span class="lineno">  84 </span>                binding.tvWeightDelta.text = <span class="string">"</span><span class="warning"><span class="string">-- kg</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  85 </span>                binding.tvWeightLabel.text = <span class="string">"Log food to see estimate"</span>
+<span class="lineno">  86 </span>            } <span class="keyword">else</span> {
+<span class="lineno">  87 </span>                <span class="keyword">val</span> sign = <span class="keyword">if</span> (delta > <span class="number">0</span>) <span class="string">"▼ "</span> <span class="keyword">else</span> <span class="keyword">if</span> (delta &lt; <span class="number">0</span>) <span class="string">"▲ "</span> <span class="keyword">else</span> <span class="string">"= "</span></pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:67</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
-<span class="lineno"> 64 </span>
-<span class="lineno"> 65 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
-<span class="lineno"> 66 </span>            <span class="keyword">val</span> sign = <span class="keyword">if</span> (delta > <span class="number">0</span>) <span class="string">"▼ "</span> <span class="keyword">else</span> <span class="keyword">if</span> (delta &lt; <span class="number">0</span>) <span class="string">"▲ "</span> <span class="keyword">else</span> <span class="string">"= "</span>
-<span class="caretline"><span class="lineno"> 67 </span>            binding.tvWeightDelta.text = <span class="string">"$sign</span><span class="warning"><span class="string">%.2f kg</span></span><span class="string">"</span>.format(abs(delta))&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 68 </span>            binding.tvWeightLabel.text = <span class="keyword">when</span> {
-<span class="lineno"> 69 </span>                delta > <span class="number">0.1</span>  -> <span class="string">"Est. weight loss this week"</span>
-<span class="lineno"> 70 </span>                delta &lt; -<span class="number">0.1</span> -> <span class="string">"Est. weight gain this week"</span></pre>
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:85</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno">  82 </span>            <span class="keyword">val</span> delta = stats.estimatedWeightDeltaKg
+<span class="lineno">  83 </span>            <span class="keyword">if</span> (delta == <span class="keyword">null</span>) {
+<span class="lineno">  84 </span>                binding.tvWeightDelta.text = <span class="string">"-- kg"</span>
+<span class="caretline"><span class="lineno">  85 </span>                binding.tvWeightLabel.text = <span class="string">"</span><span class="warning"><span class="string">Log food to see estimate</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  86 </span>            } <span class="keyword">else</span> {
+<span class="lineno">  87 </span>                <span class="keyword">val</span> sign = <span class="keyword">if</span> (delta > <span class="number">0</span>) <span class="string">"▼ "</span> <span class="keyword">else</span> <span class="keyword">if</span> (delta &lt; <span class="number">0</span>) <span class="string">"▲ "</span> <span class="keyword">else</span> <span class="string">"= "</span>
+<span class="lineno">  88 </span>                binding.tvWeightDelta.text = <span class="string">"$sign%.2f kg"</span>.format(abs(delta))
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:88</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno">  85 </span>                binding.tvWeightLabel.text = <span class="string">"Log food to see estimate"</span>
+<span class="lineno">  86 </span>            } <span class="keyword">else</span> {
+<span class="lineno">  87 </span>                <span class="keyword">val</span> sign = <span class="keyword">if</span> (delta > <span class="number">0</span>) <span class="string">"▼ "</span> <span class="keyword">else</span> <span class="keyword">if</span> (delta &lt; <span class="number">0</span>) <span class="string">"▲ "</span> <span class="keyword">else</span> <span class="string">"= "</span>
+<span class="caretline"><span class="lineno">  88 </span>                binding.tvWeightDelta.text = <span class="warning"><span class="string">"$sign%.2f kg"</span></span>.format(abs(delta))&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  89 </span>                binding.tvWeightLabel.text = <span class="keyword">when</span> {
+<span class="lineno">  90 </span>                    delta > <span class="number">0.1</span>  -> <span class="string">"Est. weight loss this week"</span>
+<span class="lineno">  91 </span>                    delta &lt; -<span class="number">0.1</span> -> <span class="string">"Est. weight gain this week"</span></pre>
+
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt">../../src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt</a>:88</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno">  85 </span>                binding.tvWeightLabel.text = <span class="string">"Log food to see estimate"</span>
+<span class="lineno">  86 </span>            } <span class="keyword">else</span> {
+<span class="lineno">  87 </span>                <span class="keyword">val</span> sign = <span class="keyword">if</span> (delta > <span class="number">0</span>) <span class="string">"▼ "</span> <span class="keyword">else</span> <span class="keyword">if</span> (delta &lt; <span class="number">0</span>) <span class="string">"▲ "</span> <span class="keyword">else</span> <span class="string">"= "</span>
+<span class="caretline"><span class="lineno">  88 </span>                binding.tvWeightDelta.text = <span class="string">"$sign</span><span class="warning"><span class="string">%.2f kg</span></span><span class="string">"</span>.format(abs(delta))&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  89 </span>                binding.tvWeightLabel.text = <span class="keyword">when</span> {
+<span class="lineno">  90 </span>                    delta > <span class="number">0.1</span>  -> <span class="string">"Est. weight loss this week"</span>
+<span class="lineno">  91 </span>                    delta &lt; -<span class="number">0.1</span> -> <span class="string">"Est. weight gain this week"</span></pre>
 
 <span class="location"><a href="../../src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt">../../src/main/java/com/gymforu/app/ui/history/FoodEntryAdapter.kt</a>:26</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
 <span class="lineno"> 23 </span>        <span class="keyword">val</span> e = getItem(pos)
@@ -1725,6 +1803,83 @@ Dismiss</button>            </div>
 <span class="lineno"> 150 </span>    }
 </pre>
 
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt">../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt</a>:133</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno"> 130 </span>            viewLifecycleOwner.lifecycleScope.launch {
+<span class="lineno"> 131 </span>                <span class="keyword">val</span> stats = viewModel.profileStats.first()
+<span class="lineno"> 132 </span>                binding.cardTargetResult.visibility = View.VISIBLE
+<span class="caretline"><span class="lineno"> 133 </span>                binding.tvDailyTarget.text = <span class="warning"><span class="string">"${</span>stats.targetCals.toInt()<span class="string">} kcal"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 134 </span>                binding.tvBmrLine.text = <span class="string">"BMR: ${</span>stats.bmr.toInt()<span class="string">} kcal / day"</span>
+<span class="lineno"> 135 </span>                binding.tvTdeeLine.text = <span class="string">"TDEE: ${</span>stats.tdee.toInt()<span class="string">} kcal / day"</span>
+<span class="lineno"> 136 </span>                
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt">../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt</a>:133</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno"> 130 </span>            viewLifecycleOwner.lifecycleScope.launch {
+<span class="lineno"> 131 </span>                <span class="keyword">val</span> stats = viewModel.profileStats.first()
+<span class="lineno"> 132 </span>                binding.cardTargetResult.visibility = View.VISIBLE
+<span class="caretline"><span class="lineno"> 133 </span>                binding.tvDailyTarget.text = <span class="string">"${</span>stats.targetCals.toInt()<span class="string">}</span><span class="warning"><span class="string"> kcal</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 134 </span>                binding.tvBmrLine.text = <span class="string">"BMR: ${</span>stats.bmr.toInt()<span class="string">} kcal / day"</span>
+<span class="lineno"> 135 </span>                binding.tvTdeeLine.text = <span class="string">"TDEE: ${</span>stats.tdee.toInt()<span class="string">} kcal / day"</span>
+<span class="lineno"> 136 </span>                
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt">../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt</a>:134</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno"> 131 </span>                <span class="keyword">val</span> stats = viewModel.profileStats.first()
+<span class="lineno"> 132 </span>                binding.cardTargetResult.visibility = View.VISIBLE
+<span class="lineno"> 133 </span>                binding.tvDailyTarget.text = <span class="string">"${</span>stats.targetCals.toInt()<span class="string">} kcal"</span>
+<span class="caretline"><span class="lineno"> 134 </span>                binding.tvBmrLine.text = <span class="warning"><span class="string">"BMR: ${</span>stats.bmr.toInt()<span class="string">} kcal / day"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 135 </span>                binding.tvTdeeLine.text = <span class="string">"TDEE: ${</span>stats.tdee.toInt()<span class="string">} kcal / day"</span>
+<span class="lineno"> 136 </span>                
+<span class="lineno"> 137 </span>                binding.tvGoalBadge.text = <span class="keyword">when</span> (stats.goal) {
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt">../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt</a>:134</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno"> 131 </span>                <span class="keyword">val</span> stats = viewModel.profileStats.first()
+<span class="lineno"> 132 </span>                binding.cardTargetResult.visibility = View.VISIBLE
+<span class="lineno"> 133 </span>                binding.tvDailyTarget.text = <span class="string">"${</span>stats.targetCals.toInt()<span class="string">} kcal"</span>
+<span class="caretline"><span class="lineno"> 134 </span>                binding.tvBmrLine.text = <span class="string">"</span><span class="warning"><span class="string">BMR: </span></span><span class="string">${</span>stats.bmr.toInt()<span class="string">} kcal / day"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 135 </span>                binding.tvTdeeLine.text = <span class="string">"TDEE: ${</span>stats.tdee.toInt()<span class="string">} kcal / day"</span>
+<span class="lineno"> 136 </span>                
+<span class="lineno"> 137 </span>                binding.tvGoalBadge.text = <span class="keyword">when</span> (stats.goal) {
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt">../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt</a>:134</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno"> 131 </span>                <span class="keyword">val</span> stats = viewModel.profileStats.first()
+<span class="lineno"> 132 </span>                binding.cardTargetResult.visibility = View.VISIBLE
+<span class="lineno"> 133 </span>                binding.tvDailyTarget.text = <span class="string">"${</span>stats.targetCals.toInt()<span class="string">} kcal"</span>
+<span class="caretline"><span class="lineno"> 134 </span>                binding.tvBmrLine.text = <span class="string">"BMR: ${</span>stats.bmr.toInt()<span class="string">}</span><span class="warning"><span class="string"> kcal / day</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 135 </span>                binding.tvTdeeLine.text = <span class="string">"TDEE: ${</span>stats.tdee.toInt()<span class="string">} kcal / day"</span>
+<span class="lineno"> 136 </span>                
+<span class="lineno"> 137 </span>                binding.tvGoalBadge.text = <span class="keyword">when</span> (stats.goal) {
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt">../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt</a>:135</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno"> 132 </span>                binding.cardTargetResult.visibility = View.VISIBLE
+<span class="lineno"> 133 </span>                binding.tvDailyTarget.text = <span class="string">"${</span>stats.targetCals.toInt()<span class="string">} kcal"</span>
+<span class="lineno"> 134 </span>                binding.tvBmrLine.text = <span class="string">"BMR: ${</span>stats.bmr.toInt()<span class="string">} kcal / day"</span>
+<span class="caretline"><span class="lineno"> 135 </span>                binding.tvTdeeLine.text = <span class="warning"><span class="string">"TDEE: ${</span>stats.tdee.toInt()<span class="string">} kcal / day"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 136 </span>                
+<span class="lineno"> 137 </span>                binding.tvGoalBadge.text = <span class="keyword">when</span> (stats.goal) {
+<span class="lineno"> 138 </span>                    <span class="string">"Lose"</span> -> <span class="string">"Deficit"</span></pre>
+
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt">../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt</a>:135</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno"> 132 </span>                binding.cardTargetResult.visibility = View.VISIBLE
+<span class="lineno"> 133 </span>                binding.tvDailyTarget.text = <span class="string">"${</span>stats.targetCals.toInt()<span class="string">} kcal"</span>
+<span class="lineno"> 134 </span>                binding.tvBmrLine.text = <span class="string">"BMR: ${</span>stats.bmr.toInt()<span class="string">} kcal / day"</span>
+<span class="caretline"><span class="lineno"> 135 </span>                binding.tvTdeeLine.text = <span class="string">"</span><span class="warning"><span class="string">TDEE: </span></span><span class="string">${</span>stats.tdee.toInt()<span class="string">} kcal / day"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 136 </span>                
+<span class="lineno"> 137 </span>                binding.tvGoalBadge.text = <span class="keyword">when</span> (stats.goal) {
+<span class="lineno"> 138 </span>                    <span class="string">"Lose"</span> -> <span class="string">"Deficit"</span></pre>
+
+<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt">../../src/main/java/com/gymforu/app/ui/more/SettingsFragment.kt</a>:135</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno"> 132 </span>                binding.cardTargetResult.visibility = View.VISIBLE
+<span class="lineno"> 133 </span>                binding.tvDailyTarget.text = <span class="string">"${</span>stats.targetCals.toInt()<span class="string">} kcal"</span>
+<span class="lineno"> 134 </span>                binding.tvBmrLine.text = <span class="string">"BMR: ${</span>stats.bmr.toInt()<span class="string">} kcal / day"</span>
+<span class="caretline"><span class="lineno"> 135 </span>                binding.tvTdeeLine.text = <span class="string">"TDEE: ${</span>stats.tdee.toInt()<span class="string">}</span><span class="warning"><span class="string"> kcal / day</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 136 </span>                
+<span class="lineno"> 137 </span>                binding.tvGoalBadge.text = <span class="keyword">when</span> (stats.goal) {
+<span class="lineno"> 138 </span>                    <span class="string">"Lose"</span> -> <span class="string">"Deficit"</span></pre>
+
 <span class="location"><a href="../../src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt">../../src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt</a>:171</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
 <span class="lineno"> 168 </span>    }
 <span class="lineno"> 169 </span> 
@@ -1785,47 +1940,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 188 </span>  viewModel.todayEntry.observe(viewLifecycleOwner) { e ->
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt">../../src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt</a>:185</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
-<span class="lineno"> 182 </span>      <span class="keyword">val</span> daysHit = data.count { it.steps >= viewModel.dailyGoal }
-<span class="lineno"> 183 </span>      <span class="keyword">val</span> total   = data.sumOf { it.steps }
-<span class="lineno"> 184 </span>      binding.tvGoalSummary.text =
-<span class="caretline"><span class="lineno"> 185 </span>          <span class="string">"You hit your goal on $daysHit</span><span class="warning"><span class="string"> days, and took a total of %,d steps</span></span><span class="string">"</span>.format(total)&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 186 </span>  }
-<span class="lineno"> 187 </span>
-<span class="lineno"> 188 </span>  viewModel.todayEntry.observe(viewLifecycleOwner) { e ->
-</pre>
-
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt">../../src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt</a>:190</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
-<span class="lineno"> 187 </span> 
-<span class="lineno"> 188 </span>        viewModel.todayEntry.observe(viewLifecycleOwner) { e ->
-<span class="lineno"> 189 </span>            binding.tvStepsToday.text = <span class="string">"%,d"</span>.format(e?.steps ?: <span class="number">0</span>)
-<span class="caretline"><span class="lineno"> 190 </span>            binding.tvDistance.text = <span class="string">"</span><span class="warning"><span class="string">%.2f km</span></span><span class="string">"</span>.format(e?.distanceKm ?: <span class="number">0.0</span>)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 191 </span>            binding.tvStepCalories.text = <span class="string">"${</span>(e?.caloriesBurned ?: <span class="number">0.0</span>).toInt()<span class="string">} kcal"</span>
-<span class="lineno"> 192 </span>        }
-<span class="lineno"> 193 </span> 
-</pre>
-
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt">../../src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt</a>:191</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
-<span class="lineno"> 188 </span>        viewModel.todayEntry.observe(viewLifecycleOwner) { e ->
-<span class="lineno"> 189 </span>            binding.tvStepsToday.text = <span class="string">"%,d"</span>.format(e?.steps ?: <span class="number">0</span>)
-<span class="lineno"> 190 </span>            binding.tvDistance.text = <span class="string">"%.2f km"</span>.format(e?.distanceKm ?: <span class="number">0.0</span>)
-<span class="caretline"><span class="lineno"> 191 </span>            binding.tvStepCalories.text = <span class="warning"><span class="string">"${</span>(e?.caloriesBurned ?: <span class="number">0.0</span>).toInt()<span class="string">} kcal"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 192 </span>        }
-<span class="lineno"> 193 </span> 
-<span class="lineno"> 194 </span>        viewModel.logResult.observe(viewLifecycleOwner) { msg ->
-</pre>
-
-<span class="location"><a href="../../src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt">../../src/main/java/com/gymforu/app/ui/steps/StepsFragment.kt</a>:191</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
-<span class="lineno"> 188 </span>        viewModel.todayEntry.observe(viewLifecycleOwner) { e ->
-<span class="lineno"> 189 </span>            binding.tvStepsToday.text = <span class="string">"%,d"</span>.format(e?.steps ?: <span class="number">0</span>)
-<span class="lineno"> 190 </span>            binding.tvDistance.text = <span class="string">"%.2f km"</span>.format(e?.distanceKm ?: <span class="number">0.0</span>)
-<span class="caretline"><span class="lineno"> 191 </span>            binding.tvStepCalories.text = <span class="string">"${</span>(e?.caloriesBurned ?: <span class="number">0.0</span>).toInt()<span class="string">}</span><span class="warning"><span class="string"> kcal</span></span><span class="string">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 192 </span>        }
-<span class="lineno"> 193 </span> 
-<span class="lineno"> 194 </span>        viewModel.logResult.observe(viewLifecycleOwner) { msg ->
-</pre>
-
-</div>
+<br/><b>NOTE: 4 results omitted.</b><br/><br/></div>
 </div>
 <div class="metadata"><div class="explanation" id="explanationSetTextI18n" style="display: none;">
 When calling <code>TextView#setText</code><br/>
@@ -1913,7 +2028,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 18 </span><span class="tag">&lt;/menu></span>
 </pre>
 
-<button class="mdl-button mdl-js-button mdl-button--primary" id="HardcodedTextDivLink" onclick="reveal('HardcodedTextDiv');" />+ 87 More Occurrences...</button>
+<button class="mdl-button mdl-js-button mdl-button--primary" id="HardcodedTextDivLink" onclick="reveal('HardcodedTextDiv');" />+ 100 More Occurrences...</button>
 <div id="HardcodedTextDiv" style="display: none">
 <span class="location"><a href="../../src/main/res/layout/fragment_dashboard.xml">../../src/main/res/layout/fragment_dashboard.xml</a>:34</span>: <span class="message">Hardcoded string "00:00", should use <code>@string</code> resource</span><br /><pre class="errorlines">
 <span class="lineno">  31 </span><span class="attribute">                    </span><span class="prefix">android:</span><span class="attribute">id</span>=<span class="value">"@+id/tv_clock"</span>
@@ -2341,7 +2456,7 @@ Dismiss</button>            </div>
 <span class="lineno"> 103 </span>        <span class="prefix">app:</span><span class="attribute">icon</span>=<span class="value">"@drawable/ic_more"</span> />
 </pre>
 
-<br/><b>NOTE: 42 results omitted.</b><br/><br/></div>
+<br/><b>NOTE: 55 results omitted.</b><br/><br/></div>
 </div>
 <div class="metadata"><div class="explanation" id="explanationHardcodedText" style="display: none;">
 Hardcoding text attributes directly in layout files is bad for several reasons:<br/>

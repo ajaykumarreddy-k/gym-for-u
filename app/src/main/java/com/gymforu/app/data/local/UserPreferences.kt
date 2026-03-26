@@ -26,6 +26,8 @@ class UserPreferences @Inject constructor(@ApplicationContext context: Context) 
     val AGE_KEY = intPreferencesKey("age")
     val HEIGHT_CM_KEY = intPreferencesKey("height_cm")
     val GENDER_KEY = stringPreferencesKey("gender")
+    val ACTIVITY_KEY = stringPreferencesKey("activity")
+    val GOAL_KEY = stringPreferencesKey("goal")
  
     val appTheme: Flow<String> = dataStore.data.map { it[APP_THEME_KEY] ?: "system" }
     val weightKg: Flow<Double> = dataStore.data.map { it[WEIGHT_KG_KEY] ?: 70.0 }
@@ -33,6 +35,8 @@ class UserPreferences @Inject constructor(@ApplicationContext context: Context) 
     val age: Flow<Int> = dataStore.data.map { it[AGE_KEY] ?: 25 }
     val heightCm: Flow<Int> = dataStore.data.map { it[HEIGHT_CM_KEY] ?: 170 }
     val gender: Flow<String> = dataStore.data.map { it[GENDER_KEY] ?: "male" }
+    val activityLevel: Flow<String> = dataStore.data.map { it[ACTIVITY_KEY] ?: "Sedentary" }
+    val goal: Flow<String> = dataStore.data.map { it[GOAL_KEY] ?: "Maintain" }
  
     suspend fun saveTheme(theme: String) {
         dataStore.edit { it[APP_THEME_KEY] = theme }
@@ -46,11 +50,14 @@ class UserPreferences @Inject constructor(@ApplicationContext context: Context) 
         dataStore.edit { it[GEMINI_KEY] = key }
     }
 
-    suspend fun saveProfile(age: Int, height: Int, gender: String) {
+    suspend fun saveProfile(age: Int, height: Int, gender: String, weight: Double, activity: String, goal: String) {
         dataStore.edit {
             it[AGE_KEY] = age
             it[HEIGHT_CM_KEY] = height
             it[GENDER_KEY] = gender
+            it[WEIGHT_KG_KEY] = weight
+            it[ACTIVITY_KEY] = activity
+            it[GOAL_KEY] = goal
         }
     }
 }
