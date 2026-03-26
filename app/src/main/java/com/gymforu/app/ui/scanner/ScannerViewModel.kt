@@ -1,12 +1,15 @@
 package com.gymforu.app.ui.scanner
 
-import android.net.Uri
+import android.graphics.Bitmap
 import androidx.lifecycle.*
 import com.gymforu.app.data.model.FoodEntry
 import com.gymforu.app.data.repository.FoodRepository
 import com.gymforu.app.data.repository.GeminiRepository
+import com.gymforu.app.data.repository.TFLiteRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.time.LocalDate
 import javax.inject.Inject
 
@@ -16,7 +19,8 @@ data class LogEvent(val message: String, val isError: Boolean = false)
 @HiltViewModel
 class ScannerViewModel @Inject constructor(
     private val foodRepo: FoodRepository,
-    private val geminiRepo: GeminiRepository
+    private val geminiRepo: GeminiRepository,
+    private val tfliteRepo: TFLiteRepository
 ) : ViewModel() {
 
     private val _logEvent = MutableLiveData<LogEvent?>()
@@ -58,17 +62,26 @@ class ScannerViewModel @Inject constructor(
         }
     }
 
-    // ── AI PHOTO (Gemini Vision) ──────────────────────────────────
-    fun analyzePhotoAndLog(uri: Uri?) {
-        uri ?: return
+    // ── AI PHOTO (Local TFLite ONLY) ───────────────────────────────
+    fun analyzePhotoAndLog(bitmap: Bitmap) {
         viewModelScope.launch {
             _isLoading.value = true
             try {
-                val food = geminiRepo.analyzeFood(uri)
-                autoLog(food)
+                // 1. Try local TFLite model (fast, offline)
+                val localResult = withContext(Dispatchers.Default) {
+                    tfliteRepo.classify(bitmap)
+                }
+
+                if (localResult != null) {
+                    autoLog(localResult)
+                } else {
+                    _logEvent.postValue(LogEvent(
+                        "AI is not confident. Make sure the food is clear in the photo.",
+                        isError = true))
+                }
             } catch (e: Exception) {
                 _logEvent.postValue(LogEvent(
-                    "AI could not identify food: ${e.message}",
+                    "AI processing failed: ${e.message}",
                     isError = true))
             } finally {
                 _isLoading.postValue(false)
@@ -104,7 +117,7 @@ class ScannerViewModel @Inject constructor(
         foodRepo.insert(entry)
         val kcal = entry.calories.toInt()
         val src = when (food.source) {
-            ScanSource.GEMINI_PHOTO -> "AI Photo"
+            ScanSource.GEMINI_PHOTO -> "AI"
             ScanSource.QR_FOOD -> "QR"
             else -> "Barcode"
         }

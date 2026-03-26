@@ -32,6 +32,9 @@ public final class FragmentDashboardBinding implements ViewBinding {
   public final MaterialButton btnGoSteps;
 
   @NonNull
+  public final MaterialCardView cardIntake;
+
+  @NonNull
   public final MaterialCardView cardWeightDelta;
 
   @NonNull
@@ -78,17 +81,18 @@ public final class FragmentDashboardBinding implements ViewBinding {
 
   private FragmentDashboardBinding(@NonNull NestedScrollView rootView,
       @NonNull MaterialButton btnAiFood, @NonNull MaterialButton btnGoScanner,
-      @NonNull MaterialButton btnGoSteps, @NonNull MaterialCardView cardWeightDelta,
-      @NonNull LinearProgressIndicator progressIntake, @NonNull TextView tvAvgCals,
-      @NonNull TextView tvC, @NonNull TextView tvCaloriesToday, @NonNull TextView tvClock,
-      @NonNull TextView tvDate, @NonNull TextView tvDistanceToday, @NonNull TextView tvF,
-      @NonNull TextView tvIntakeToday, @NonNull TextView tvP, @NonNull TextView tvStepsToday,
-      @NonNull TextView tvTotalCals, @NonNull TextView tvWeightDelta,
-      @NonNull TextView tvWeightLabel) {
+      @NonNull MaterialButton btnGoSteps, @NonNull MaterialCardView cardIntake,
+      @NonNull MaterialCardView cardWeightDelta, @NonNull LinearProgressIndicator progressIntake,
+      @NonNull TextView tvAvgCals, @NonNull TextView tvC, @NonNull TextView tvCaloriesToday,
+      @NonNull TextView tvClock, @NonNull TextView tvDate, @NonNull TextView tvDistanceToday,
+      @NonNull TextView tvF, @NonNull TextView tvIntakeToday, @NonNull TextView tvP,
+      @NonNull TextView tvStepsToday, @NonNull TextView tvTotalCals,
+      @NonNull TextView tvWeightDelta, @NonNull TextView tvWeightLabel) {
     this.rootView = rootView;
     this.btnAiFood = btnAiFood;
     this.btnGoScanner = btnGoScanner;
     this.btnGoSteps = btnGoSteps;
+    this.cardIntake = cardIntake;
     this.cardWeightDelta = cardWeightDelta;
     this.progressIntake = progressIntake;
     this.tvAvgCals = tvAvgCals;
@@ -148,6 +152,12 @@ public final class FragmentDashboardBinding implements ViewBinding {
       id = R.id.btn_go_steps;
       MaterialButton btnGoSteps = ViewBindings.findChildViewById(rootView, id);
       if (btnGoSteps == null) {
+        break missingId;
+      }
+
+      id = R.id.card_intake;
+      MaterialCardView cardIntake = ViewBindings.findChildViewById(rootView, id);
+      if (cardIntake == null) {
         break missingId;
       }
 
@@ -242,8 +252,8 @@ public final class FragmentDashboardBinding implements ViewBinding {
       }
 
       return new FragmentDashboardBinding((NestedScrollView) rootView, btnAiFood, btnGoScanner,
-          btnGoSteps, cardWeightDelta, progressIntake, tvAvgCals, tvC, tvCaloriesToday, tvClock,
-          tvDate, tvDistanceToday, tvF, tvIntakeToday, tvP, tvStepsToday, tvTotalCals,
+          btnGoSteps, cardIntake, cardWeightDelta, progressIntake, tvAvgCals, tvC, tvCaloriesToday,
+          tvClock, tvDate, tvDistanceToday, tvF, tvIntakeToday, tvP, tvStepsToday, tvTotalCals,
           tvWeightDelta, tvWeightLabel);
     }
     String missingId = rootView.getResources().getResourceName(id);

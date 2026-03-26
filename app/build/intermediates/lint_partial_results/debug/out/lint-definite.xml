@@ -35,12 +35,12 @@
         message="Hardcoded string &quot;Intake&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="78"
+            line="81"
             column="25"
-            startOffset="3193"
-            endLine="78"
+            startOffset="3321"
+            endLine="81"
             endColumn="46"
-            endOffset="3214"/>
+            endOffset="3342"/>
     </incident>
 
     <incident
@@ -49,12 +49,12 @@
         message="Hardcoded string &quot;0 kcal&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="87"
+            line="90"
             column="25"
-            startOffset="3636"
-            endLine="87"
+            startOffset="3764"
+            endLine="90"
             endColumn="46"
-            endOffset="3657"/>
+            endOffset="3785"/>
     </incident>
 
     <incident
@@ -63,12 +63,12 @@
         message="Hardcoded string &quot;P 0g&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="108"
+            line="111"
             column="155"
-            startOffset="4801"
-            endLine="108"
+            startOffset="4929"
+            endLine="111"
             endColumn="174"
-            endOffset="4820"/>
+            endOffset="4948"/>
     </incident>
 
     <incident
@@ -77,12 +77,12 @@
         message="Avoid using sizes smaller than `11sp`: `10sp`">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="108"
+            line="111"
             column="131"
-            startOffset="4777"
-            endLine="108"
+            startOffset="4905"
+            endLine="111"
             endColumn="154"
-            endOffset="4800"/>
+            endOffset="4928"/>
     </incident>
 
     <incident
@@ -91,12 +91,12 @@
         message="Hardcoded string &quot;C 0g&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="109"
+            line="112"
             column="155"
-            startOffset="5008"
-            endLine="109"
+            startOffset="5136"
+            endLine="112"
             endColumn="174"
-            endOffset="5027"/>
+            endOffset="5155"/>
     </incident>
 
     <incident
@@ -105,12 +105,12 @@
         message="Avoid using sizes smaller than `11sp`: `10sp`">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="109"
+            line="112"
             column="131"
-            startOffset="4984"
-            endLine="109"
+            startOffset="5112"
+            endLine="112"
             endColumn="154"
-            endOffset="5007"/>
+            endOffset="5135"/>
     </incident>
 
     <incident
@@ -119,12 +119,12 @@
         message="Hardcoded string &quot;F 0g&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="110"
+            line="113"
             column="155"
-            startOffset="5215"
-            endLine="110"
+            startOffset="5343"
+            endLine="113"
             endColumn="174"
-            endOffset="5234"/>
+            endOffset="5362"/>
     </incident>
 
     <incident
@@ -133,12 +133,12 @@
         message="Avoid using sizes smaller than `11sp`: `10sp`">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="110"
+            line="113"
             column="131"
-            startOffset="5191"
-            endLine="110"
+            startOffset="5319"
+            endLine="113"
             endColumn="154"
-            endOffset="5214"/>
+            endOffset="5342"/>
     </incident>
 
     <incident
@@ -147,12 +147,12 @@
         message="Hardcoded string &quot;Burned&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="134"
+            line="137"
             column="25"
-            startOffset="6239"
-            endLine="134"
+            startOffset="6367"
+            endLine="137"
             endColumn="46"
-            endOffset="6260"/>
+            endOffset="6388"/>
     </incident>
 
     <incident
@@ -161,12 +161,12 @@
         message="Hardcoded string &quot;0 kcal&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="143"
+            line="146"
             column="25"
-            startOffset="6660"
-            endLine="143"
+            startOffset="6788"
+            endLine="146"
             endColumn="46"
-            endOffset="6681"/>
+            endOffset="6809"/>
     </incident>
 
     <incident
@@ -175,12 +175,12 @@
         message="Hardcoded string &quot;0 steps&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="152"
+            line="155"
             column="25"
-            startOffset="7080"
-            endLine="152"
+            startOffset="7208"
+            endLine="155"
             endColumn="47"
-            endOffset="7102"/>
+            endOffset="7230"/>
     </incident>
 
     <incident
@@ -189,12 +189,12 @@
         message="Hardcoded string &quot;0.00 km&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="160"
+            line="163"
             column="25"
-            startOffset="7469"
-            endLine="160"
+            startOffset="7597"
+            endLine="163"
             endColumn="47"
-            endOffset="7491"/>
+            endOffset="7619"/>
     </incident>
 
     <incident
@@ -203,12 +203,12 @@
         message="Hardcoded string &quot;This Week&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="171"
+            line="174"
             column="13"
-            startOffset="7907"
-            endLine="171"
+            startOffset="8035"
+            endLine="174"
             endColumn="37"
-            endOffset="7931"/>
+            endOffset="8059"/>
     </incident>
 
     <incident
@@ -224,12 +224,12 @@
             value="false"/>
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="192"
+            line="195"
             column="18"
-            startOffset="8709"
-            endLine="192"
+            startOffset="8837"
+            endLine="195"
             endColumn="30"
-            endOffset="8721"/>
+            endOffset="8849"/>
     </incident>
 
     <incident
@@ -238,12 +238,12 @@
         message="Hardcoded string &quot;Avg Calories/day&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="206"
+            line="209"
             column="29"
-            startOffset="9388"
-            endLine="206"
+            startOffset="9516"
+            endLine="209"
             endColumn="60"
-            endOffset="9419"/>
+            endOffset="9547"/>
     </incident>
 
     <incident
@@ -252,12 +252,12 @@
         message="Hardcoded string &quot;— kcal&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="213"
+            line="216"
             column="29"
-            startOffset="9791"
-            endLine="213"
+            startOffset="9919"
+            endLine="216"
             endColumn="50"
-            endOffset="9812"/>
+            endOffset="9940"/>
     </incident>
 
     <incident
@@ -266,12 +266,12 @@
         message="Hardcoded string &quot;Total Burned&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="227"
+            line="230"
             column="29"
-            startOffset="10470"
-            endLine="227"
+            startOffset="10598"
+            endLine="230"
             endColumn="56"
-            endOffset="10497"/>
+            endOffset="10625"/>
     </incident>
 
     <incident
@@ -280,12 +280,12 @@
         message="Hardcoded string &quot;— kcal&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="234"
+            line="237"
             column="29"
-            startOffset="10871"
-            endLine="234"
+            startOffset="10999"
+            endLine="237"
             endColumn="50"
-            endOffset="10892"/>
+            endOffset="11020"/>
     </incident>
 
     <incident
@@ -294,12 +294,12 @@
         message="Hardcoded string &quot;Estimated weight change&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="260"
+            line="263"
             column="29"
-            startOffset="12203"
-            endLine="260"
+            startOffset="12331"
+            endLine="263"
             endColumn="67"
-            endOffset="12241"/>
+            endOffset="12369"/>
     </incident>
 
     <incident
@@ -308,12 +308,12 @@
         message="Hardcoded string &quot;0.00 kg&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="267"
+            line="270"
             column="29"
-            startOffset="12628"
-            endLine="267"
+            startOffset="12756"
+            endLine="270"
             endColumn="51"
-            endOffset="12650"/>
+            endOffset="12778"/>
     </incident>
 
     <incident
@@ -322,12 +322,12 @@
         message="Hardcoded string &quot;Quick Actions&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="280"
+            line="283"
             column="13"
-            startOffset="13190"
-            endLine="280"
+            startOffset="13318"
+            endLine="283"
             endColumn="41"
-            endOffset="13218"/>
+            endOffset="13346"/>
     </incident>
 
     <incident
@@ -336,12 +336,12 @@
         message="Hardcoded string &quot;Steps&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="298"
+            line="301"
             column="17"
-            startOffset="13899"
-            endLine="298"
+            startOffset="14027"
+            endLine="301"
             endColumn="37"
-            endOffset="13919"/>
+            endOffset="14047"/>
     </incident>
 
     <incident
@@ -350,12 +350,12 @@
         message="Hardcoded string &quot;Scan&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="312"
+            line="315"
             column="17"
-            startOffset="14521"
-            endLine="312"
+            startOffset="14649"
+            endLine="315"
             endColumn="36"
-            endOffset="14540"/>
+            endOffset="14668"/>
     </incident>
 
     <incident
@@ -364,12 +364,12 @@
         message="Hardcoded string &quot;AI Food&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_dashboard.xml"
-            line="325"
+            line="328"
             column="17"
-            startOffset="15099"
-            endLine="325"
+            startOffset="15227"
+            endLine="328"
             endColumn="39"
-            endOffset="15121"/>
+            endOffset="15249"/>
     </incident>
 
     <incident
@@ -847,40 +847,12 @@
         message="Hardcoded string &quot;Point your camera at a barcode or QR code&quot;, should use `@string` resource">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_scanner.xml"
-            line="30"
+            line="31"
             column="9"
-            startOffset="1093"
-            endLine="30"
+            startOffset="1156"
+            endLine="31"
             endColumn="65"
-            endOffset="1149"/>
-    </incident>
-
-    <incident
-        id="HardcodedText"
-        severity="warning"
-        message="Hardcoded string &quot;Barcode&quot;, should use `@string` resource">
-        <location
-            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_scanner.xml"
-            line="69"
-            column="21"
-            startOffset="2765"
-            endLine="69"
-            endColumn="43"
-            endOffset="2787"/>
-    </incident>
-
-    <incident
-        id="HardcodedText"
-        severity="warning"
-        message="Hardcoded string &quot;AI Photo&quot;, should use `@string` resource">
-        <location
-            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_scanner.xml"
-            line="77"
-            column="21"
-            startOffset="3171"
-            endLine="77"
-            endColumn="44"
-            endOffset="3194"/>
+            endOffset="1212"/>
     </incident>
 
     <incident
@@ -903,12 +875,40 @@
         </fix-alternatives>
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_scanner.xml"
-            line="84"
+            line="43"
             column="6"
-            startOffset="3413"
-            endLine="84"
+            startOffset="1684"
+            endLine="43"
             endColumn="75"
-            endOffset="3482"/>
+            endOffset="1753"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Barcode&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_scanner.xml"
+            line="86"
+            column="21"
+            startOffset="3554"
+            endLine="86"
+            endColumn="43"
+            endOffset="3576"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;AI Photo&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_scanner.xml"
+            line="94"
+            column="21"
+            startOffset="3960"
+            endLine="94"
+            endColumn="44"
+            endOffset="3983"/>
     </incident>
 
     <incident
@@ -1945,8 +1945,8 @@
             column="38"
             startOffset="3513"
             endLine="79"
-            endColumn="80"
-            endOffset="3555"/>
+            endColumn="68"
+            endOffset="3543"/>
     </incident>
 
     <incident
@@ -1956,11 +1956,11 @@
         <location
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
             line="79"
-            column="74"
-            startOffset="3549"
+            column="62"
+            startOffset="3537"
             endLine="79"
-            endColumn="79"
-            endOffset="3554"/>
+            endColumn="67"
+            endOffset="3542"/>
     </incident>
 
     <incident
@@ -1971,10 +1971,10 @@
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
             line="80"
             column="40"
-            startOffset="3595"
+            startOffset="3583"
             endLine="80"
             endColumn="79"
-            endOffset="3634"/>
+            endOffset="3622"/>
     </incident>
 
     <incident
@@ -1985,10 +1985,10 @@
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
             line="80"
             column="73"
-            startOffset="3628"
+            startOffset="3616"
             endLine="80"
             endColumn="78"
-            endOffset="3633"/>
+            endOffset="3621"/>
     </incident>
 
     <incident
@@ -1999,10 +1999,10 @@
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
             line="84"
             column="47"
-            startOffset="3769"
+            startOffset="3757"
             endLine="84"
             endColumn="52"
-            endOffset="3774"/>
+            endOffset="3762"/>
     </incident>
 
     <incident
@@ -2013,10 +2013,10 @@
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
             line="85"
             column="47"
-            startOffset="3822"
+            startOffset="3810"
             endLine="85"
             endColumn="71"
-            endOffset="3846"/>
+            endOffset="3834"/>
     </incident>
 
     <incident
@@ -2027,10 +2027,10 @@
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
             line="88"
             column="46"
-            startOffset="3996"
+            startOffset="3984"
             endLine="88"
             endColumn="60"
-            endOffset="4010"/>
+            endOffset="3998"/>
     </incident>
 
     <incident
@@ -2041,10 +2041,10 @@
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
             line="88"
             column="52"
-            startOffset="4002"
+            startOffset="3990"
             endLine="88"
             endColumn="59"
-            endOffset="4009"/>
+            endOffset="3997"/>
     </incident>
 
     <incident
@@ -2626,12 +2626,12 @@
             url="https://developer.android.com/studio/build/migrate-to-ksp"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="75"
+            line="79"
             column="5"
-            startOffset="1892"
-            endLine="75"
+            startOffset="1945"
+            endLine="79"
             endColumn="45"
-            endOffset="1932"/>
+            endOffset="1985"/>
     </incident>
 
     <incident
@@ -2645,12 +2645,12 @@
             replacement="1.18.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="58"
+            line="62"
             column="20"
-            startOffset="1168"
-            endLine="58"
+            startOffset="1221"
+            endLine="62"
             endColumn="51"
-            endOffset="1199"/>
+            endOffset="1252"/>
     </incident>
 
     <incident
@@ -2664,12 +2664,12 @@
             replacement="1.7.1"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="59"
+            line="63"
             column="20"
-            startOffset="1219"
-            endLine="59"
+            startOffset="1272"
+            endLine="63"
             endColumn="56"
-            endOffset="1255"/>
+            endOffset="1308"/>
     </incident>
 
     <incident
@@ -2683,12 +2683,12 @@
             replacement="1.13.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="60"
+            line="64"
             column="20"
-            startOffset="1275"
-            endLine="60"
+            startOffset="1328"
+            endLine="64"
             endColumn="65"
-            endOffset="1320"/>
+            endOffset="1373"/>
     </incident>
 
     <incident
@@ -2702,12 +2702,12 @@
             replacement="2.2.1"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="61"
+            line="65"
             column="20"
-            startOffset="1340"
-            endLine="61"
+            startOffset="1393"
+            endLine="65"
             endColumn="70"
-            endOffset="1390"/>
+            endOffset="1443"/>
     </incident>
 
     <incident
@@ -2721,12 +2721,12 @@
             replacement="2.9.7"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="64"
+            line="68"
             column="20"
-            startOffset="1429"
-            endLine="64"
+            startOffset="1482"
+            endLine="68"
             endColumn="71"
-            endOffset="1480"/>
+            endOffset="1533"/>
     </incident>
 
     <incident
@@ -2740,12 +2740,12 @@
             replacement="2.9.7"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="65"
+            line="69"
             column="20"
-            startOffset="1500"
-            endLine="65"
+            startOffset="1553"
+            endLine="69"
             endColumn="65"
-            endOffset="1545"/>
+            endOffset="1598"/>
     </incident>
 
     <incident
@@ -2759,12 +2759,12 @@
             replacement="2.10.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="68"
+            line="72"
             column="20"
-            startOffset="1583"
-            endLine="68"
+            startOffset="1636"
+            endLine="72"
             endColumn="70"
-            endOffset="1633"/>
+            endOffset="1686"/>
     </incident>
 
     <incident
@@ -2778,12 +2778,12 @@
             replacement="2.10.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="69"
+            line="73"
             column="20"
-            startOffset="1653"
-            endLine="69"
+            startOffset="1706"
+            endLine="73"
             endColumn="69"
-            endOffset="1702"/>
+            endOffset="1755"/>
     </incident>
 
     <incident
@@ -2797,12 +2797,12 @@
             replacement="2.10.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="70"
+            line="74"
             column="20"
-            startOffset="1722"
-            endLine="70"
+            startOffset="1775"
+            endLine="74"
             endColumn="68"
-            endOffset="1770"/>
+            endOffset="1823"/>
     </incident>
 
     <incident
@@ -2816,12 +2816,12 @@
             replacement="2.8.4"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="73"
+            line="77"
             column="20"
-            startOffset="1803"
-            endLine="73"
+            startOffset="1856"
+            endLine="77"
             endColumn="54"
-            endOffset="1837"/>
+            endOffset="1890"/>
     </incident>
 
     <incident
@@ -2835,12 +2835,12 @@
             replacement="2.8.4"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="74"
+            line="78"
             column="20"
-            startOffset="1857"
-            endLine="74"
+            startOffset="1910"
+            endLine="78"
             endColumn="50"
-            endOffset="1887"/>
+            endOffset="1940"/>
     </incident>
 
     <incident
@@ -2854,12 +2854,12 @@
             replacement="2.8.4"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="75"
+            line="79"
             column="10"
-            startOffset="1897"
-            endLine="75"
+            startOffset="1950"
+            endLine="79"
             endColumn="45"
-            endOffset="1932"/>
+            endOffset="1985"/>
     </incident>
 
     <incident
@@ -2873,12 +2873,12 @@
             replacement="2.11.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="78"
+            line="82"
             column="20"
-            startOffset="1971"
-            endLine="78"
+            startOffset="2024"
+            endLine="82"
             endColumn="59"
-            endOffset="2010"/>
+            endOffset="2063"/>
     </incident>
 
     <incident
@@ -2892,12 +2892,12 @@
             replacement="2.11.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="79"
+            line="83"
             column="20"
-            startOffset="2030"
-            endLine="79"
+            startOffset="2083"
+            endLine="83"
             endColumn="65"
-            endOffset="2075"/>
+            endOffset="2128"/>
     </incident>
 
     <incident
@@ -2911,12 +2911,12 @@
             replacement="17.3.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="87"
+            line="91"
             column="20"
-            startOffset="2315"
-            endLine="87"
+            startOffset="2368"
+            endLine="91"
             endColumn="62"
-            endOffset="2357"/>
+            endOffset="2410"/>
     </incident>
 
     <incident
@@ -2930,12 +2930,12 @@
             replacement="1.6.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="88"
+            line="92"
             column="20"
-            startOffset="2377"
-            endLine="88"
+            startOffset="2430"
+            endLine="92"
             endColumn="58"
-            endOffset="2415"/>
+            endOffset="2468"/>
     </incident>
 
     <incident
@@ -2949,12 +2949,12 @@
             replacement="1.6.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="89"
+            line="93"
             column="20"
-            startOffset="2435"
-            endLine="89"
+            startOffset="2488"
+            endLine="93"
             endColumn="60"
-            endOffset="2475"/>
+            endOffset="2528"/>
     </incident>
 
     <incident
@@ -2968,12 +2968,12 @@
             replacement="1.6.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="90"
+            line="94"
             column="20"
-            startOffset="2495"
-            endLine="90"
+            startOffset="2548"
+            endLine="94"
             endColumn="55"
-            endOffset="2530"/>
+            endOffset="2583"/>
     </incident>
 
     <incident
@@ -2987,12 +2987,12 @@
             replacement="1.2.1"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="93"
+            line="97"
             column="20"
-            startOffset="2568"
-            endLine="93"
+            startOffset="2621"
+            endLine="97"
             endColumn="68"
-            endOffset="2616"/>
+            endOffset="2669"/>
     </incident>
 
     <incident
@@ -3006,12 +3006,12 @@
             replacement="1.8.1"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="96"
+            line="100"
             column="20"
-            startOffset="2655"
-            endLine="96"
+            startOffset="2708"
+            endLine="100"
             endColumn="76"
-            endOffset="2711"/>
+            endOffset="2764"/>
     </incident>
 
     <incident
@@ -3025,12 +3025,12 @@
             replacement="2.7.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="99"
+            line="103"
             column="20"
-            startOffset="2753"
-            endLine="99"
+            startOffset="2806"
+            endLine="103"
             endColumn="43"
-            endOffset="2776"/>
+            endOffset="2829"/>
     </incident>
 
     <incident
@@ -3044,12 +3044,12 @@
             replacement="0.9.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="102"
+            line="106"
             column="20"
-            startOffset="2807"
-            endLine="102"
+            startOffset="2860"
+            endLine="106"
             endColumn="74"
-            endOffset="2861"/>
+            endOffset="2914"/>
     </incident>
 
     <incident
@@ -3063,12 +3063,12 @@
             replacement="1.3.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="112"
+            line="121"
             column="31"
-            startOffset="3097"
-            endLine="112"
+            startOffset="3380"
+            endLine="121"
             endColumn="62"
-            endOffset="3128"/>
+            endOffset="3411"/>
     </incident>
 
     <incident
@@ -3082,12 +3082,12 @@
             replacement="3.7.0"/>
         <location
             file="${:app*projectDir}/build.gradle"
-            line="113"
+            line="122"
             column="31"
-            startOffset="3159"
-            endLine="113"
+            startOffset="3442"
+            endLine="122"
             endColumn="75"
-            endOffset="3203"/>
+            endOffset="3486"/>
     </incident>
 
     <incident

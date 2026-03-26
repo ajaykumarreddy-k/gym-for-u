@@ -91,15 +91,21 @@ class DashboardViewModel @Inject constructor(
         val tdee = bmr * multiplier
         val weeklyTDEE = tdee * 7
         
-        // Use 7 days for estimate to show week-long projection
-        val weeklyExpenditureEstimate = weeklyTDEE + totalBurnedFromSteps
-        val deficit = weeklyExpenditureEstimate - totalIntake
+        // Calculate days passed in current week (Monday = 1, Sunday = 7)
+        val daysPassed = LocalDate.now().dayOfWeek.value.toDouble()
+        
+        // Project the rest of the week using average
+        val projectedWeeklyIntake = (totalIntake / daysPassed) * 7.0
+        val projectedWeeklyStepsBurn = (totalBurnedFromSteps / daysPassed) * 7.0
+        
+        val weeklyExpenditureEstimate = weeklyTDEE + projectedWeeklyStepsBurn
+        val deficit = weeklyExpenditureEstimate - projectedWeeklyIntake
         
         // If no intake logged, don't show an unrealistic estimated delta
         val weightDeltaKg = if (totalIntake > 0) deficit / 7700.0 else null
         
         WeeklyStats(
-            avgDailyCalsBurned = totalBurnedFromSteps / 7.0, // simplified for week view
+            avgDailyIntake = if (daysPassed > 0) (totalIntake / daysPassed).toInt() else 0,
             totalCalsBurned = totalBurnedFromSteps,
             estimatedWeightDeltaKg = weightDeltaKg,
             bmr = bmr,
@@ -125,7 +131,7 @@ data class UserStats(
 )
  
 data class WeeklyStats(
-    val avgDailyCalsBurned: Double,
+    val avgDailyIntake: Int,
     val totalCalsBurned: Double,
     val estimatedWeightDeltaKg: Double?,
     val bmr: Double,

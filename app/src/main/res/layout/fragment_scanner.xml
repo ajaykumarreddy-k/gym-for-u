@@ -18,11 +18,12 @@
         android:layout_height="200dp"
         android:background="@drawable/scan_frame"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/tvHint"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_bias="0.45" />
 
-    <!-- AI Photo Hint -->
+    <!-- Hint text above controls -->
     <TextView
         android:id="@+id/tvHint"
         android:layout_width="0dp"
@@ -31,13 +32,29 @@
         android:textColor="@android:color/white"
         android:textSize="14sp"
         android:gravity="center"
-        android:padding="16dp"
+        android:padding="12dp"
         android:background="#80000000"
+        app:layout_constraintBottom_toTopOf="@+id/fabCapture"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Capture FAB — shown in AI Photo mode, above bottom card -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabCapture"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:srcCompat="@drawable/ic_camera"
+        app:tint="@android:color/white"
+        app:backgroundTint="?attr/colorPrimary"
+        app:fabSize="normal"
         app:layout_constraintBottom_toTopOf="@+id/card_controls"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="20dp" />
 
-    <!-- Bottom Controls -->
+    <!-- Bottom Controls Card -->
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/card_controls"
         android:layout_width="match_parent"
@@ -80,19 +97,6 @@
 
         </LinearLayout>
     </com.google.android.material.card.MaterialCardView>
-
-    <com.google.android.material.floatingactionbutton.FloatingActionButton
-        android:id="@+id/fabCapture"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="32dp"
-        android:visibility="gone"
-        app:srcCompat="@drawable/ic_camera"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:tint="@android:color/white"
-        app:backgroundTint="?attr/colorPrimary" />
 
     <com.google.android.material.progressindicator.LinearProgressIndicator
         android:id="@+id/progressIndicator"

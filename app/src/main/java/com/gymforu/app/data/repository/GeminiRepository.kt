@@ -1,8 +1,7 @@
 package com.gymforu.app.data.repository
 
 import android.content.Context
-import android.net.Uri
-import android.graphics.BitmapFactory
+import android.graphics.Bitmap
 import com.google.ai.client.generativeai.GenerativeModel
 import com.google.ai.client.generativeai.type.content
 import com.gymforu.app.data.local.UserPreferences
@@ -16,8 +15,7 @@ import javax.inject.Singleton
 
 @Singleton
 class GeminiRepository @Inject constructor(
-    private val userPrefs: UserPreferences,
-    @ApplicationContext private val context: Context
+    private val userPrefs: UserPreferences
 ) {
     private val visionPrompt = """
         Step 1: Determine if the image contains REAL_FOOD, a photo of a SCREEN showing food, or NOT_FOOD.
@@ -38,14 +36,9 @@ class GeminiRepository @Inject constructor(
         Do not include markdown or other text.
     """.trimIndent()
 
-    suspend fun analyzeFood(uri: Uri): FoodResult {
+    suspend fun analyzeFood(bitmap: Bitmap): FoodResult {
         val apiKey = userPrefs.geminiKey.first() ?: throw Exception("Gemini API Key not set")
         val model = GenerativeModel(modelName = "gemini-1.5-flash", apiKey = apiKey)
-
-        val bytes = context.contentResolver.openInputStream(uri)?.use { it.readBytes() }
-            ?: throw Exception("Could not read image")
-        val bitmap = BitmapFactory.decodeByteArray(bytes, 0, bytes.size)
-            ?: throw Exception("Could not decode image")
 
         val response = model.generateContent(content {
             image(bitmap)
@@ -64,8 +57,12 @@ class GeminiRepository @Inject constructor(
     }
 
     private fun parseJsonResponse(jsonStr: String, source: ScanSource): FoodResult {
-        // Remove markdown formatting if present
-        val cleanJson = jsonStr.replace("```json", "").replace("```", "").trim()
+        // Find JSON boundaries to ignore markdown or conversational filler text
+        val start = jsonStr.indexOf("{")
+        val end = jsonStr.lastIndexOf("}")
+        if (start == -1 || end == -1) throw Exception("AI returned invalid data format")
+        
+        val cleanJson = jsonStr.substring(start, end + 1).trim()
         val json = JSONObject(cleanJson)
         if (json.has("error")) {
             throw Exception(json.getString("error"))

@@ -1,35 +1,11 @@
 [
     {
-        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_steps.xml",
-        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/fragment_steps.xml"
-    },
-    {
-        "merged": "com.gymforu.app-mergeReleaseResources-62:/layout/fragment_settings.xml",
-        "source": "com.gymforu.app-main-64:/layout/fragment_settings.xml"
-    },
-    {
         "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/activity_main.xml",
         "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/activity_main.xml"
     },
     {
-        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_dashboard.xml",
-        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/fragment_dashboard.xml"
-    },
-    {
-        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_history.xml",
-        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/fragment_history.xml"
-    },
-    {
         "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/item_food_entry.xml",
         "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/item_food_entry.xml"
-    },
-    {
-        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_donations.xml",
-        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/fragment_donations.xml"
-    },
-    {
-        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_settings.xml",
-        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/fragment_settings.xml"
     },
     {
         "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_scanner.xml",
@@ -42,5 +18,33 @@
     {
         "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_more.xml",
         "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/fragment_more.xml"
+    },
+    {
+        "merged": "com.gymforu.app-mergeReleaseResources-62:/layout/fragment_scanner.xml",
+        "source": "com.gymforu.app-main-64:/layout/fragment_scanner.xml"
+    },
+    {
+        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_steps.xml",
+        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/fragment_steps.xml"
+    },
+    {
+        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_dashboard.xml",
+        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_history.xml",
+        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "com.gymforu.app-mergeReleaseResources-62:/layout/fragment_dashboard.xml",
+        "source": "com.gymforu.app-main-64:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_donations.xml",
+        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/fragment_donations.xml"
+    },
+    {
+        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-mergeReleaseResources-62:/layout/fragment_settings.xml",
+        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-64:/layout/fragment_settings.xml"
     }
 ]

@@ -15,6 +15,7 @@ import com.gymforu.app.data.network.OpenFoodFactsApi;
 import com.gymforu.app.data.repository.FoodRepository;
 import com.gymforu.app.data.repository.GeminiRepository;
 import com.gymforu.app.data.repository.StepsRepository;
+import com.gymforu.app.data.repository.TFLiteRepository;
 import com.gymforu.app.di.AppModule_ProvideDatabaseFactory;
 import com.gymforu.app.di.AppModule_ProvideFoodDaoFactory;
 import com.gymforu.app.di.AppModule_ProvideOpenFoodFactsApiFactory;
@@ -512,7 +513,7 @@ public final class DaggerGymForUApp_HiltComponents_SingletonC {
           return (T) new HistoryViewModel(singletonCImpl.foodRepositoryProvider.get());
 
           case 2: // com.gymforu.app.ui.scanner.ScannerViewModel 
-          return (T) new ScannerViewModel(singletonCImpl.foodRepositoryProvider.get(), singletonCImpl.geminiRepositoryProvider.get());
+          return (T) new ScannerViewModel(singletonCImpl.foodRepositoryProvider.get(), singletonCImpl.geminiRepositoryProvider.get(), singletonCImpl.tFLiteRepositoryProvider.get());
 
           case 3: // com.gymforu.app.ui.more.SettingsViewModel 
           return (T) new SettingsViewModel(singletonCImpl.userPreferencesProvider.get());
@@ -612,6 +613,8 @@ public final class DaggerGymForUApp_HiltComponents_SingletonC {
 
     private Provider<GeminiRepository> geminiRepositoryProvider;
 
+    private Provider<TFLiteRepository> tFLiteRepositoryProvider;
+
     private SingletonCImpl(ApplicationContextModule applicationContextModuleParam) {
       this.applicationContextModule = applicationContextModuleParam;
       initialize(applicationContextModuleParam);
@@ -634,6 +637,7 @@ public final class DaggerGymForUApp_HiltComponents_SingletonC {
       this.provideOpenFoodFactsApiProvider = DoubleCheck.provider(new SwitchingProvider<OpenFoodFactsApi>(singletonCImpl, 4));
       this.foodRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<FoodRepository>(singletonCImpl, 3));
       this.geminiRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<GeminiRepository>(singletonCImpl, 5));
+      this.tFLiteRepositoryProvider = DoubleCheck.provider(new SwitchingProvider<TFLiteRepository>(singletonCImpl, 6));
     }
 
     @Override
@@ -690,7 +694,10 @@ public final class DaggerGymForUApp_HiltComponents_SingletonC {
           return (T) AppModule_ProvideOpenFoodFactsApiFactory.provideOpenFoodFactsApi();
 
           case 5: // com.gymforu.app.data.repository.GeminiRepository 
-          return (T) new GeminiRepository(singletonCImpl.userPreferencesProvider.get(), ApplicationContextModule_ProvideContextFactory.provideContext(singletonCImpl.applicationContextModule));
+          return (T) new GeminiRepository(singletonCImpl.userPreferencesProvider.get());
+
+          case 6: // com.gymforu.app.data.repository.TFLiteRepository 
+          return (T) new TFLiteRepository(ApplicationContextModule_ProvideContextFactory.provideContext(singletonCImpl.applicationContextModule));
 
           default: throw new AssertionError(id);
         }

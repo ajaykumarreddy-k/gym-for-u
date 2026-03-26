@@ -1,6 +1,5 @@
 package com.gymforu.app.data.repository;
 
-import android.content.Context;
 import com.gymforu.app.data.local.UserPreferences;
 import dagger.internal.DaggerGenerated;
 import dagger.internal.Factory;
@@ -10,7 +9,7 @@ import javax.annotation.processing.Generated;
 import javax.inject.Provider;
 
 @ScopeMetadata("javax.inject.Singleton")
-@QualifierMetadata("dagger.hilt.android.qualifiers.ApplicationContext")
+@QualifierMetadata
 @DaggerGenerated
 @Generated(
     value = "dagger.internal.codegen.ComponentProcessor",
@@ -25,25 +24,20 @@ import javax.inject.Provider;
 public final class GeminiRepository_Factory implements Factory<GeminiRepository> {
   private final Provider<UserPreferences> userPrefsProvider;
 
-  private final Provider<Context> contextProvider;
-
-  public GeminiRepository_Factory(Provider<UserPreferences> userPrefsProvider,
-      Provider<Context> contextProvider) {
+  public GeminiRepository_Factory(Provider<UserPreferences> userPrefsProvider) {
     this.userPrefsProvider = userPrefsProvider;
-    this.contextProvider = contextProvider;
   }
 
   @Override
   public GeminiRepository get() {
-    return newInstance(userPrefsProvider.get(), contextProvider.get());
+    return newInstance(userPrefsProvider.get());
   }
 
-  public static GeminiRepository_Factory create(Provider<UserPreferences> userPrefsProvider,
-      Provider<Context> contextProvider) {
-    return new GeminiRepository_Factory(userPrefsProvider, contextProvider);
+  public static GeminiRepository_Factory create(Provider<UserPreferences> userPrefsProvider) {
+    return new GeminiRepository_Factory(userPrefsProvider);
   }
 
-  public static GeminiRepository newInstance(UserPreferences userPrefs, Context context) {
-    return new GeminiRepository(userPrefs, context);
+  public static GeminiRepository newInstance(UserPreferences userPrefs) {
+    return new GeminiRepository(userPrefs);
   }
 }

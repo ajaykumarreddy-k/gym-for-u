@@ -150,27 +150,39 @@ class ScannerFragment : Fragment() {
     }
 
     private fun captureAndAnalyze() {
-        val capture = imageCapture ?: return
-        val file = requireContext().cacheDir
-            .resolve("ai_food_${System.currentTimeMillis()}.jpg")
+        val capture = imageCapture ?: run {
+            showSnack("Camera not ready yet, please wait", true)
+            return
+        }
         b.fabCapture.isEnabled = false
         b.progressIndicator.visibility = View.VISIBLE
+
         capture.takePicture(
-            ImageCapture.OutputFileOptions.Builder(file).build(),
             cameraExecutor,
-            object : ImageCapture.OnImageSavedCallback {
-                override fun onImageSaved(out: ImageCapture.OutputFileResults) {
-                    val uri = out.savedUri ?: Uri.fromFile(file)
-                    requireActivity().runOnUiThread {
-                        vm.analyzePhotoAndLog(uri)
-                        b.fabCapture.isEnabled = true
+            object : ImageCapture.OnImageCapturedCallback() {
+                override fun onCaptureSuccess(imageProxy: ImageProxy) {
+                    try {
+                        val bitmap = imageProxy.toBitmap()
+                        imageProxy.close()
+                        requireActivity().runOnUiThread {
+                            vm.analyzePhotoAndLog(bitmap)
+                            b.fabCapture.isEnabled = true
+                        }
+                    } catch (e: Exception) {
+                        imageProxy.close()
+                        requireActivity().runOnUiThread {
+                            b.progressIndicator.visibility = View.GONE
+                            b.fabCapture.isEnabled = true
+                            showSnack("Capture failed: ${e.message}", true)
+                        }
                     }
                 }
+
                 override fun onError(e: ImageCaptureException) {
                     requireActivity().runOnUiThread {
                         b.progressIndicator.visibility = View.GONE
                         b.fabCapture.isEnabled = true
-                        showSnack("Capture failed", true)
+                        showSnack("Capture failed: ${e.message}", true)
                     }
                 }
             })
@@ -185,6 +197,13 @@ class ScannerFragment : Fragment() {
             event ?: return@observe
             showSnack(event.message, event.isError)
             vm.clearEvent()
+
+            // On successful food log navigate to History tab
+            if (!event.isError) {
+                requireActivity().findViewById<com.google.android.material.bottomnavigation.BottomNavigationView>(
+                    com.gymforu.app.R.id.bottom_nav
+                )?.selectedItemId = com.gymforu.app.R.id.historyFragment
+            }
         }
     }
 

@@ -1174,6 +1174,32 @@
       jars="/home/prince/.gradle/caches/modules-2/files-2.1/com.google.code.findbugs/jsr305/3.0.2/25ea2e8b0c338a877313bd4672d3fe056ea78f0d/jsr305-3.0.2.jar"
       resolved="com.google.code.findbugs:jsr305:3.0.2"/>
   <library
+      name="org.tensorflow:tensorflow-lite-support:0.4.4@aar"
+      jars="/home/prince/.gradle/caches/transforms-3/7daaa73fbe21ef5adb87445cb035c839/transformed/jetified-tensorflow-lite-support-0.4.4/jars/classes.jar"
+      resolved="org.tensorflow:tensorflow-lite-support:0.4.4"
+      folder="/home/prince/.gradle/caches/transforms-3/7daaa73fbe21ef5adb87445cb035c839/transformed/jetified-tensorflow-lite-support-0.4.4"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="org.tensorflow:tensorflow-lite-support-api:0.4.4@aar"
+      jars="/home/prince/.gradle/caches/transforms-3/6f89d38b2f78d32af32023b48cf37bbf/transformed/jetified-tensorflow-lite-support-api-0.4.4/jars/classes.jar"
+      resolved="org.tensorflow:tensorflow-lite-support-api:0.4.4"
+      folder="/home/prince/.gradle/caches/transforms-3/6f89d38b2f78d32af32023b48cf37bbf/transformed/jetified-tensorflow-lite-support-api-0.4.4"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
       name="com.google.android.odml:image:1.0.0-beta1@aar"
       jars="/home/prince/.gradle/caches/transforms-3/bf78bd45c4c9d5343bfa28796190aceb/transformed/jetified-image-1.0.0-beta1/jars/classes.jar"
       resolved="com.google.android.odml:image:1.0.0-beta1"
@@ -1203,6 +1229,44 @@
       symbolFile="R.txt"
       externalAnnotations="annotations.zip"
       proguardRules="proguard.txt"/>
+  <library
+      name="org.tensorflow:tensorflow-lite:2.14.0@aar"
+      jars="/home/prince/.gradle/caches/transforms-3/cf0bf4d7010744ba7b7d6debc8e28735/transformed/jetified-tensorflow-lite-2.14.0/jars/classes.jar"
+      resolved="org.tensorflow:tensorflow-lite:2.14.0"
+      folder="/home/prince/.gradle/caches/transforms-3/cf0bf4d7010744ba7b7d6debc8e28735/transformed/jetified-tensorflow-lite-2.14.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="org.tensorflow:tensorflow-lite-api:2.14.0@aar"
+      jars="/home/prince/.gradle/caches/transforms-3/5192201fe55520fd9aec8f1d315eaf50/transformed/jetified-tensorflow-lite-api-2.14.0/jars/classes.jar"
+      resolved="org.tensorflow:tensorflow-lite-api:2.14.0"
+      folder="/home/prince/.gradle/caches/transforms-3/5192201fe55520fd9aec8f1d315eaf50/transformed/jetified-tensorflow-lite-api-2.14.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="org.tensorflow:tensorflow-lite-metadata:0.4.4@jar"
+      jars="/home/prince/.gradle/caches/modules-2/files-2.1/org.tensorflow/tensorflow-lite-metadata/0.4.4/5c48399819c77d0e9984c96b773fdf0062e0af7c/tensorflow-lite-metadata-0.4.4.jar"
+      resolved="org.tensorflow:tensorflow-lite-metadata:0.4.4"/>
+  <library
+      name="org.checkerframework:checker-qual:2.5.8@jar"
+      jars="/home/prince/.gradle/caches/modules-2/files-2.1/org.checkerframework/checker-qual/2.5.8/41c6fa63cba0fea55ebd3581d42b3d2c5cca98b2/checker-qual-2.5.8.jar"
+      resolved="org.checkerframework:checker-qual:2.5.8"/>
+  <library
+      name="com.google.flatbuffers:flatbuffers-java:1.12.0@jar"
+      jars="/home/prince/.gradle/caches/modules-2/files-2.1/com.google.flatbuffers/flatbuffers-java/1.12.0/8201cc7b511177a37071249e891f2f2fea4b32e9/flatbuffers-java-1.12.0.jar"
+      resolved="com.google.flatbuffers:flatbuffers-java:1.12.0"/>
   <library
       name="com.github.PhilJay:MPAndroidChart:v3.1.0@aar"
       jars="/home/prince/.gradle/caches/transforms-3/b8499b364b7b0b83e88e1bbebcaccb35/transformed/jetified-MPAndroidChart-v3.1.0/jars/classes.jar"

@@ -76,7 +76,7 @@ class DashboardFragment : Fragment() {
         }
  
         viewModel.weeklyStats.observe(viewLifecycleOwner) { stats ->
-            binding.tvAvgCals.text = "${stats.avgDailyCalsBurned.toInt()} kcal"
+            binding.tvAvgCals.text = "${stats.avgDailyIntake} kcal"
             binding.tvTotalCals.text = "${stats.totalCalsBurned.toInt()} kcal"
  
             val delta = stats.estimatedWeightDeltaKg
@@ -104,7 +104,14 @@ class DashboardFragment : Fragment() {
             val args = Bundle().apply { putBoolean("photo_mode", true) }
             findNavController().navigate(R.id.scannerFragment, args)
         }
-    }
+
+        // Intake card click → go to History
+        binding.cardIntake.setOnClickListener {
+            requireActivity().findViewById<com.google.android.material.bottomnavigation.BottomNavigationView>(
+                R.id.bottom_nav
+            )?.selectedItemId = R.id.historyFragment
+        }
+        }
  
     private fun updateClock() {
         val now = Date()

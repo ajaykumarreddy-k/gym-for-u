@@ -4,20 +4,20 @@
         "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-65:/drawable/ic_calendar.xml"
     },
     {
+        "merged": "com.gymforu.app-merged_res-63:/layout_fragment_dashboard.xml.flat",
+        "source": "com.gymforu.app-main-65:/layout/fragment_dashboard.xml"
+    },
+    {
         "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-merged_res-63:/layout_fragment_settings.xml.flat",
         "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-65:/layout/fragment_settings.xml"
     },
     {
-        "merged": "com.gymforu.app-merged_res-63:/drawable_badge_rounded.xml.flat",
-        "source": "com.gymforu.app-main-65:/drawable/badge_rounded.xml"
+        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-merged_res-63:/layout_fragment_donations.xml.flat",
+        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-65:/layout/fragment_donations.xml"
     },
     {
         "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-merged_res-63:/drawable_ic_barcode_scan.xml.flat",
         "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-65:/drawable/ic_barcode_scan.xml"
-    },
-    {
-        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-merged_res-63:/layout_fragment_donations.xml.flat",
-        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-65:/layout/fragment_donations.xml"
     },
     {
         "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-merged_res-63:/drawable_payment_scanner.jpg.flat",
@@ -72,6 +72,10 @@
         "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-65:/color/nav_item_color.xml"
     },
     {
+        "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-merged_res-63:/drawable_badge_rounded.xml.flat",
+        "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-65:/drawable/badge_rounded.xml"
+    },
+    {
         "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-merged_res-63:/layout_activity_main.xml.flat",
         "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-65:/layout/activity_main.xml"
     },
@@ -86,6 +90,10 @@
     {
         "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-merged_res-63:/layout_fragment_steps.xml.flat",
         "source": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-main-65:/layout/fragment_steps.xml"
+    },
+    {
+        "merged": "com.gymforu.app-merged_res-63:/layout_fragment_scanner.xml.flat",
+        "source": "com.gymforu.app-main-65:/layout/fragment_scanner.xml"
     },
     {
         "merged": "/home/prince/.gradle/daemon/8.2/com.gymforu.app-merged_res-63:/navigation_nav_graph.xml.flat",

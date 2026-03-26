@@ -31,7 +31,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="58"
+            line="62"
             column="20"/>
     </issue>
 
@@ -47,7 +47,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="59"
+            line="63"
             column="20"/>
     </issue>
 
@@ -63,7 +63,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="60"
+            line="64"
             column="20"/>
     </issue>
 
@@ -79,7 +79,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="61"
+            line="65"
             column="20"/>
     </issue>
 
@@ -95,7 +95,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="64"
+            line="68"
             column="20"/>
     </issue>
 
@@ -111,7 +111,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="65"
+            line="69"
             column="20"/>
     </issue>
 
@@ -127,7 +127,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="68"
+            line="72"
             column="20"/>
     </issue>
 
@@ -143,7 +143,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="69"
+            line="73"
             column="20"/>
     </issue>
 
@@ -159,7 +159,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="70"
+            line="74"
             column="20"/>
     </issue>
 
@@ -175,7 +175,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="73"
+            line="77"
             column="20"/>
     </issue>
 
@@ -191,7 +191,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="74"
+            line="78"
             column="20"/>
     </issue>
 
@@ -207,7 +207,7 @@
         errorLine2="         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="75"
+            line="79"
             column="10"/>
     </issue>
 
@@ -223,7 +223,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="78"
+            line="82"
             column="20"/>
     </issue>
 
@@ -239,7 +239,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="79"
+            line="83"
             column="20"/>
     </issue>
 
@@ -255,7 +255,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="87"
+            line="91"
             column="20"/>
     </issue>
 
@@ -271,7 +271,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="88"
+            line="92"
             column="20"/>
     </issue>
 
@@ -287,7 +287,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="89"
+            line="93"
             column="20"/>
     </issue>
 
@@ -303,7 +303,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="90"
+            line="94"
             column="20"/>
     </issue>
 
@@ -319,7 +319,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="93"
+            line="97"
             column="20"/>
     </issue>
 
@@ -335,7 +335,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="96"
+            line="100"
             column="20"/>
     </issue>
 
@@ -351,7 +351,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="99"
+            line="103"
             column="20"/>
     </issue>
 
@@ -367,7 +367,7 @@
         errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="102"
+            line="106"
             column="20"/>
     </issue>
 
@@ -383,7 +383,7 @@
         errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="112"
+            line="121"
             column="31"/>
     </issue>
 
@@ -399,7 +399,7 @@
         errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="113"
+            line="122"
             column="31"/>
     </issue>
 
@@ -445,7 +445,7 @@
         errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/build.gradle"
-            line="75"
+            line="79"
             column="5"/>
     </issue>
 
@@ -461,7 +461,7 @@
         errorLine2="                 ~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="192"
+            line="195"
             column="18"/>
     </issue>
 
@@ -949,7 +949,7 @@
         errorLine2="                                                                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="108"
+            line="111"
             column="131"/>
     </issue>
 
@@ -965,7 +965,7 @@
         errorLine2="                                                                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="109"
+            line="112"
             column="131"/>
     </issue>
 
@@ -981,7 +981,7 @@
         errorLine2="                                                                                                                                  ~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="110"
+            line="113"
             column="131"/>
     </issue>
 
@@ -1135,7 +1135,7 @@
         errorLine2="     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_scanner.xml"
-            line="84"
+            line="43"
             column="6"/>
     </issue>
 
@@ -1345,8 +1345,8 @@
         explanation="When calling `TextView#setText`&#xA;* Never call `Number#toString()` to format numbers; it will not handle fraction separators and locale-specific digits properly. Consider using `String#format` with proper format specifications (`%d` or `%f`) instead.&#xA;* Do not pass a string literal (e.g. &quot;Hello&quot;) to display text. Hardcoded text can not be properly translated to other languages. Consider using Android resource strings instead.&#xA;* Do not build messages by concatenating text chunks. Such messages can not be properly translated."
         url="https://developer.android.com/guide/topics/resources/localization.html"
         urls="https://developer.android.com/guide/topics/resources/localization.html"
-        errorLine1="            binding.tvAvgCals.text = &quot;${stats.avgDailyCalsBurned.toInt()} kcal&quot;"
-        errorLine2="                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        errorLine1="            binding.tvAvgCals.text = &quot;${stats.avgDailyIntake} kcal&quot;"
+        errorLine2="                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
             line="79"
@@ -1363,12 +1363,12 @@
         explanation="When calling `TextView#setText`&#xA;* Never call `Number#toString()` to format numbers; it will not handle fraction separators and locale-specific digits properly. Consider using `String#format` with proper format specifications (`%d` or `%f`) instead.&#xA;* Do not pass a string literal (e.g. &quot;Hello&quot;) to display text. Hardcoded text can not be properly translated to other languages. Consider using Android resource strings instead.&#xA;* Do not build messages by concatenating text chunks. Such messages can not be properly translated."
         url="https://developer.android.com/guide/topics/resources/localization.html"
         urls="https://developer.android.com/guide/topics/resources/localization.html"
-        errorLine1="            binding.tvAvgCals.text = &quot;${stats.avgDailyCalsBurned.toInt()} kcal&quot;"
-        errorLine2="                                                                         ~~~~~">
+        errorLine1="            binding.tvAvgCals.text = &quot;${stats.avgDailyIntake} kcal&quot;"
+        errorLine2="                                                             ~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/java/com/gymforu/app/ui/dashboard/DashboardFragment.kt"
             line="79"
-            column="74"/>
+            column="62"/>
     </issue>
 
     <issue
@@ -2269,7 +2269,7 @@
         errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="78"
+            line="81"
             column="25"/>
     </issue>
 
@@ -2285,7 +2285,7 @@
         errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="87"
+            line="90"
             column="25"/>
     </issue>
 
@@ -2301,7 +2301,7 @@
         errorLine2="                                                                                                                                                          ~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="108"
+            line="111"
             column="155"/>
     </issue>
 
@@ -2317,7 +2317,7 @@
         errorLine2="                                                                                                                                                          ~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="109"
+            line="112"
             column="155"/>
     </issue>
 
@@ -2333,7 +2333,7 @@
         errorLine2="                                                                                                                                                          ~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="110"
+            line="113"
             column="155"/>
     </issue>
 
@@ -2349,7 +2349,7 @@
         errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="134"
+            line="137"
             column="25"/>
     </issue>
 
@@ -2365,7 +2365,7 @@
         errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="143"
+            line="146"
             column="25"/>
     </issue>
 
@@ -2381,7 +2381,7 @@
         errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="152"
+            line="155"
             column="25"/>
     </issue>
 
@@ -2397,7 +2397,7 @@
         errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="160"
+            line="163"
             column="25"/>
     </issue>
 
@@ -2413,7 +2413,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="171"
+            line="174"
             column="13"/>
     </issue>
 
@@ -2429,7 +2429,7 @@
         errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="206"
+            line="209"
             column="29"/>
     </issue>
 
@@ -2445,7 +2445,7 @@
         errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="213"
+            line="216"
             column="29"/>
     </issue>
 
@@ -2461,7 +2461,7 @@
         errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="227"
+            line="230"
             column="29"/>
     </issue>
 
@@ -2477,7 +2477,7 @@
         errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="234"
+            line="237"
             column="29"/>
     </issue>
 
@@ -2493,7 +2493,7 @@
         errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="260"
+            line="263"
             column="29"/>
     </issue>
 
@@ -2509,7 +2509,7 @@
         errorLine2="                            ~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="267"
+            line="270"
             column="29"/>
     </issue>
 
@@ -2525,7 +2525,7 @@
         errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="280"
+            line="283"
             column="13"/>
     </issue>
 
@@ -2541,7 +2541,7 @@
         errorLine2="                ~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="298"
+            line="301"
             column="17"/>
     </issue>
 
@@ -2557,7 +2557,7 @@
         errorLine2="                ~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="312"
+            line="315"
             column="17"/>
     </issue>
 
@@ -2573,7 +2573,7 @@
         errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_dashboard.xml"
-            line="325"
+            line="328"
             column="17"/>
     </issue>
 
@@ -2973,7 +2973,7 @@
         errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_scanner.xml"
-            line="30"
+            line="31"
             column="9"/>
     </issue>
 
@@ -2989,7 +2989,7 @@
         errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_scanner.xml"
-            line="69"
+            line="86"
             column="21"/>
     </issue>
 
@@ -3005,7 +3005,7 @@
         errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~">
         <location
             file="/home/prince/ProjectsMain/Gym for u/app/src/main/res/layout/fragment_scanner.xml"
-            line="77"
+            line="94"
             column="21"/>
     </issue>
 

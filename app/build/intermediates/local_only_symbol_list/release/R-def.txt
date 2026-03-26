@@ -87,6 +87,7 @@ id card_day_summary
 id card_goal_bulk
 id card_goal_deficit
 id card_goal_maintain
+id card_intake
 id card_target_result
 id card_weight_delta
 id chart_steps

@@ -96,7 +96,11 @@ MERGED from [androidx.documentfile:documentfile:1.0.0] /home/prince/.gradle/cach
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/prince/.gradle/caches/transforms-3/c92c0d32eefde563ef9c6f7e7bd5842d/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.print:print:1.0.0] /home/prince/.gradle/caches/transforms-3/6b0bb922959c0b0c99782b79699975be/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/prince/.gradle/caches/transforms-3/40be449103398974a5bca0f8188a7246/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [org.tensorflow:tensorflow-lite-support:0.4.4] /home/prince/.gradle/caches/transforms-3/7daaa73fbe21ef5adb87445cb035c839/transformed/jetified-tensorflow-lite-support-0.4.4/AndroidManifest.xml:2:1-5:12
+MERGED from [org.tensorflow:tensorflow-lite:2.14.0] /home/prince/.gradle/caches/transforms-3/cf0bf4d7010744ba7b7d6debc8e28735/transformed/jetified-tensorflow-lite-2.14.0/AndroidManifest.xml:2:1-11:12
 MERGED from [com.google.dagger:dagger-lint-aar:2.50] /home/prince/.gradle/caches/transforms-3/ee703411eb308e962188f7fdd8eea9dc/transformed/jetified-dagger-lint-aar-2.50/AndroidManifest.xml:16:1-19:12
+MERGED from [org.tensorflow:tensorflow-lite-support-api:0.4.4] /home/prince/.gradle/caches/transforms-3/6f89d38b2f78d32af32023b48cf37bbf/transformed/jetified-tensorflow-lite-support-api-0.4.4/AndroidManifest.xml:2:1-5:12
+MERGED from [org.tensorflow:tensorflow-lite-api:2.14.0] /home/prince/.gradle/caches/transforms-3/5192201fe55520fd9aec8f1d315eaf50/transformed/jetified-tensorflow-lite-api-2.14.0/AndroidManifest.xml:2:1-11:12
 MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/prince/.gradle/caches/transforms-3/bf78bd45c4c9d5343bfa28796190aceb/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:2:1-9:12
 	package
 		INJECTED from /home/prince/ProjectsMain/Gym for u/app/src/main/AndroidManifest.xml
@@ -171,6 +175,10 @@ MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/pri
 MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/prince/.gradle/caches/transforms-3/79b37bd3082cb3090042e9159980367f/transformed/jetified-transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/prince/.gradle/caches/transforms-3/40be449103398974a5bca0f8188a7246/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/prince/.gradle/caches/transforms-3/40be449103398974a5bca0f8188a7246/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [org.tensorflow:tensorflow-lite:2.14.0] /home/prince/.gradle/caches/transforms-3/cf0bf4d7010744ba7b7d6debc8e28735/transformed/jetified-tensorflow-lite-2.14.0/AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite:2.14.0] /home/prince/.gradle/caches/transforms-3/cf0bf4d7010744ba7b7d6debc8e28735/transformed/jetified-tensorflow-lite-2.14.0/AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite-api:2.14.0] /home/prince/.gradle/caches/transforms-3/5192201fe55520fd9aec8f1d315eaf50/transformed/jetified-tensorflow-lite-api-2.14.0/AndroidManifest.xml:9:5-20
+MERGED from [org.tensorflow:tensorflow-lite-api:2.14.0] /home/prince/.gradle/caches/transforms-3/5192201fe55520fd9aec8f1d315eaf50/transformed/jetified-tensorflow-lite-api-2.14.0/AndroidManifest.xml:9:5-20
 MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/prince/.gradle/caches/transforms-3/bf78bd45c4c9d5343bfa28796190aceb/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:7:5-20
 MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/prince/.gradle/caches/transforms-3/bf78bd45c4c9d5343bfa28796190aceb/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:7:5-20
 	android:extractNativeLibs
@@ -397,8 +405,16 @@ MERGED from [androidx.print:print:1.0.0] /home/prince/.gradle/caches/transforms-
 MERGED from [androidx.print:print:1.0.0] /home/prince/.gradle/caches/transforms-3/6b0bb922959c0b0c99782b79699975be/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/prince/.gradle/caches/transforms-3/40be449103398974a5bca0f8188a7246/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/prince/.gradle/caches/transforms-3/40be449103398974a5bca0f8188a7246/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [org.tensorflow:tensorflow-lite-support:0.4.4] /home/prince/.gradle/caches/transforms-3/7daaa73fbe21ef5adb87445cb035c839/transformed/jetified-tensorflow-lite-support-0.4.4/AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite-support:0.4.4] /home/prince/.gradle/caches/transforms-3/7daaa73fbe21ef5adb87445cb035c839/transformed/jetified-tensorflow-lite-support-0.4.4/AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite:2.14.0] /home/prince/.gradle/caches/transforms-3/cf0bf4d7010744ba7b7d6debc8e28735/transformed/jetified-tensorflow-lite-2.14.0/AndroidManifest.xml:6:5-7:38
+MERGED from [org.tensorflow:tensorflow-lite:2.14.0] /home/prince/.gradle/caches/transforms-3/cf0bf4d7010744ba7b7d6debc8e28735/transformed/jetified-tensorflow-lite-2.14.0/AndroidManifest.xml:6:5-7:38
 MERGED from [com.google.dagger:dagger-lint-aar:2.50] /home/prince/.gradle/caches/transforms-3/ee703411eb308e962188f7fdd8eea9dc/transformed/jetified-dagger-lint-aar-2.50/AndroidManifest.xml:18:3-42
 MERGED from [com.google.dagger:dagger-lint-aar:2.50] /home/prince/.gradle/caches/transforms-3/ee703411eb308e962188f7fdd8eea9dc/transformed/jetified-dagger-lint-aar-2.50/AndroidManifest.xml:18:3-42
+MERGED from [org.tensorflow:tensorflow-lite-support-api:0.4.4] /home/prince/.gradle/caches/transforms-3/6f89d38b2f78d32af32023b48cf37bbf/transformed/jetified-tensorflow-lite-support-api-0.4.4/AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite-support-api:0.4.4] /home/prince/.gradle/caches/transforms-3/6f89d38b2f78d32af32023b48cf37bbf/transformed/jetified-tensorflow-lite-support-api-0.4.4/AndroidManifest.xml:4:3-71
+MERGED from [org.tensorflow:tensorflow-lite-api:2.14.0] /home/prince/.gradle/caches/transforms-3/5192201fe55520fd9aec8f1d315eaf50/transformed/jetified-tensorflow-lite-api-2.14.0/AndroidManifest.xml:6:5-7:38
+MERGED from [org.tensorflow:tensorflow-lite-api:2.14.0] /home/prince/.gradle/caches/transforms-3/5192201fe55520fd9aec8f1d315eaf50/transformed/jetified-tensorflow-lite-api-2.14.0/AndroidManifest.xml:6:5-7:38
 MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/prince/.gradle/caches/transforms-3/bf78bd45c4c9d5343bfa28796190aceb/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/prince/.gradle/caches/transforms-3/bf78bd45c4c9d5343bfa28796190aceb/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:5:5-44
 	android:targetSdkVersion
